@@ -10,6 +10,8 @@ Quebec’s cabinet refused authorization in July 2021, citing climate impacts an
 
 Équiterre submitted its objections to GNL Québec.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Équiterre, 2020, p. 4](<https://voute.bape.gouv.qc.ca/dl/?id=00000175132#page=4>)
+
 **C008** · DM2286, p. 4, Présentation du projet (PDF p. 4)
 
 > Équiterre s’oppose avec vigueur au projet proposé par GNL Québec.
@@ -19,6 +21,59 @@ Quebec’s cabinet refused authorization in July 2021, citing climate impacts an
 - [Project outcome · SAG](../../data/outcomes.csv) · C008 — Refused the terminal under decree 1071-2021. Federal rejection followed in February 2022.
 - [Group action · A-17d0e44885ee](../../data/actions.csv) · C008 — Équiterre · Filed an objection to the LNG project.
 - [Evidence review · R1-20](../../data/reviews.csv) · C008 — Équiterre · BAPE recorded DM2286, including on PDF pp. 54 and 94. A parallel concern about global emissions appears in its conclusion, but the operative provincial reasons cite several uncertainties. No passage establishes that the named brief drove refusal.
+
+## C015 · Les Conseils des Premières Nations innues d’Essipit, de Mashteuiatsh et de Pessamit s’opposent désormais aux projets Énergie Saguenay et Gazoduq
+
+[Pekuakamiulnuatsh Takuhikan, Conseil de la Première Nation des Innus Essipit and Conseil des Innus de Pessamit](<https://www.innu-essipit.com/fichiers/4310/communiqu%20refusEnergie%20SaguenayVF.pdf>) · 2021-05-12
+
+Three Innu councils announced strong opposition to the terminal.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Innu councils, 2021, PDF p. 1](<https://www.innu-essipit.com/fichiers/4310/communiqu%20refusEnergie%20SaguenayVF.pdf#page=1>)
+
+**C015** · Joint statement, title and opening paragraph (PDF p. 1)
+
+> ont dorénavant un avis fortement défavorable face au projet de construction d’un complexe de liquéfaction de gaz naturel à Saguenay
+
+**C016** · Joint statement, second and third paragraphs, hearing and collaboration agreement (PDF p. 1)
+
+> il était prématuré de se prononcer sur le bien-fondé du projet
+
+**Use in the analysis**
+
+- [Project outcome · SAG](../../data/outcomes.csv) · C015 — Refused the terminal under decree 1071-2021. Federal rejection followed in February 2022.
+- [Group action · A-9a093cd28575](../../data/actions.csv) · C015, C016 — Pekuakamiulnuatsh Takuhikan, Conseil de la Première Nation des Innus Essipit and Conseil des Innus de Pessamit · Requested continuing dialogue and adherence to vessel safety commitments while reserving an overall position.
+- [Group action · A-6c5a9c0dc127](../../data/actions.csv) · C015, C016 — Pekuakamiulnuatsh Takuhikan, Conseil de la Première Nation des Innus Essipit and Conseil des Innus de Pessamit · Publicly opposed Énergie Saguenay and Gazoduq after considering BAPE’s findings.
+
+## C024 · Décret 1071-2021, 21 juillet 2021, Concernant le refus de délivrer une autorisation à GNL Québec inc. pour le projet Énergie Saguenay de construction d’un complexe de liquéfaction de gaz naturel sur le territoire de la ville de Saguenay
+
+[Gouvernement du Québec](<https://www.environnement.gouv.qc.ca/evaluations/decret/2021/1071-2021.pdf>) · 2021-08-11
+
+Quebec refused authorization after finding the evidence insufficient to establish environmental acceptability.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Quebec, decree 1071-2021, PDF p. 3](<https://www.environnement.gouv.qc.ca/evaluations/decret/2021/1071-2021.pdf#page=3>)
+
+**C024** · Gazette officielle du Québec, partie 2, p. 5061, 30 June ministry analysis, grounds including emissions, transition, costs, acceptance and beluga (PDF p. 3)
+
+> ne permet pas de conclure à l’acceptabilité environnementale du projet
+
+**C025** · Gazette officielle du Québec, partie 2, pp. 5059–5061, Environment Quality Act art. 31.5 and operative paragraph (PDF p. 3)
+
+> soit refusée la délivrance d’une autorisation à GNL Québec inc. pour le projet Énergie Saguenay
+
+**Use in the analysis**
+
+- [Project outcome · SAG](../../data/outcomes.csv) · C024, C025 — Refused the terminal under decree 1071-2021. Federal rejection followed in February 2022.
+- [Group action · A-17d0e44885ee](../../data/actions.csv) · C024, C025 — Équiterre · Filed an objection to the LNG project.
+- [Group action · A-83c80b9725f3](../../data/actions.csv) · C024, C025 — Pekuakamiulnuatsh Takuhikan, Conseil de la Première Nation des Innus Essipit and Conseil des Innus de Pessamit · Reiterated opposition in a joint letter recorded by the ministry.
+- [Evidence review · R1-20](../../data/reviews.csv) · C024, C025 — Équiterre · BAPE recorded DM2286, including on PDF pp. 54 and 94. A parallel concern about global emissions appears in its conclusion, but the operative provincial reasons cite several uncertainties. No passage establishes that the named brief drove refusal.
+- [Evidence review · R1-21](../../data/reviews.csv) · C024, C025 — Pekuakamiulnuatsh Takuhikan, Conseil de la Première Nation des Innus Essipit and Conseil des Innus de Pessamit · The ministry recorded the joint letter on pp. 11 and 75. It also described consultation and requested accommodations for Mashteuiatsh and Essipit. The three signatories must be distinguished from that narrower process. The decree lists multiple concerns without assigning the refusal to their letter.
+- [Group action · A-e37e887b7152](../../data/actions.csv) · C025 — Syndicat des professeurs et professeures de l’Université du Québec à Montréal · Adopted a resolution opposing the GNL Québec and LNG Canada projects.
+- [Group action · A-73a0082e51a6](../../data/actions.csv) · C025 — Fraternité Inter-Provinciale des Ouvriers en Électricité · Endorsed the project conditional on continuous monitoring of consultation, construction and operations.
+- [Group action · A-eae2e610f733](../../data/actions.csv) · C025 — Local 271 de la Fraternité internationale des chaudronniers · Endorsed construction of Énergie Saguenay.
+- [Group action · A-ec9fb9781e38](../../data/actions.csv) · C025 — Union des opérateurs de machinerie lourde – Local 791 · Asked the BAPE for a favourable opinion and urged the sponsor to share workforce and training needs.
+- [Group action · A-6b81bd527339](../../data/actions.csv) · C025 — Union des opérateurs de machinerie lourde – Local 791 · Endorsed GNL Québec’s project and welcomed regional investment.
+- [Group action · A-f606c3e693b9](../../data/actions.csv) · C025 — Association unie des compagnons et apprentis de l’industrie de la plomberie et de la tuyauterie des États-Unis et du Canada – Local 144 · Backed construction of the liquefaction plant and called for mitigation of environmental impacts.
+- [Evidence review · R1-19](../../data/reviews.csv) · C025 — Syndicat des professeurs et professeures de l’Université du Québec à Montréal · The January resolution was lodged with the inquiry in October as DM2500. It concerned several developments. Neither the Québec decree nor the federal outcome identifies this union as a reason for refusing the terminal. A submission listing in BAPE report 358, PDF p. 448, is evidence of participation.
 
 ## R007 · Mémoire au BAPE sur le projet Énergie Saguenay de GNL Québec (DM1984)
 
@@ -55,26 +110,6 @@ The UQAM professors’ union opposed both GNL Québec and LNG Canada.
 - [Group action · A-e37e887b7152](../../data/actions.csv) · C007 — Syndicat des professeurs et professeures de l’Université du Québec à Montréal · Adopted a resolution opposing the GNL Québec and LNG Canada projects.
 - [Evidence review · R1-19](../../data/reviews.csv) · C007 — Syndicat des professeurs et professeures de l’Université du Québec à Montréal · The January resolution was lodged with the inquiry in October as DM2500. It concerned several developments. Neither the Québec decree nor the federal outcome identifies this union as a reason for refusing the terminal. A submission listing in BAPE report 358, PDF p. 448, is evidence of participation.
 
-## C015 · Les Conseils des Premières Nations innues d’Essipit, de Mashteuiatsh et de Pessamit s’opposent désormais aux projets Énergie Saguenay et Gazoduq
-
-[Pekuakamiulnuatsh Takuhikan, Conseil de la Première Nation des Innus Essipit and Conseil des Innus de Pessamit](<https://www.innu-essipit.com/fichiers/4310/communiqu%20refusEnergie%20SaguenayVF.pdf>) · 2021-05-12
-
-Three Innu councils announced strong opposition to the terminal.
-
-**C015** · Joint statement, title and opening paragraph (PDF p. 1)
-
-> ont dorénavant un avis fortement défavorable face au projet de construction d’un complexe de liquéfaction de gaz naturel à Saguenay
-
-**C016** · Joint statement, second and third paragraphs, hearing and collaboration agreement (PDF p. 1)
-
-> il était prématuré de se prononcer sur le bien-fondé du projet
-
-**Use in the analysis**
-
-- [Project outcome · SAG](../../data/outcomes.csv) · C015 — Refused the terminal under decree 1071-2021. Federal rejection followed in February 2022.
-- [Group action · A-9a093cd28575](../../data/actions.csv) · C015, C016 — Pekuakamiulnuatsh Takuhikan, Conseil de la Première Nation des Innus Essipit and Conseil des Innus de Pessamit · Requested continuing dialogue and adherence to vessel safety commitments while reserving an overall position.
-- [Group action · A-6c5a9c0dc127](../../data/actions.csv) · C015, C016 — Pekuakamiulnuatsh Takuhikan, Conseil de la Première Nation des Innus Essipit and Conseil des Innus de Pessamit · Publicly opposed Énergie Saguenay and Gazoduq after considering BAPE’s findings.
-
 ## C017 · Rapport d’analyse environnementale pour le projet Énergie Saguenay, Complexe de liquéfaction de gaz naturel à Saguenay par GNL Québec inc.
 
 [Ministère de l’Environnement et de la Lutte contre les changements climatiques](<https://www.environnement.gouv.qc.ca/evaluations/decret/2021/1071-2021-rae.pdf>) · 2021-06-30
@@ -95,35 +130,6 @@ Quebec’s environmental analysis records the councils’ objections.
 - [Group action · A-6c5a9c0dc127](../../data/actions.csv) · C017 — Pekuakamiulnuatsh Takuhikan, Conseil de la Première Nation des Innus Essipit and Conseil des Innus de Pessamit · Publicly opposed Énergie Saguenay and Gazoduq after considering BAPE’s findings.
 - [Group action · A-83c80b9725f3](../../data/actions.csv) · C017 — Pekuakamiulnuatsh Takuhikan, Conseil de la Première Nation des Innus Essipit and Conseil des Innus de Pessamit · Reiterated opposition in a joint letter recorded by the ministry.
 - [Evidence review · R1-21](../../data/reviews.csv) · C017 — Pekuakamiulnuatsh Takuhikan, Conseil de la Première Nation des Innus Essipit and Conseil des Innus de Pessamit · The ministry recorded the joint letter on pp. 11 and 75. It also described consultation and requested accommodations for Mashteuiatsh and Essipit. The three signatories must be distinguished from that narrower process. The decree lists multiple concerns without assigning the refusal to their letter.
-
-## C024 · Décret 1071-2021, 21 juillet 2021, Concernant le refus de délivrer une autorisation à GNL Québec inc. pour le projet Énergie Saguenay de construction d’un complexe de liquéfaction de gaz naturel sur le territoire de la ville de Saguenay
-
-[Gouvernement du Québec](<https://www.environnement.gouv.qc.ca/evaluations/decret/2021/1071-2021.pdf>) · 2021-08-11
-
-Quebec refused authorization after finding the evidence insufficient to establish environmental acceptability.
-
-**C024** · Gazette officielle du Québec, partie 2, p. 5061, 30 June ministry analysis, grounds including emissions, transition, costs, acceptance and beluga (PDF p. 3)
-
-> ne permet pas de conclure à l’acceptabilité environnementale du projet
-
-**C025** · Gazette officielle du Québec, partie 2, pp. 5059–5061, Environment Quality Act art. 31.5 and operative paragraph (PDF p. 3)
-
-> soit refusée la délivrance d’une autorisation à GNL Québec inc. pour le projet Énergie Saguenay
-
-**Use in the analysis**
-
-- [Project outcome · SAG](../../data/outcomes.csv) · C024, C025 — Refused the terminal under decree 1071-2021. Federal rejection followed in February 2022.
-- [Group action · A-17d0e44885ee](../../data/actions.csv) · C024, C025 — Équiterre · Filed an objection to the LNG project.
-- [Group action · A-83c80b9725f3](../../data/actions.csv) · C024, C025 — Pekuakamiulnuatsh Takuhikan, Conseil de la Première Nation des Innus Essipit and Conseil des Innus de Pessamit · Reiterated opposition in a joint letter recorded by the ministry.
-- [Evidence review · R1-20](../../data/reviews.csv) · C024, C025 — Équiterre · BAPE recorded DM2286, including on PDF pp. 54 and 94. A parallel concern about global emissions appears in its conclusion, but the operative provincial reasons cite several uncertainties. No passage establishes that the named brief drove refusal.
-- [Evidence review · R1-21](../../data/reviews.csv) · C024, C025 — Pekuakamiulnuatsh Takuhikan, Conseil de la Première Nation des Innus Essipit and Conseil des Innus de Pessamit · The ministry recorded the joint letter on pp. 11 and 75. It also described consultation and requested accommodations for Mashteuiatsh and Essipit. The three signatories must be distinguished from that narrower process. The decree lists multiple concerns without assigning the refusal to their letter.
-- [Group action · A-e37e887b7152](../../data/actions.csv) · C025 — Syndicat des professeurs et professeures de l’Université du Québec à Montréal · Adopted a resolution opposing the GNL Québec and LNG Canada projects.
-- [Group action · A-73a0082e51a6](../../data/actions.csv) · C025 — Fraternité Inter-Provinciale des Ouvriers en Électricité · Endorsed the project conditional on continuous monitoring of consultation, construction and operations.
-- [Group action · A-eae2e610f733](../../data/actions.csv) · C025 — Local 271 de la Fraternité internationale des chaudronniers · Endorsed construction of Énergie Saguenay.
-- [Group action · A-ec9fb9781e38](../../data/actions.csv) · C025 — Union des opérateurs de machinerie lourde – Local 791 · Asked the BAPE for a favourable opinion and urged the sponsor to share workforce and training needs.
-- [Group action · A-6b81bd527339](../../data/actions.csv) · C025 — Union des opérateurs de machinerie lourde – Local 791 · Endorsed GNL Québec’s project and welcomed regional investment.
-- [Group action · A-f606c3e693b9](../../data/actions.csv) · C025 — Association unie des compagnons et apprentis de l’industrie de la plomberie et de la tuyauterie des États-Unis et du Canada – Local 144 · Backed construction of the liquefaction plant and called for mitigation of environmental impacts.
-- [Evidence review · R1-19](../../data/reviews.csv) · C025 — Syndicat des professeurs et professeures de l’Université du Québec à Montréal · The January resolution was lodged with the inquiry in October as DM2500. It concerned several developments. Neither the Québec decree nor the federal outcome identifies this union as a reason for refusing the terminal. A submission listing in BAPE report 358, PDF p. 448, is evidence of participation.
 
 ## C029 · Government of Canada Releases the Final Decision on the Énergie Saguenay Project
 

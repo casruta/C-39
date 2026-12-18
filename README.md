@@ -1,6 +1,8 @@
 # Bill C-39: Who’s standing in the way of Canadian projects?
 
-[Read the article](https://casruta.github.io/posts/canadian-development-projects/) · [Lire en français](https://casruta.github.io/fr/posts/canadian-development-projects/) · [Browse the data](https://casruta.github.io/posts/canadian-development-projects/data/) · [Search the sources](https://casruta.github.io/posts/canadian-development-projects/sources/)
+[Read this draft in English](reports/projects/README.md) · [Lire cette version en français](reports/projects/article.fr.md)
+
+[Read the published article](https://casruta.github.io/posts/canadian-development-projects/) · [Lire en français](https://casruta.github.io/fr/posts/canadian-development-projects/) · [Browse the data](https://casruta.github.io/posts/canadian-development-projects/data/) · [Search the sources](https://casruta.github.io/posts/canadian-development-projects/sources/)
 
 I examined 17 Canadian projects that drew objections. Fourteen proposals ended, two pipelines entered service and one operating mill closed. To find out who influenced each outcome, I compared what opponents asked for with the reasons judges, ministers, regulators and developers gave. These selected cases cannot establish a national cancellation rate.
 
@@ -40,7 +42,7 @@ Save the HTML file and open it locally in a browser. The reader includes 68 docu
 
 ## Editing the published article
 
-This repository preserves the [reviewed blog edition](https://github.com/casruta/casruta.github.io/tree/467d8b3a96a9f77ca99b82a044fcfbec7310c3eb/reports/projects) and the wider study. Changes here do not deploy to GitHub Pages.
+This repository preserves the [reviewed article draft](https://github.com/casruta/casruta.github.io/tree/84b0815af497d4bdc96165b513ad8243b38befb9/reports/projects) and the wider study. Changes here do not deploy to GitHub Pages.
 
 **For a change to the live article, edit the drafts in the blog repository.**
 

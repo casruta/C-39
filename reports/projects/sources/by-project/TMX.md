@@ -10,11 +10,13 @@ In August 2018, the Federal Court of Appeal set aside approval over shipping and
 
 The court set aside approval over inadequate consultation and the exclusion of project-related shipping from the assessment.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-two-pipeline-rulings-end-differently) · [2018 FCA 153, para. 52](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=48>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [2018 FCA 153, para. 52](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=48>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-two-pipeline-rulings-end-differently) · [2018 FCA 153, paras. 764–768](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=262>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [2018 FCA 153, paras. 764–768](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=262>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-two-pipeline-rulings-end-differently) · [2018 FCA 153, para. 774](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=264>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [2018 FCA 153, para. 774](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=264>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-would-bill-c-39-change) · [2018 FCA 153, paras. 764–768](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=262>)
 
 **A142** · paras. 1–7, consolidation and scope of review (PDF p. 37)
 
@@ -132,7 +134,9 @@ The court set aside approval over inadequate consultation and the exclusion of p
 
 Cabinet describes the overlapping shipping review and renewed consultation before it approved the expansion again.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-two-pipeline-rulings-end-differently) · [P.C. 2019-820](<https://gazette.gc.ca/rp-pr/p1/2019/2019-06-22/html/sup1-eng.html>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [P.C. 2019-820](<https://gazette.gc.ca/rp-pr/p1/2019/2019-06-22/html/sup1-eng.html>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [P.C. 2019-820](<https://gazette.gc.ca/rp-pr/p1/2019/2019-06-22/html/sup1-eng.html>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#what-would-bill-c-39-change) · [P.C. 2019-820](<https://gazette.gc.ca/rp-pr/p1/2019/2019-06-22/html/sup1-eng.html>)
 
@@ -178,7 +182,7 @@ Cabinet describes the overlapping shipping review and renewed consultation befor
 
 The regulator authorized operation and quantified the expansion’s additional shipping capacity.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-two-pipeline-rulings-end-differently) · [Canada Energy Regulator, 2024](<https://www.cer-rec.gc.ca/en/about/news-room/news-releases/2024/cer-issues-final-authorization-for-trans-mountain-expansion-project-to-operate.html>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [Canada Energy Regulator, 2024](<https://www.cer-rec.gc.ca/en/about/news-room/news-releases/2024/cer-issues-final-authorization-for-trans-mountain-expansion-project-to-operate.html>)
 
 **E001** · Quick Facts, first bullet
 
@@ -194,7 +198,9 @@ The regulator authorized operation and quantified the expansion’s additional s
 
 Trans Mountain records the start of commercial service on the expanded system on 1 May 2024.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-two-pipeline-rulings-end-differently) · [Trans Mountain, 2025, p. 3](<https://docs.transmountain.com/Corporate-Reports/TMC-12.31.24-Management-Report-Final.pdf#page=3>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [Trans Mountain, 2025, p. 3](<https://docs.transmountain.com/Corporate-Reports/TMC-12.31.24-Management-Report-Final.pdf#page=3>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [Trans Mountain, 2025, p. 3](<https://docs.transmountain.com/Corporate-Reports/TMC-12.31.24-Management-Report-Final.pdf#page=3>)
 
 **A306** · Trans Mountain Expansion Project and Legal and Regulatory Developments, commencement, first ship and revenue (PDF p. 3)
 
@@ -204,13 +210,30 @@ Trans Mountain records the start of commercial service on the expanded system on
 
 - [Project outcome · TMX](../../data/outcomes.csv) · A306 — Entered service after renewed approval. The 2018 judgment set aside an earlier approval.
 
+## A117 · Final Argument of Unifor, OH-001-2014, A75026, C362-7-2
+
+[Unifor](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/2904856>) · 2016-01-11
+
+Unifor opposed the expansion and made a case for investment in refining.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Unifor, 2016, PDF p. 2](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/2904856#page=2>)
+
+**A117** · Opening position and discussion of refining investment (PDF p. 2)
+
+> Unifor opposes approval of the TMX because
+
+**Use in the analysis**
+
+- [Group action · A-15a7085dcf1b](../../data/actions.csv) · A117 — Unifor · Opposed approval and advanced domestic refining or upgrading as an alternative.
+- [Evidence review · R2-15](../../data/reviews.csv) · A117 — Unifor · The Board found the proposed link between refusing expansion and Canadian refining unpersuasive. Unifor criticized effects on domestic processing. Page 309 attributes the explicit request to encourage local refining to the Alberta Federation of Labour. Later quashing concerned other grounds.
+
 ## A193 · Final Written Argument, MH-032-2020, C13471-2, A7U2C4
 
 [Coldwater Indian Band](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/4099855>) · 2021-06-09
 
 Coldwater supported the western route to protect its water supply while withholding support for the expansion itself.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-supported-or-opposed-these-projects) · [Coldwater Indian Band, 2021, para. 29](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/4099855#page=10>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Coldwater Indian Band, 2021, para. 29](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/4099855#page=10>)
 
 **A193** · paras. 1–3 and Part 5, conditional support, drinking water and ongoing engagement (PDF p. 3)
 
@@ -237,7 +260,7 @@ Coldwater supported the western route to protect its water supply while withhold
 
 The regulator approved the western route change.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-supported-or-opposed-these-projects) · [Canada Energy Regulator, 2021, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/4105505#page=1>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Canada Energy Regulator, 2021, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/4105505#page=1>)
 
 **A194** · p. 1, filing date, scope, approval and separate detailed route process (PDF p. 1)
 
@@ -371,21 +394,6 @@ The company confirms commercial operation of the expanded system in its financia
 **Use in the analysis**
 
 - [Project outcome · TMX](../../data/outcomes.csv) · E002 — Entered service after renewed approval. The 2018 judgment set aside an earlier approval.
-
-## A117 · Final Argument of Unifor, OH-001-2014, A75026, C362-7-2
-
-[Unifor](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/2904856>) · 2016-01-11
-
-Unifor opposed the expansion and made a case for investment in refining.
-
-**A117** · Opening position and discussion of refining investment (PDF p. 2)
-
-> Unifor opposes approval of the TMX because
-
-**Use in the analysis**
-
-- [Group action · A-15a7085dcf1b](../../data/actions.csv) · A117 — Unifor · Opposed approval and advanced domestic refining or upgrading as an alternative.
-- [Evidence review · R2-15](../../data/reviews.csv) · A117 — Unifor · The Board found the proposed link between refusing expansion and Canadian refining unpersuasive. Unifor criticized effects on domestic processing. Page 309 attributes the explicit request to encourage local refining to the Alberta Federation of Labour. Later quashing concerned other grounds.
 
 ## A347 · Unifor, Final Argument, OH-001-2014, A75026
 

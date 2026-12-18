@@ -10,7 +10,7 @@ Federal ministers cited Inuit organizations’ views when they refused Phase 2 o
 
 Mittimatalik hunters asked the board to recommend against proceeding at that time.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-supported-or-opposed-these-projects) · [Mittimatalik, 2022, Para. 10](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=337609&applicationid=124701#page=5>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Mittimatalik, 2022, Para. 10](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=337609&applicationid=124701#page=5>)
 
 **B215** · PDF p. 5, Para. 10, consultation
 
@@ -27,7 +27,7 @@ Mittimatalik hunters asked the board to recommend against proceeding at that tim
 
 The Hamlet of Pond Inlet supported Phase 2.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-supported-or-opposed-these-projects) · [Hamlet of Pond Inlet, 2022, PDF p. 4](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=337607&applicationid=124701#page=4>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Hamlet of Pond Inlet, 2022, PDF p. 4](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=337607&applicationid=124701#page=4>)
 
 **B219** · PDF p. 4, Closing paragraph, scanned letter
 
@@ -221,7 +221,7 @@ A site visit confirmed ongoing extraction and processing at the existing Mary Ri
 
 The Qikiqtani Inuit Association asked the board to recommend against the expansion as proposed.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-supported-or-opposed-these-projects) · [Qikiqtani Inuit Association, 2022, PDF p. 24](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=337612&applicationid=124701#page=24>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Qikiqtani Inuit Association, 2022, PDF p. 24](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=337612&applicationid=124701#page=24>)
 
 **B212** · PDF p. 24, Summary, request for relief
 
@@ -243,7 +243,7 @@ The Qikiqtani Inuit Association asked the board to recommend against the expansi
 
 The association supported a separate production increase after ministers added safeguards.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-supported-or-opposed-these-projects) · [Qikiqtani Inuit Association, 2022](<https://www.qia.ca/qia-response-to-baffinlands-2022-production-increase-proposal-application/>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Qikiqtani Inuit Association, 2022](<https://www.qia.ca/qia-response-to-baffinlands-2022-production-increase-proposal-application/>)
 
 **B237** · Response to the minister’s decision on separate proposal
 

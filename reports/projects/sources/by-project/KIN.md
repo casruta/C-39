@@ -10,9 +10,9 @@ The utility gave notice on 20 February that it would end its agreement with Kinc
 
 The review panel records Ontario Power Generation’s promise to obtain Saugeen Ojibway Nation consent.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [Joint Review Panel, 2015, p. i](<https://publications.gc.ca/collections/collection_2015/ec/En106-139-2015-eng.pdf#page=11>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Joint Review Panel, 2015, p. i](<https://publications.gc.ca/collections/collection_2015/ec/En106-139-2015-eng.pdf#page=11>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [Joint Review Panel, 2015, p. 302](<https://publications.gc.ca/collections/collection_2015/ec/En106-139-2015-eng.pdf#page=326>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Joint Review Panel, 2015, p. 302](<https://publications.gc.ca/collections/collection_2015/ec/En106-139-2015-eng.pdf#page=326>)
 
 **C208** · p. 302, August 2013 letter reported by the Nation and request in closing remarks (PDF p. 326)
 
@@ -35,7 +35,7 @@ The review panel records Ontario Power Generation’s promise to obtain Saugeen 
 
 Ontario Power Generation describes the proposed repository and the minister’s requests for additional information.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [Ontario Power Generation, 2020, p. 48](<https://www.opg.com/documents/2019-annual-information-form-pdf/#page=50>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ontario Power Generation, 2020, p. 48](<https://www.opg.com/documents/2019-annual-information-form-pdf/#page=50>)
 
 **C217** · p. 48, Deep Geologic Repository, 2017 row (PDF p. 50)
 
@@ -60,7 +60,7 @@ Ontario Power Generation describes the proposed repository and the minister’s 
 
 The utility records the minister’s decision to terminate assessment at its request.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [Ontario Power Generation, 2021, p. 43](<https://www.opg.com/documents/2020-annual-report/#page=45>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ontario Power Generation, 2021, p. 43](<https://www.opg.com/documents/2020-annual-report/#page=45>)
 
 **C231** · MD&A, p. 43, Deep Geologic Repository for Low and Intermediate Level Waste, first paragraph, June 2020 (PDF p. 45)
 
@@ -85,7 +85,7 @@ The utility records the minister’s decision to terminate assessment at its req
 
 The municipal accounts connect the community vote to notice ending the host agreement.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [Kincardine, 2021, p. 23](<https://www.kincardine.ca/media/in4djzfo/2020auditedfinancialstatements.pdf#page=28>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Kincardine, 2021, p. 23](<https://www.kincardine.ca/media/in4djzfo/2020auditedfinancialstatements.pdf#page=28>)
 
 **C228** · Note 19(a), p. 23, result and effect of the community vote (PDF p. 28)
 
@@ -109,7 +109,7 @@ The municipal accounts connect the community vote to notice ending the host agre
 
 Stop The Great Lakes Nuclear Dump asked the minister to reject the repository.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [Fernandez, 2017, p. 2](<https://www.stopthegreatlakesnucleardump.com/pdfs/Jan%2012%202017%20Letter%20to%20Minister%20McKenna%20re%20OPG%20Dec%202016%20Report%20FINAL.pdf#page=2>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Fernandez, 2017, p. 2](<https://www.stopthegreatlakesnucleardump.com/pdfs/Jan%2012%202017%20Letter%20to%20Minister%20McKenna%20re%20OPG%20Dec%202016%20Report%20FINAL.pdf#page=2>)
 
 **C216** · p. 2, request to Minister McKenna following discussion of risks to the Great Lakes (PDF p. 2)
 
@@ -130,7 +130,7 @@ Stop The Great Lakes Nuclear Dump asked the minister to reject the repository.
 
 The ratification materials give the precise question members were asked to decide.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [Saugeen Ojibway Nation, 2020](<https://www.saugeenojibwaynation.ca/sites/default/files/inline-images/Combined-Saugeen-Official-Results-2020-Clean_LL_0.jpg>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Saugeen Ojibway Nation, 2020](<https://www.saugeenojibwaynation.ca/sites/default/files/inline-images/Combined-Saugeen-Official-Results-2020-Clean_LL_0.jpg>)
 
 **C223** · Ballot question, above the All Ballots count table, scanned original
 

@@ -10,6 +10,16 @@ Acting as the Alberta Energy Regulator, the panel denied the mine applications o
 
 The panel denied the mine applications and explained how evidence about water quality and trout informed its decision.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Joint Review Panel, 2021, paras. 1344–1346](<https://static.aer.ca/prd/documents/decisions/2021/2021ABAER010.pdf#page=316>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Joint Review Panel, 2021, para. 1350](<https://static.aer.ca/prd/documents/decisions/2021/2021ABAER010.pdf#page=317>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Joint Review Panel, 2021, paras. 1342–1343](<https://static.aer.ca/prd/documents/decisions/2021/2021ABAER010.pdf#page=316>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Joint Review Panel, 2021, para. 3049](<https://static.aer.ca/prd/documents/decisions/2021/2021ABAER010.pdf#page=648>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Joint Review Panel, 2021, para. 3050](<https://static.aer.ca/prd/documents/decisions/2021/2021ABAER010.pdf#page=648>)
+
 **B009** · PDF p. 31, paras. 40–41, oral hearing and close
 
 > The public hearing began on October 27, 2020, using electronic means

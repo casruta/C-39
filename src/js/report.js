@@ -8,12 +8,17 @@ const projectBookmarks = {
     "three-withdrawals-and-two-cancellations", "five-developer-withdrawals",
     "two-pipelines-and-a-mill", "energy-east", "grassy-mountain",
   ],
-  "who-supported-or-opposed-these-projects": ["support-and-opposition", "statistical-methods"],
-  "when-did-an-objection-stop-a-project": [
+  "who-opposed-the-projects-and-why": [
+    "who-supported-or-opposed-these-projects", "support-and-opposition", "statistical-methods",
+  ],
+  "how-did-opponents-influence-decisions": [
+    "when-did-an-objection-stop-a-project",
     "two-courts-and-ontarios-environmental-review-tribunal-overturned-three-approvals",
     "responsibility-for-the-14-outcomes", "objections-that-influenced-decisions", "kincardine",
   ],
-  "why-did-two-pipeline-rulings-end-differently": ["northern-gateway", "trans-mountain"],
+  "why-did-northern-gateway-and-trans-mountain-end-differently": [
+    "why-did-two-pipeline-rulings-end-differently", "northern-gateway", "trans-mountain",
+  ],
   "what-would-bill-c-39-change": ["bill-c-39"],
   conclusion: ["disclosures"],
 };

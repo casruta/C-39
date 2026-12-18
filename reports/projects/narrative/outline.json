@@ -6,187 +6,282 @@
   },
   {
     "line": 7,
-    "summary": "I suspected environmental campaigners and Indigenous communities had stalled projects.",
-    "link": "State the assumption to test and the majority question."
+    "summary": "I initially suspected unions and environmental organizations.",
+    "link": "Set out the assumption the chart will test."
   },
   {
     "line": 9,
-    "summary": "A company promised to seek local support.",
-    "link": "Turn that question into a search for who could prevent construction."
+    "summary": "I want to identify the people and institutions that could stop work.",
+    "link": "Turn that assumption into a question about responsibility."
   },
   {
-    "line": 13,
-    "summary": "Fourteen proposals ended among 17 selected projects.",
-    "link": "Define the sample and its limits before comparing outcomes."
+    "line": 11,
+    "summary": "The author asks how voters should weigh federal power against the influence of unelected participants.",
+    "link": "Frame the comparison that the conclusion revisits."
   },
   {
     "line": 15,
-    "summary": "Baffinland proposed a railway and a second dock.",
-    "link": "Define the unit of analysis through a concrete example."
+    "summary": "Fourteen proposals ended, two pipelines opened and one mill closed.",
+    "link": "Choose one outcome per selected project and introduce the table."
   },
   {
-    "line": 17,
-    "summary": "Federal ministers refused the expansion while mining continued.",
-    "link": "Show which part of the proposal belongs in the table."
-  },
-  {
-    "line": 27,
+    "line": 25,
     "summary": "Readers can trace each outcome and intervention.",
     "link": "Link the table to the supporting records."
   },
   {
+    "line": 27,
+    "summary": "Baffinland proposed a railway and a second dock.",
+    "link": "Define the unit of analysis through a concrete example."
+  },
+  {
     "line": 29,
-    "summary": "Developers abandoned five proposals at different stages.",
-    "link": "Explain the table row most likely to conceal differences in timing and motive."
+    "summary": "Federal ministers refused the expansion while mining continued.",
+    "link": "Show which part of the proposal belongs in the table."
+  },
+  {
+    "line": 31,
+    "summary": "Five cancellations came at three stages.",
+    "link": "Move from the expansion refusal to company decisions."
   },
   {
     "line": 33,
-    "summary": "Counting objections cannot establish community consensus.",
-    "link": "Move from project outcomes to the participants."
+    "summary": "Both operating pipelines had authority to proceed despite objections.",
+    "link": "Distinguish a delay from the final outcome."
   },
   {
-    "line": 35,
-    "summary": "The hunters and the hamlet differed over Mary River.",
-    "link": "Make the disagreement concrete before counting recorded positions."
+    "line": 37,
+    "summary": "Hunters and the mayor in Pond Inlet took different positions.",
+    "link": "Introduce the difference between an objector and a whole community."
   },
   {
     "line": 39,
+    "summary": "I compared positions by project and type of participant.",
+    "link": "Ask how many projects attracted both support and objections."
+  },
+  {
+    "line": 43,
     "summary": "All eight projects with Indigenous support also attracted objections.",
     "link": "Explain the chart’s units, colours and overlapping counts."
   },
   {
-    "line": 41,
+    "line": 45,
     "summary": "The Qikiqtani Inuit Association took different positions on separate applications.",
     "link": "Walk through the overlap in the first pair of bars."
   },
   {
-    "line": 43,
-    "summary": "Coldwater supported a route while opposing the overall expansion.",
-    "link": "Show another way a project can draw different positions."
-  },
-  {
-    "line": 45,
-    "summary": "The remaining bars compare environmental and labour organizations.",
-    "link": "Ask which interventions actually influenced a decision."
+    "line": 47,
+    "summary": "Unifor opposed a pipeline and backed a treatment plant.",
+    "link": "Test the introductory assumption about unions against documented positions."
   },
   {
     "line": 49,
-    "summary": "Ontario Power Generation sought a permanent waste site.",
-    "link": "Return to the promise in the introduction and establish the stakes."
+    "summary": "Two Nations challenged mines in British Columbia.",
+    "link": "Move from categories to names and ministerial reasons."
   },
   {
     "line": 51,
-    "summary": "The company made its own commitment to the Nation.",
-    "link": "Explain the basis of the community’s influence."
+    "summary": "Baker Lake hunters warned that the studies might become obsolete.",
+    "link": "Follow a specific concern into the board recommendation and subsequent refusal."
   },
   {
     "line": 53,
+    "summary": "Quebec refused a gas terminal after environmental and Innu objections.",
+    "link": "Explain why a matching outcome cannot identify the decisive submission."
+  },
+  {
+    "line": 55,
+    "summary": "Coldwater wanted a different route without endorsing the expansion.",
+    "link": "Distinguish a change within a project from the final decision."
+  },
+  {
+    "line": 59,
+    "summary": "Only one of five developers made an explicit commitment to the community.",
+    "link": "Compare each request with the reason for withdrawal."
+  },
+  {
+    "line": 61,
+    "summary": "Ontario Power Generation promised to respect the Nation’s choice of site.",
+    "link": "Explain why this vote could stop the repository."
+  },
+  {
+    "line": 63,
     "summary": "The Nation voted against the site and the utility gave notice.",
     "link": "Follow the commitment to the vote and its immediate aftermath."
   },
   {
-    "line": 55,
+    "line": 65,
     "summary": "The utility credited its promise and requested termination.",
     "link": "Test the sequence against the developer’s explanation."
   },
   {
-    "line": 60,
+    "line": 70,
     "summary": "An earlier campaign also sought rejection.",
     "link": "Weigh a competing explanation without equating advocacy with responsibility."
   },
   {
-    "line": 64,
-    "summary": "Naturalists sought revocation of a wind farm permit.",
-    "link": "Contrast voluntary commitment with an appeal."
+    "line": 74,
+    "summary": "Challengers secured a restart of the Energy East review.",
+    "link": "Compare a binding commitment with a procedural intervention."
   },
   {
-    "line": 66,
+    "line": 76,
+    "summary": "Nipissing First Nation and a Quebec environmental law centre raised emissions issues.",
+    "link": "Explain which issues the new panel considered."
+  },
+  {
+    "line": 78,
+    "summary": "Indigenous organizers claimed credit while corporate counsel cited uncertainty, delays and costs.",
+    "link": "Compare accounts without ranking unquantified contributions."
+  },
+  {
+    "line": 80,
+    "summary": "Indigenous organizations and an environmental association urged rejection of Frontier.",
+    "link": "Ask whether the developer gave these objections as its reason."
+  },
+  {
+    "line": 82,
+    "summary": "Teck’s chief executive cited policy and investor expectations.",
+    "link": "Explain how broader pressure differs from a single campaign."
+  },
+  {
+    "line": 84,
+    "summary": "Gitanyow chiefs sought wider consultation and the Wilderness Committee sought refusal.",
+    "link": "Compare the objectives of two interventions on one terminal."
+  },
+  {
+    "line": 86,
+    "summary": "Ottawa approved the terminal before its partners cancelled it on commercial grounds.",
+    "link": "Check the partners’ own explanation against their opponents’ aims."
+  },
+  {
+    "line": 88,
+    "summary": "Keystone XL challengers won a temporary US injunction.",
+    "link": "Follow an apparent victory through appeal."
+  },
+  {
+    "line": 90,
+    "summary": "TC Energy stopped work after President Biden revoked the border permit.",
+    "link": "Separate the two events that halted work."
+  },
+  {
+    "line": 92,
+    "summary": "Coastal GasLink checkpoints delayed access to part of the route.",
+    "link": "Compare a temporary interruption with cancellation."
+  },
+  {
+    "line": 94,
+    "summary": "Justice Norell left the permit extension in place.",
+    "link": "Explain why the pipeline could proceed."
+  },
+  {
+    "line": 96,
+    "summary": "Pictou Landing First Nation sought more study of the replacement plant.",
+    "link": "Check the mill’s schedule before attributing the shutdown to the extra review."
+  },
+  {
+    "line": 98,
+    "summary": "The Grassy Mountain panel accepted evidence about risks to fish.",
+    "link": "Compare influence on a review with reasons for a refusal."
+  },
+  {
+    "line": 100,
+    "summary": "Naturalists sought revocation of a wind farm permit.",
+    "link": "Follow the wildlife evidence from a mine refusal to a wind farm appeal."
+  },
+  {
+    "line": 102,
     "summary": "Experts disagreed about risk from access roads.",
     "link": "Identify the evidence that persuaded the tribunal."
   },
   {
-    "line": 68,
+    "line": 104,
     "summary": "Two vice-chairs revoked approval.",
     "link": "Name the decision makers and distinguish them from the appellants."
   },
   {
-    "line": 70,
+    "line": 106,
     "summary": "Clyde River applicants challenged permission for a survey.",
     "link": "Move from ecological evidence to consultation about treaty rights."
   },
   {
-    "line": 72,
+    "line": 108,
     "summary": "The Supreme Court cancelled the survey authorization.",
     "link": "Explain how the second appeal succeeded and establish the next comparison."
   },
   {
-    "line": 76,
+    "line": 112,
     "summary": "One judge participated in both pipeline decisions.",
     "link": "Carry consultation into two cases with different endings."
   },
   {
-    "line": 78,
+    "line": 114,
     "summary": "Northern Gateway paired oil exports with condensate imports.",
     "link": "Explain what the first approval would have allowed."
   },
   {
-    "line": 80,
+    "line": 116,
     "summary": "The majority returned Northern Gateway to Cabinet.",
     "link": "Identify the litigants and distinguish majority and dissent."
   },
   {
-    "line": 82,
+    "line": 118,
     "summary": "Cabinet directed dismissal.",
     "link": "Establish the additional step that ended the application."
   },
   {
-    "line": 84,
+    "line": 120,
     "summary": "The Federal Court of Appeal overturned Trans Mountain’s first approval.",
     "link": "Compare the second ruling with the first."
   },
   {
-    "line": 86,
+    "line": 122,
     "summary": "Ottawa reopened consultation and the expansion entered service.",
     "link": "Contrast the two responses after the rulings."
   },
   {
-    "line": 88,
-    "summary": "Cabinet’s subsequent choices mattered.",
-    "link": "Separate winning a case from ending a project."
+    "line": 124,
+    "summary": "The two rulings still left Cabinet with different choices.",
+    "link": "Ask which part of such a decision a deadline could change."
   },
   {
-    "line": 92,
-    "summary": "The new deadlines cannot quantify time saved on reconsideration.",
-    "link": "Bring the comparison back to the bill."
+    "line": 128,
+    "summary": "Bill C-39 specifies a timetable for federal pipeline certificate applications.",
+    "link": "Return to uncertainty in the Energy East case and limit the scope."
   },
   {
-    "line": 94,
+    "line": 130,
     "summary": "New right of way determines who decides.",
     "link": "Define the measurement before introducing the two timelines."
   },
   {
-    "line": 96,
+    "line": 132,
     "summary": "A commission decision and a report to the minister have different deadlines.",
     "link": "Clarify who decides and how required consultation can affect timing."
   },
   {
-    "line": 98,
-    "summary": "Consultation and shipping review overlapped.",
-    "link": "Explain why a shorter report deadline might leave the final date unchanged."
+    "line": 134,
+    "summary": "A reporting deadline cannot guarantee adequate consultation.",
+    "link": "Apply the rules to the earlier distinction between a report and a court ruling."
   },
   {
-    "line": 102,
-    "summary": "Submissions cannot measure a majority.",
-    "link": "Return to the opening question with the Mary River example."
+    "line": 136,
+    "summary": "Voters can hold elected officials accountable and still need avenues for legal challenge.",
+    "link": "Return to the author’s question through Northern Gateway and Clyde River."
   },
   {
-    "line": 104,
-    "summary": "The clearest interventions were a vote and two appeals.",
-    "link": "Answer the research question and connect it to federal deadlines."
+    "line": 140,
+    "summary": "Two appeals and a site commitment gave opponents the clearest influence.",
+    "link": "Name the people responsible and compare the mechanisms."
   },
   {
-    "line": 106,
-    "summary": "AI assisted in the research and review.",
+    "line": 142,
+    "summary": "The conclusion asks what each decision maker must explain.",
+    "link": "Answer the opening concern about who exercises power."
+  },
+  {
+    "line": 144,
+    "summary": "AI assisted in research, drafting, translation and review.",
     "link": "Disclose limits and point to the longer account."
   }
 ]

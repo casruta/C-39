@@ -10,7 +10,7 @@ On 6 June 2016, Ontario’s Environmental Review Tribunal found the proposed roa
 
 The approval covers nine wind turbines with a combined capacity of 22.5 megawatts.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [Ontario, 2012, p. 1](<https://gileadpower.com/pdf/REA-Ostrander-Point.pdf#page=1>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ontario, 2012, p. 1](<https://gileadpower.com/pdf/REA-Ostrander-Point.pdf#page=1>)
 
 **C308** · Heading and opening scope, effective approval and nameplate (PDF p. 1)
 
@@ -26,13 +26,13 @@ The approval covers nine wind turbines with a combined capacity of 22.5 megawatt
 
 The tribunal considered proposed safeguards and revoked approval for the wind farm.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [Ontario Environmental Review Tribunal, 2016, ¶72](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201606/ERT13003d1%20%281%29.pdf#page=26>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ontario Environmental Review Tribunal, 2016, ¶72](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201606/ERT13003d1%20%281%29.pdf#page=26>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [Ostrander Point, 2016, ¶130](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201606/ERT13003d1%20%281%29.pdf#page=44>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ostrander Point, 2016, ¶130](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201606/ERT13003d1%20%281%29.pdf#page=44>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [Ostrander Point, 2016, ¶20](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201606/ERT13003d1%20%281%29.pdf#page=9>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ostrander Point, 2016, ¶20](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201606/ERT13003d1%20%281%29.pdf#page=9>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [Ostrander Point, 2016, ¶144](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201606/ERT13003d1%20%281%29.pdf#page=48>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ostrander Point, 2016, ¶144](<https://www.omb.gov.on.ca/e-decisions/ERT_eDecisions/201606/ERT13003d1%20%281%29.pdf#page=48>)
 
 **C337** · ¶9, participant status and scope of industry letter (PDF p. 4)
 
@@ -105,7 +105,7 @@ The tribunal considered proposed safeguards and revoked approval for the wind fa
 
 The appeal court restored the finding of serious and irreversible harm to Blanding’s turtles and returned the remedy to the tribunal.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#when-did-an-objection-stop-a-project) · [2015 ONCA 269, ¶101](<https://www.ontariocourts.ca/decisions/2015/2015ONCA0269.pdf#page=32>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [2015 ONCA 269, ¶101](<https://www.ontariocourts.ca/decisions/2015/2015ONCA0269.pdf#page=32>)
 
 **C330** · Appearance list, Nature Canada, South Shore Conservancy and Canadian Wind Energy Association, hearing date (PDF p. 1)
 

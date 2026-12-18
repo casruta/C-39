@@ -10,6 +10,8 @@ When Teck withdrew in February 2020, it cited investor expectations and unresolv
 
 The panel documents the mine design, application history and differing community positions.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Joint Review Panel, 2019, Paras 85–87](<https://static.aer.ca/prd/documents/decisions/2019/2019ABAER008.pdf>)
+
 **D442** · P. 7, table 3, terms of reference, original filing and commencement
 
 > November 24, 2011 Application submitted to AER by Teck Resources Ltd. and SilverBirch Energy
@@ -223,6 +225,8 @@ The panel documents the mine design, application history and differing community
 
 The Union of BC Indian Chiefs asked the federal government to reject Frontier.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Union of BC Indian Chiefs, 2020](<https://www.ubcic.bc.ca/open_letter_ubcic_calls_on_canada_to_reject_the_teck_frontier_oil_sands_mine>)
+
 **D509** · Open letter to Prime Minister and Minister Wilkinson, closing paragraph
 
 > UBCIC calls on the government of Canada to reject
@@ -237,6 +241,8 @@ The Union of BC Indian Chiefs asked the federal government to reject Frontier.
 [Teck Resources Limited](<https://www.teck.com/news/news-releases/2020/teck-withdraws-regulatory-application-for-frontier-project>) · 2020-02-23
 
 Teck withdrew its application and described investor concerns about climate and resource policy.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Teck, 2020](<https://www.teck.com/news/news-releases/2020/teck-withdraws-regulatory-application-for-frontier-project>)
 
 **D517** · Letter to Minister Wilkinson, opening paragraph
 
@@ -261,6 +267,23 @@ Teck withdrew its application and described investor concerns about climate and 
 - [Evidence review · R2-28](../../data/reviews.csv) · D517 — Athabasca Chipewyan First Nation · The panel identified the Nation’s joint commitments with Teck separately from Mikisew’s six proposals, then expressly incorporated enforceable elements (paras. 195–202 and appendix 9, PDF p. 1239). The authorized form requires engagement reports and consideration of input (D505 clauses 7–10). Agreement notices differ in date (paras. 3211, 3213). North-pit mining remained contingent and Teck withdrew.
 - [Evidence review · R2-29](../../data/reviews.csv) · D517, D519, D521 — Alberta Wilderness Association · The association requested federal refusal (D508 p. 1). The provincial authorization to grant approval was already in place. Teck withdrew on February 23, 2020 and the ministers confirmed that Cabinet would make no decision. Teck discussed markets and climate policy without identifying this submission as a cause.
 - [Group action · A-fcffe2498e37](../../data/actions.csv) · D519, D521 — Alberta Federation of Labour · Attributed the exit to a financing challenge linked to government climate policy.
+
+## D508 · Frontier Oil Sands Mine Project, comments to the Minister and Impact Assessment Agency of Canada on potential assessment conditions
+
+[Alberta Wilderness Association](<https://www.albertawilderness.ca/wp-content/uploads/2019/11/20191123_lt_awa_to_ecccminister_iaa_teckfrontier_conditions-1.pdf>) · 2019-11-23
+
+The Alberta Wilderness Association urged Ottawa to refuse the mine.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Alberta Wilderness Association, 2019](<https://www.albertawilderness.ca/wp-content/uploads/2019/11/20191123_lt_awa_to_ecccminister_iaa_teckfrontier_conditions-1.pdf>)
+
+**D508** · P. 1, submission on possible conditions and core request
+
+> AWA urges the federal government to reject Teck’s Frontier mine proposal.
+
+**Use in the analysis**
+
+- [Group action · A-ec801140ff00](../../data/actions.csv) · D508 — Alberta Wilderness Association · Called for federal rejection over biodiversity, ecosystems and Indigenous rights.
+- [Evidence review · R2-29](../../data/reviews.csv) · D508 — Alberta Wilderness Association · The association requested federal refusal (D508 p. 1). The provincial authorization to grant approval was already in place. Teck withdrew on February 23, 2020 and the ministers confirmed that Cabinet would make no decision. Teck discussed markets and climate policy without identifying this submission as a cause.
 
 ## D529 · Frontier Oil Sands Mine Project Update, Volume 1, Project Description
 
@@ -346,21 +369,6 @@ The attached authorization sets out the planned construction, operation and recl
 - [Group action · A-0773159d7f96](../../data/actions.csv) · D505, D506 — Mikisew Cree First Nation · Proposed conditions with Teck and requested oversight. Reserved its ability to withdraw support pending Crown commitments and consultation.
 - [Request · R2-28](../../data/participants.csv) · D505, D506 — Athabasca Chipewyan First Nation · North pit conditions · 2019-10-30
 - [Evidence review · R2-28](../../data/reviews.csv) · D505, D506 — Athabasca Chipewyan First Nation · The panel identified the Nation’s joint commitments with Teck separately from Mikisew’s six proposals, then expressly incorporated enforceable elements (paras. 195–202 and appendix 9, PDF p. 1239). The authorized form requires engagement reports and consideration of input (D505 clauses 7–10). Agreement notices differ in date (paras. 3211, 3213). North-pit mining remained contingent and Teck withdrew.
-
-## D508 · Frontier Oil Sands Mine Project, comments to the Minister and Impact Assessment Agency of Canada on potential assessment conditions
-
-[Alberta Wilderness Association](<https://www.albertawilderness.ca/wp-content/uploads/2019/11/20191123_lt_awa_to_ecccminister_iaa_teckfrontier_conditions-1.pdf>) · 2019-11-23
-
-The Alberta Wilderness Association urged Ottawa to refuse the mine.
-
-**D508** · P. 1, submission on possible conditions and core request
-
-> AWA urges the federal government to reject Teck’s Frontier mine proposal.
-
-**Use in the analysis**
-
-- [Group action · A-ec801140ff00](../../data/actions.csv) · D508 — Alberta Wilderness Association · Called for federal rejection over biodiversity, ecosystems and Indigenous rights.
-- [Evidence review · R2-29](../../data/reviews.csv) · D508 — Alberta Wilderness Association · The association requested federal refusal (D508 p. 1). The provincial authorization to grant approval was already in place. Teck withdrew on February 23, 2020 and the ministers confirmed that Cabinet would make no decision. Teck discussed markets and climate policy without identifying this submission as a cause.
 
 ## D512 · Teck Reports Unaudited Annual and Fourth Quarter Results for 2019
 

@@ -4,43 +4,13 @@
 
 In February 2022, ministers refused the certificate again because risks to fish and water remained unresolved.
 
-## B387 · Morrison Copper/Gold Mine Project, with respect to the application by Pacific Booker Minerals Inc. for an Environmental Assessment Certificate
-
-[British Columbia Environmental Assessment Office](<https://projects.eao.gov.bc.ca/api/document/5888e594817b85ae43cf7b4f/fetch>) · 2012-08-21
-
-The assessment describes a planned average of 130,000 tonnes of concentrate per year.
-
-**B387** · PDF p. 17, Section 2.3, printed p. 15, output
-
-> designed to produce an average of 130,000 tonnes of concentrate per year containing copper and gold.
-
-**B403** · PDF p. 172, Section 11, printed p. 170, July 2011 review response
-
-> including relocation of the overburden stockpile, as requested by Lake Babine Nation.
-
-**Use in the analysis**
-
-- [Project outcome · MOR](../../data/outcomes.csv) · B387, B403 — Refused the certificate again after the first refusal was overturned. A later proposal remained possible.
-
-## B438 · Pacific Booker Minerals Inc. v. British Columbia (Environment), 2013 BCSC 2258
-
-[Supreme Court of British Columbia](<https://www.bccourts.ca/jdb-txt/SC/13/22/2013BCSC2258.htm>) · 2013-12-09
-
-The court found the developer had been denied a fair opportunity to respond and required reconsideration.
-
-**B438** · Para. 150, lost opportunity
-
-> the petitioner ought to have been entitled to know at least the essence of the adverse recommendations
-
-**Use in the analysis**
-
-- [Project outcome · MOR](../../data/outcomes.csv) · B438 — Refused the certificate again after the first refusal was overturned. A later proposal remained possible.
-
 ## B695 · Morrison Mine Environmental Assessment
 
 [Lake Babine Nation](<https://projects.eao.gov.bc.ca/api/document/60c7c7e873b1f100220e879e/fetch>) · 2021-03-23
 
 Lake Babine Nation asked the province to end the additional assessment.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Lake Babine Nation, 2021, PDF p. 1](<https://projects.eao.gov.bc.ca/api/document/60c7c7e873b1f100220e879e/fetch#page=1>)
 
 **B695** · PDF p. 1, Request on continuation
 
@@ -56,48 +26,13 @@ Lake Babine Nation asked the province to end the additional assessment.
 - [Group action · A-2e83864f2ee0](../../data/actions.csv) · B695 — Lake Babine Nation · Requested an end to further assessment, citing risks and ageing evidence.
 - [Group action · A-d820ad912d82](../../data/actions.csv) · B696 — Lake Babine Nation · Asked ministers to consider current salmon information if moving to a decision.
 
-## B714 · Reasons for Decision of the Ministers, Morrison Copper Gold Project, Options for the Further Assessment Order
-
-[British Columbia Ministers of Environment and Climate Change Strategy and Energy, Mines and Low Carbon Innovation](<https://projects.eao.gov.bc.ca/api/document/61aa85b1361161002231d619/fetch>) · 2021-12-02
-
-Ministers compare the company’s case for approval with Indigenous submissions on the next step.
-
-**B714** · PDF p. 3, Section 2.2, PBM position
-
-> would support a positive decision on granting the EAC for the Morrison Mine.
-
-**B715** · PDF p. 3, Section 2.2, Lake Babine position
-
-> Lake Babine Nation also indicated a preference for the Ministers to rescind the Further Assessment Order
-
-**B716** · PDF p. 3, Section 2.2, later position on process
-
-> the Gitanyow Hereditary Chiefs Office and Gitxsan Nation indicated that they do not object to rescinding the Further Assessment Order.
-
-**B718** · PDF p. 3, Section 2.2, weight given to responding parties
-
-> We have considered that all parties which commented either prefer or do not object to the Further Assessment Order being rescinded.
-
-**B719** · PDF p. 3, Section 3, conclusion
-
-> the view of PBM and the affected Indigenous nations, we decided to rescind the Order under Section 17
-
-**B792** · PDF p. 3, Section 2.1, assessment of further time
-
-> we believe that it is unlikely that providing PBM with any further time
-
-**Use in the analysis**
-
-- [Project outcome · MOR](../../data/outcomes.csv) · B714, B715 — Refused the certificate again after the first refusal was overturned. A later proposal remained possible.
-- [Group action · A-2e83864f2ee0](../../data/actions.csv) · B715, B718, B719, B792 — Lake Babine Nation · Requested an end to further assessment, citing risks and ageing evidence.
-- [Group action · A-13f3e7a22da1](../../data/actions.csv) · B716, B718, B719 — Office of the Gitxsan Hereditary Chiefs · Did not object to rescission and asked for current salmon information.
-- [Group action · A-d2370b614bf2](../../data/actions.csv) · B716, B718, B719 — Gitanyow Hereditary Chiefs · Did not object to rescission and asked for current salmon information.
-
 ## B720 · Ministers’ Reasons for Decision, Morrison Copper-Gold Project proposed by Pacific Booker Minerals Inc.
 
 [British Columbia Ministers of Environment and Climate Change Strategy and Energy, Mines and Low Carbon Innovation](<https://projects.eao.gov.bc.ca/api/document/620195dc7255e7002238f171/fetch>) · 2022-02-07
 
 Ministers again refused the certificate, citing risks to water and fish.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [British Columbia, 2022, PDF p. 4](<https://projects.eao.gov.bc.ca/api/document/620195dc7255e7002238f171/fetch#page=4>)
 
 **B720** · PDF p. 1, Operative conclusion, section 17(3)(c)
 
@@ -135,6 +70,75 @@ Ministers again refused the certificate, citing risks to water and fish.
 - [Group action · A-d820ad912d82](../../data/actions.csv) · B800, B809 — Lake Babine Nation · Asked ministers to consider current salmon information if moving to a decision.
 - [Group action · A-13f3e7a22da1](../../data/actions.csv) · B800 — Office of the Gitxsan Hereditary Chiefs · Did not object to rescission and asked for current salmon information.
 - [Group action · A-d2370b614bf2](../../data/actions.csv) · B800 — Gitanyow Hereditary Chiefs · Did not object to rescission and asked for current salmon information.
+
+## B387 · Morrison Copper/Gold Mine Project, with respect to the application by Pacific Booker Minerals Inc. for an Environmental Assessment Certificate
+
+[British Columbia Environmental Assessment Office](<https://projects.eao.gov.bc.ca/api/document/5888e594817b85ae43cf7b4f/fetch>) · 2012-08-21
+
+The assessment describes a planned average of 130,000 tonnes of concentrate per year.
+
+**B387** · PDF p. 17, Section 2.3, printed p. 15, output
+
+> designed to produce an average of 130,000 tonnes of concentrate per year containing copper and gold.
+
+**B403** · PDF p. 172, Section 11, printed p. 170, July 2011 review response
+
+> including relocation of the overburden stockpile, as requested by Lake Babine Nation.
+
+**Use in the analysis**
+
+- [Project outcome · MOR](../../data/outcomes.csv) · B387, B403 — Refused the certificate again after the first refusal was overturned. A later proposal remained possible.
+
+## B438 · Pacific Booker Minerals Inc. v. British Columbia (Environment), 2013 BCSC 2258
+
+[Supreme Court of British Columbia](<https://www.bccourts.ca/jdb-txt/SC/13/22/2013BCSC2258.htm>) · 2013-12-09
+
+The court found the developer had been denied a fair opportunity to respond and required reconsideration.
+
+**B438** · Para. 150, lost opportunity
+
+> the petitioner ought to have been entitled to know at least the essence of the adverse recommendations
+
+**Use in the analysis**
+
+- [Project outcome · MOR](../../data/outcomes.csv) · B438 — Refused the certificate again after the first refusal was overturned. A later proposal remained possible.
+
+## B714 · Reasons for Decision of the Ministers, Morrison Copper Gold Project, Options for the Further Assessment Order
+
+[British Columbia Ministers of Environment and Climate Change Strategy and Energy, Mines and Low Carbon Innovation](<https://projects.eao.gov.bc.ca/api/document/61aa85b1361161002231d619/fetch>) · 2021-12-02
+
+Ministers compare the company’s case for approval with Indigenous submissions on the next step.
+
+**B714** · PDF p. 3, Section 2.2, PBM position
+
+> would support a positive decision on granting the EAC for the Morrison Mine.
+
+**B715** · PDF p. 3, Section 2.2, Lake Babine position
+
+> Lake Babine Nation also indicated a preference for the Ministers to rescind the Further Assessment Order
+
+**B716** · PDF p. 3, Section 2.2, later position on process
+
+> the Gitanyow Hereditary Chiefs Office and Gitxsan Nation indicated that they do not object to rescinding the Further Assessment Order.
+
+**B718** · PDF p. 3, Section 2.2, weight given to responding parties
+
+> We have considered that all parties which commented either prefer or do not object to the Further Assessment Order being rescinded.
+
+**B719** · PDF p. 3, Section 3, conclusion
+
+> the view of PBM and the affected Indigenous nations, we decided to rescind the Order under Section 17
+
+**B792** · PDF p. 3, Section 2.1, assessment of further time
+
+> we believe that it is unlikely that providing PBM with any further time
+
+**Use in the analysis**
+
+- [Project outcome · MOR](../../data/outcomes.csv) · B714, B715 — Refused the certificate again after the first refusal was overturned. A later proposal remained possible.
+- [Group action · A-2e83864f2ee0](../../data/actions.csv) · B715, B718, B719, B792 — Lake Babine Nation · Requested an end to further assessment, citing risks and ageing evidence.
+- [Group action · A-13f3e7a22da1](../../data/actions.csv) · B716, B718, B719 — Office of the Gitxsan Hereditary Chiefs · Did not object to rescission and asked for current salmon information.
+- [Group action · A-d2370b614bf2](../../data/actions.csv) · B716, B718, B719 — Gitanyow Hereditary Chiefs · Did not object to rescission and asked for current salmon information.
 
 ## B736 · Lake Babine celebrates BC’s rejection of proposed Morrison Mine
 

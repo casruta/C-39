@@ -10,6 +10,8 @@ In December 2017, provincial ministers George Heyman and Michelle Mungall cited 
 
 The Nation withheld consent for the mine at Pípsell.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Stk’emlúpsemc te Secwépemc Nation, 2017, PDF p. 1](<https://projects.eao.gov.bc.ca/api/document/5a32ce707ac1060019ca0cf6/fetch#page=1>)
+
 **B300** · PDF p. 1, Opening, decision
 
 > Stk’emlúpsemc te Secwépemc Nation (SSN) does not give its free, prior and informed consent to the development
@@ -32,6 +34,10 @@ The Nation withheld consent for the mine at Pípsell.
 [British Columbia Ministers of Environment and Climate Change Strategy and Energy, Mines and Petroleum Resources](<https://projects.eao.gov.bc.ca/api/document/5a32ceeb7ac1060019ca0d3c/fetch>) · 2017-12-13
 
 B.C. ministers explain why the mine’s effects on culture and rights weighed against a certificate.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [British Columbia, 2017, PDF p. 5](<https://projects.eao.gov.bc.ca/api/document/5a32ceeb7ac1060019ca0d3c/fetch#page=5>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [British Columbia, 2017, PDF p. 1](<https://projects.eao.gov.bc.ca/api/document/5a32ceeb7ac1060019ca0d3c/fetch#page=1>)
 
 **B305** · PDF p. 1, Operative finding, s. 17(3)(c)
 

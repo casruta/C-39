@@ -4,32 +4,13 @@
 
 Canada approved the terminal with conditions in September 2016. In July 2017, PETRONAS and its partners cancelled the project, citing prolonged low prices and changes in the industry.
 
-## D358 · PETRONAS and Partners Will Not Proceed with Pacific Northwest LNG Project
-
-[PETRONAS](<https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project>) · 2017-07-26
-
-PETRONAS and its partners cited prolonged low prices and industry changes when declining to build.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [PETRONAS, 2017](<https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project>)
-
-**D358** · Kuala Lumpur dateline, July 26 and first three paragraphs, decision and reasons
-
-> the extremely challenging environment brought about by the prolonged depressed prices and shifts in the energy industry
-
-**D359** · Opening and fourth paragraph, specific site, continuing development options
-
-> PETRONAS and its partners have decided not to proceed with the Pacific NorthWest LNG project at Port Edward
-
-**Use in the analysis**
-
-- [Project outcome · PNW](../../data/outcomes.csv) · D358, D359 — Declined to proceed after approval. The partners cited weak prices and industry changes.
-- [Evidence review · R2-34](../../data/reviews.csv) · D358 — Wilderness Committee · Federal approval with conditions defeated the refusal request despite identified greenhouse gas effects. The later sponsor decision cited market conditions. The group’s statement cannot establish its role in cancellation.
-
 ## D307 · Pacific Northwest LNG Project, Comments on Draft Environmental Impact Statement Guidelines
 
 [Gitanyow Hereditary Chiefs](<https://projects.eao.gov.bc.ca/api/public/document/5886904be036fb0105768a50/download>) · 2013-05-08
 
 Gitanyow Hereditary Chiefs requested wider assessment and consultation over salmon and fishing rights.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Gitanyow Hereditary Chiefs, 2013](<https://projects.eao.gov.bc.ca/api/public/document/5886904be036fb0105768a50/download>)
 
 **D307** · Pp. 1–2, Flora Bank, fishing rights, draft section 9.2 and requested change
 
@@ -41,31 +22,13 @@ Gitanyow Hereditary Chiefs requested wider assessment and consultation over salm
 - [Request · R2-33](../../data/participants.csv) · D307 — Gitanyow Hereditary Chiefs · Consultation list · 2016-01
 - [Evidence review · R2-33](../../data/reviews.csv) · D307 — Gitanyow Hereditary Chiefs · The Chiefs identified risks to Kitwanga salmon and upriver fishing rights in May 2013 (D307 pp. 1–2). The Agency expressly attributed its January 2016 addition of four groups, naming the Chiefs, to those concerns (D332 printed p. 22 and PDF pp. 173, 176). Consultation began late. The funding invitation proves no payment, and reliance on this letter alone is unproved.
 
-## D341 · B.C. First Nations Leaders Set Record Straight on Misleading Claims of Support for Petronas’ Pacific Northwest LNG – Call on Trudeau to reject project
-
-[Union of BC Indian Chiefs](<https://www.ubcic.bc.ca/petronas_skeenasalmon>) · 2016-04-19
-
-Gitwilgyoots hereditary chief Yahaan and other leaders called for rejection of the terminal.
-
-**D341** · Opening three paragraphs and quote attributed to Gitwilgyoots hereditary chief Yahaan
-
-> As the proper title holders and decision-makers for Lelu Island and Flora Bank, we have not been properly consulted.
-
-**D342** · Delegation’s request, quotes from the Union president, Gitxsan hereditary leader and Chief NaMoks
-
-> They called upon the federal government to reject the project.
-
-**Use in the analysis**
-
-- [Project outcome · PNW](../../data/outcomes.csv) · D341 — Declined to proceed after approval. The partners cited weak prices and industry changes.
-- [Group action · A-a2e8e3e01dae](../../data/actions.csv) · D341, D342 — Gitwilgyoots hereditary chief Yahaan · Challenged the adequacy of consultation and called for federal rejection.
-- [Group action · A-8150155442bc](../../data/actions.csv) · D342 — Union of BC Indian Chiefs president and Office of the Wet’suwet’en Chief NaMoks · Opposed development and challenged claims of widespread consent.
-
 ## D312 · Pacific NorthWest LNG Project, Environmental Assessment Report
 
 [Canadian Environmental Assessment Agency](<https://publications.gc.ca/collections/collection_2016/acee-ceaa/En106-136-2015-eng.pdf>) · 2016-09
 
 The assessment records design changes and extension of consultation to communities upriver.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Canadian Environmental Assessment Agency, 2016, p. 22](<https://publications.gc.ca/collections/collection_2016/acee-ceaa/En106-136-2015-eng.pdf>)
 
 **D312** · Section 2.2, printed p. 11, public comments, October 6 changes, camp and berths
 
@@ -124,6 +87,10 @@ The assessment records design changes and extension of consultation to communiti
 
 B.C. welcomed the federal decision to approve the terminal subject to conditions.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [British Columbia, 2016](<https://news.gov.bc.ca/releases/2016PREM0114-001829>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [British Columbia, 2016](<https://news.gov.bc.ca/releases/2016PREM0114-001829>)
+
 **D348** · Premier’s statement on federal approval, conditions and outstanding investment decision
 
 > The Province of British Columbia welcomes today’s decision by the federal government to approve Pacific NorthWest LNG
@@ -142,6 +109,8 @@ B.C. welcomed the federal decision to approve the terminal subject to conditions
 
 PETRONAS said it would review the conditions before deciding whether to invest.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [PETRONAS, 2016](<https://www.petronas.com/media/media-releases/press-statement-conditional-approval-government-canada-pnw-lng-project>)
+
 **D349** · Response on September 28, 2016 to conditional approval
 
 > study the conditions imposed by the Canadian authorities and conduct a total review of the proposed project
@@ -149,6 +118,66 @@ PETRONAS said it would review the conditions before deciding whether to invest.
 **Use in the analysis**
 
 - [Project outcome · PNW](../../data/outcomes.csv) · D349 — Declined to proceed after approval. The partners cited weak prices and industry changes.
+
+## D358 · PETRONAS and Partners Will Not Proceed with Pacific Northwest LNG Project
+
+[PETRONAS](<https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project>) · 2017-07-26
+
+PETRONAS and its partners cited prolonged low prices and industry changes when declining to build.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [PETRONAS, 2017](<https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [PETRONAS, 2017](<https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project>)
+
+**D358** · Kuala Lumpur dateline, July 26 and first three paragraphs, decision and reasons
+
+> the extremely challenging environment brought about by the prolonged depressed prices and shifts in the energy industry
+
+**D359** · Opening and fourth paragraph, specific site, continuing development options
+
+> PETRONAS and its partners have decided not to proceed with the Pacific NorthWest LNG project at Port Edward
+
+**Use in the analysis**
+
+- [Project outcome · PNW](../../data/outcomes.csv) · D358, D359 — Declined to proceed after approval. The partners cited weak prices and industry changes.
+- [Evidence review · R2-34](../../data/reviews.csv) · D358 — Wilderness Committee · Federal approval with conditions defeated the refusal request despite identified greenhouse gas effects. The later sponsor decision cited market conditions. The group’s statement cannot establish its role in cancellation.
+
+## D336 · “Irreversible” damage to climate means Pacific NorthWest LNG must be stopped
+
+[Wilderness Committee](<https://www.wildernesscommittee.org/news/irreversible-damage-climate-means-pacific-northwest-lng-must-be-stopped>) · 2016-02-11
+
+The Wilderness Committee called for refusal on climate grounds.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Wilderness Committee, 2016](<https://www.wildernesscommittee.org/news/irreversible-damage-climate-means-pacific-northwest-lng-must-be-stopped>)
+
+**D336** · Opening paragraph, response to draft report on climate effects
+
+> the Pacific NorthWest LNG terminal must be rejected due to its climate impact, says the Wilderness Committee.
+
+**Use in the analysis**
+
+- [Group action · A-32d7654c4d56](../../data/actions.csv) · D336 — Wilderness Committee · Backed a rejection request, then urged refusal on climate grounds in February 2016.
+- [Evidence review · R2-34](../../data/reviews.csv) · D336 — Wilderness Committee · Federal approval with conditions defeated the refusal request despite identified greenhouse gas effects. The later sponsor decision cited market conditions. The group’s statement cannot establish its role in cancellation.
+
+## D341 · B.C. First Nations Leaders Set Record Straight on Misleading Claims of Support for Petronas’ Pacific Northwest LNG – Call on Trudeau to reject project
+
+[Union of BC Indian Chiefs](<https://www.ubcic.bc.ca/petronas_skeenasalmon>) · 2016-04-19
+
+Gitwilgyoots hereditary chief Yahaan and other leaders called for rejection of the terminal.
+
+**D341** · Opening three paragraphs and quote attributed to Gitwilgyoots hereditary chief Yahaan
+
+> As the proper title holders and decision-makers for Lelu Island and Flora Bank, we have not been properly consulted.
+
+**D342** · Delegation’s request, quotes from the Union president, Gitxsan hereditary leader and Chief NaMoks
+
+> They called upon the federal government to reject the project.
+
+**Use in the analysis**
+
+- [Project outcome · PNW](../../data/outcomes.csv) · D341 — Declined to proceed after approval. The partners cited weak prices and industry changes.
+- [Group action · A-a2e8e3e01dae](../../data/actions.csv) · D341, D342 — Gitwilgyoots hereditary chief Yahaan · Challenged the adequacy of consultation and called for federal rejection.
+- [Group action · A-8150155442bc](../../data/actions.csv) · D342 — Union of BC Indian Chiefs president and Office of the Wet’suwet’en Chief NaMoks · Opposed development and challenged claims of widespread consent.
 
 ## D331 · 80 voices strong: No LNG on Lelu Island, BC
 
@@ -164,21 +193,6 @@ Signatories urged rejection of the proposed terminal on Lelu Island.
 
 - [Group action · A-32d7654c4d56](../../data/actions.csv) · D331 — Wilderness Committee · Backed a rejection request, then urged refusal on climate grounds in February 2016.
 - [Evidence review · R2-34](../../data/reviews.csv) · D331 — Wilderness Committee · Federal approval with conditions defeated the refusal request despite identified greenhouse gas effects. The later sponsor decision cited market conditions. The group’s statement cannot establish its role in cancellation.
-
-## D336 · “Irreversible” damage to climate means Pacific NorthWest LNG must be stopped
-
-[Wilderness Committee](<https://www.wildernesscommittee.org/news/irreversible-damage-climate-means-pacific-northwest-lng-must-be-stopped>) · 2016-02-11
-
-The Wilderness Committee called for refusal on climate grounds.
-
-**D336** · Opening paragraph, response to draft report on climate effects
-
-> the Pacific NorthWest LNG terminal must be rejected due to its climate impact, says the Wilderness Committee.
-
-**Use in the analysis**
-
-- [Group action · A-32d7654c4d56](../../data/actions.csv) · D336 — Wilderness Committee · Backed a rejection request, then urged refusal on climate grounds in February 2016.
-- [Evidence review · R2-34](../../data/reviews.csv) · D336 — Wilderness Committee · Federal approval with conditions defeated the refusal request despite identified greenhouse gas effects. The later sponsor decision cited market conditions. The group’s statement cannot establish its role in cancellation.
 
 ## D352 · Historic agreement with First Nations strengthens environmental protection
 

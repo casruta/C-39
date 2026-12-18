@@ -1,18 +1,18 @@
 {
   "sha256": {
-    "en": "e6a2473eb06dca4028d757924b5ff26d39e498f8ad76b4981ac6c83a147086b7",
-    "fr": "c586d65705360ce0a6b268a3f06f94694d7a3c0a98490ba810a35ff9188f3851",
+    "en": "1bae50b3134819a65f46abf42b78768792d6e8e29ed886928e5feb0630ba2672",
+    "fr": "89b49932bca31d3ecf47f91af5f0fade122b6a13bb1412a28eb669773d858536",
     "lexicon": "40b7f07d32944f2dcca5fc4b50bde8766d16b66f5d176e9e8d1dfaa86336b52b",
     "passages": "13f619916ac7abd38fad00ecf4b94c4cc0f2f5e790fde4aadb4f358f5f8231cb"
   },
   "reader": {
-    "name": "firstreader (AI)",
+    "name": "narrativereader (AI)",
     "decision": "pass",
-    "notes": "Read isolated chart and table, first sentences, both complete drafts and final changes. Confirmed the overlap within files, the 17 case limit, the reasons for three interventions and the distinction between a report deadline and a final decision."
+    "notes": "Read the chart, table and openings before both drafts. Rechecked the date range, overlap question, five developer decisions, consultation limits and conclusion after revisions."
   },
   "verifier": {
-    "name": "evidencecheck (AI)",
+    "name": "records (AI)",
     "decision": "pass",
-    "notes": "Recomputed outcomes and all bar counts from 210 actions. Matched non-legislative citations to archived file hashes and reviewed parliamentary records, tribunal and court findings, named actors and timings in both languages. Verified the final B212 and B237 clarification."
+    "notes": "Recomputed 17 outcomes and the chart counts. Verified 96 cited case records against archived hashes, the legislative history and the bill text. Checked the names, interventions and developer accounts in both languages, including the corrected D242 locator and D517 letter."
   }
 }

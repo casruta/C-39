@@ -4,52 +4,15 @@
 
 Ministers agreed in July 2016 and left the door open to a new application with a clearer schedule.
 
-## B325 · Kiggavik Project, Final Environmental Impact Statement, Tier 1 Volume 1, Main Document, part 1
-
-[AREVA Resources Canada Inc.](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=278658&applicationid=123967>) · 2014-09
-
-AREVA projected annual output of 3,200 to 3,800 tonnes of uranium.
-
-**B325** · PDF p. 5, Project Fact Sheet, mill
-
-> to produce 3,200 to 3,800 tonnes uranium (8.3 to 9.9 million lbs U3O8) per year
-
-**B328** · PDF p. 5, Project Fact Sheet, excavation methods
-
-> The three Kiggavik deposits and the Andrew Lake deposit will be mined by truck-shovel open pit, while End Grid will be an underground mine.
-
-**Use in the analysis**
-
-- [Project outcome · KIG](../../data/outcomes.csv) · B325, B328 — Accepted the recommendation against proceeding at that time. Resubmission remained possible.
-
-## B543 · Hearing regarding the Review of AREVA Resources Canada Incorporated’s Kiggavik Uranium Mine Project, 09MN003, transcript volume 1
-
-[Nunavut Impact Review Board](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=279271&applicationid=123967>) · 2015-03-03
-
-The board denied a motion to suspend review but heard arguments about the uncertain start date.
-
-**B543** · PDF p. 36, Transcript p. 36, line 16, HTO motion 2
-
-> suspend the review of the AREVA Resources Canada
-
-**B544** · PDF p. 50, Transcript p. 50, line 26, ruling
-
-> suspend the review, the motion is not granted
-
-**B545** · PDF p. 51, Transcript p. 51, line 2, reasons
-
-> consider the absence of a definite project start date
-
-**Use in the analysis**
-
-- [Evidence review · R1-12](../../data/reviews.csv) · B543, B544, B545 — Baker Lake Hunters and Trappers Organization · The chair denied motion 2 at hearing transcript pp. 50–51. The Board could consider timing while continuing the hearing. Its later reliance on an unknown start date did not convert that denial into an adjournment.
-- [Project outcome · KIG](../../data/outcomes.csv) · B544 — Accepted the recommendation against proceeding at that time. Resubmission remained possible.
-
 ## B348 · Final Hearing Report, Kiggavik Uranium Mine Project, AREVA Resources Canada Incorporated, NIRB File No. 09MN003
 
 [Nunavut Impact Review Board](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=279296&applicationid=123967>) · 2015-05-08
 
 The board examined whether evidence would still be current by the time uranium mining began.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Nunavut Impact Review Board, 2015, PDF p. 43](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=279296&applicationid=123967#page=43>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Nunavut Impact Review Board, 2015, PDF p. 315](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=279296&applicationid=123967#page=315>)
 
 **B348** · PDF p. 43, §1.8, submissions framing start-date issue
 
@@ -104,6 +67,10 @@ The board examined whether evidence would still be current by the time uranium m
 
 Ministers accepted the board’s recommendation against proceeding without a firmer construction schedule.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Federal ministers, 2016, PDF p. 1](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=304213&applicationid=123967#page=1>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [Federal ministers, 2016, PDF p. 3](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=304213&applicationid=123967#page=3>)
+
 **B572** · PDF p. 1, Operative paragraph
 
 > pursuant to Section 12.5.7(a) of the Nunavut Land Claims Agreement, we accept the Board's determination
@@ -126,6 +93,47 @@ Ministers accepted the board’s recommendation against proceeding without a fir
 - [Project outcome · KIG](../../data/outcomes.csv) · B573, B577 — Accepted the recommendation against proceeding at that time. Resubmission remained possible.
 - [Group action · A-20e73c8e3b84](../../data/actions.csv) · B573, B574 — Nunavummiut Makitagunarningit · Urged the minister to decline the proposal. Date from registry filename.
 - [Evidence review · R1-11](../../data/reviews.csv) · B573, B577 — Nunavummiut Makitagunarningit · The Board recommended against approval at that time. The Board expressly rejected Makita’s categorical safety case on pp. 14 and 265. Its treatment of the distinct project-readiness argument does not establish reliance on this submission. Other parties independently raised timing. Ministers left resubmission open.
+
+## B325 · Kiggavik Project, Final Environmental Impact Statement, Tier 1 Volume 1, Main Document, part 1
+
+[AREVA Resources Canada Inc.](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=278658&applicationid=123967>) · 2014-09
+
+AREVA projected annual output of 3,200 to 3,800 tonnes of uranium.
+
+**B325** · PDF p. 5, Project Fact Sheet, mill
+
+> to produce 3,200 to 3,800 tonnes uranium (8.3 to 9.9 million lbs U3O8) per year
+
+**B328** · PDF p. 5, Project Fact Sheet, excavation methods
+
+> The three Kiggavik deposits and the Andrew Lake deposit will be mined by truck-shovel open pit, while End Grid will be an underground mine.
+
+**Use in the analysis**
+
+- [Project outcome · KIG](../../data/outcomes.csv) · B325, B328 — Accepted the recommendation against proceeding at that time. Resubmission remained possible.
+
+## B543 · Hearing regarding the Review of AREVA Resources Canada Incorporated’s Kiggavik Uranium Mine Project, 09MN003, transcript volume 1
+
+[Nunavut Impact Review Board](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=279271&applicationid=123967>) · 2015-03-03
+
+The board denied a motion to suspend review but heard arguments about the uncertain start date.
+
+**B543** · PDF p. 36, Transcript p. 36, line 16, HTO motion 2
+
+> suspend the review of the AREVA Resources Canada
+
+**B544** · PDF p. 50, Transcript p. 50, line 26, ruling
+
+> suspend the review, the motion is not granted
+
+**B545** · PDF p. 51, Transcript p. 51, line 2, reasons
+
+> consider the absence of a definite project start date
+
+**Use in the analysis**
+
+- [Evidence review · R1-12](../../data/reviews.csv) · B543, B544, B545 — Baker Lake Hunters and Trappers Organization · The chair denied motion 2 at hearing transcript pp. 50–51. The Board could consider timing while continuing the hearing. Its later reliance on an unknown start date did not convert that denial into an adjournment.
+- [Project outcome · KIG](../../data/outcomes.csv) · B544 — Accepted the recommendation against proceeding at that time. Resubmission remained possible.
 
 ## B556 · Technical Review Comments on AREVA’s Kiggavik proposal
 

@@ -10,6 +10,8 @@ A new panel restarted the review and kept the applications open. Energy East Pip
 
 Transition Initiative Kenora asked panel members to step aside over concerns about bias.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Transition Initiative Kenora, 2016, paras. 4 and 7](<https://ecojustice.ca/wp-content/uploads/2016/08/2016-08-22-Notice-of-Motion-re-Recusal-motion.pdf#page=2>)
+
 **D242** · Motion p. 1, remedies A–C
 
 > Alternatively, if Members Gauthier and Mercier do not recuse
@@ -27,6 +29,8 @@ Transition Initiative Kenora asked panel members to step aside over concerns abo
 [National Energy Board](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3052021>) · 2016-09-09
 
 The hearing panel stepped aside and suspended the hearing pending replacement.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [National Energy Board, 2016, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3052021>)
 
 **D241** · Ruling 28 p. 1, items 1–7
 
@@ -62,6 +66,12 @@ The hearing panel stepped aside and suspended the hearing pending replacement.
 [National Energy Board](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887>) · 2017-01-27
 
 The new panel voided earlier procedural decisions and restarted review while retaining the applications.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [National Energy Board, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [National Energy Board, 2017, p. 2](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [National Energy Board, 2017, p. 3](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887>)
 
 **D247** · Ruling 1 p. 1, preamble and footnote 1
 
@@ -107,6 +117,10 @@ The new panel voided earlier procedural decisions and restarted review while ret
 
 The applicants cited uncertainty over scope, time and cost when withdrawing their applications.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Energy East and TransCanada, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3336063>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-would-bill-c-39-change) · [Energy East and TransCanada, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3336063>)
+
 **D267** · English p. 1, penultimate paragraph and jurisdiction
 
 > uncertainty around the scope, timing and cost associated with the regulatory review of the Projects
@@ -120,6 +134,101 @@ The applicants cited uncertainty over scope, time and cost when withdrawing thei
 - [Project outcome · EAS](../../data/outcomes.csv) · D267, D268 — Withdrew the applications. The earlier motions led to a hearing restart.
 - [Group action · A-c3295e7ff7af](../../data/actions.csv) · D268 — Wolastoq Grand Chief Spasaqsit Possesom · Welcomed the decision and cited risks to waterways, fish and people.
 - [Group action · A-c85b4cbabd70](../../data/actions.csv) · D268 — Indigenous Climate Action and Indigenous Environmental Network · Welcomed the withdrawal and credited organizing by First Nations.
+
+## D257 · Letter of Comment, Energy East and Eastern Mainline List of Issues and EA Scope, A83994-1
+
+[Nipissing First Nation](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3283281>) · 2017-05-30
+
+Nipissing First Nation asked the Board to consider emissions associated with production and use.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Nipissing First Nation, 2017, Requested change 4](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3283281>)
+
+**D257** · Requested change 4, Energy East, previous hearing and proposed scope
+
+> production resulting from project operations (upstream emissions) and changes to the amount of oil consumption
+
+**Use in the analysis**
+
+- [Group action · A-cfd70c2a5c00](../../data/actions.csv) · D257 — Nipissing First Nation · Asked the Board to assess induced upstream production and downstream consumption emissions.
+
+## D258 · Commentaires du Centre québécois du droit de l’environnement sur les listes de questions provisoires
+
+[Centre québécois du droit de l’environnement](<https://cqde.org/wp-content/uploads/2025/08/Commentaires-du-CQDE-sur-linclusion-des-considerations-climatiques-dans-levaluation-du-projet-de-pipeline-Energie-Est-a-lONE.pdf>) · 2017-05-31
+
+The Quebec environmental law centre argued for a comprehensive assessment of upstream emissions.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Centre québécois du droit de l’environnement, 2017, Recommendations 6–8](<https://cqde.org/wp-content/uploads/2025/08/Commentaires-du-CQDE-sur-linclusion-des-considerations-climatiques-dans-levaluation-du-projet-de-pipeline-Energie-Est-a-lONE.pdf>)
+
+**D258** · Recommendations 6–8, completeness of GHG analysis
+
+> Les évaluations des émissions de GES en amont doivent être complètes
+
+**D287** · P. 1, prior legal action, proceeding in 2016
+
+> déposé un recours en jugement déclaratoire à l’encontre de TransCanada Pipelines Ltée
+
+**D295** · P. 2, opening comments, opposition in spring 2016
+
+> prenait position contre le projet Énergie Est sur la base de nos engagements collectifs
+
+**D296** · P. 2, second comments paragraph, draft treatment of climate issues
+
+> le premier pas de l’Office à inclure les émissions de GES en amont et en aval
+
+**Use in the analysis**
+
+- [Group action · A-71344420812b](../../data/actions.csv) · D258, D295, D296 — Centre québécois du droit de l’environnement · Reiterated opposition, welcomed proposed indirect emissions review and recommended detailed upstream coverage.
+- [Evidence review · R2-26](../../data/reviews.csv) · D258, D295, D296 — Centre québécois du droit de l’environnement · The draft already contemplated indirect emissions. The Board included incremental upstream, downstream and third-party electricity emissions in public interest and environmental review, citing public interest and governmental action. Neither reliance on CQDE nor adoption of its detailed approach is shown.
+- [Group action · A-e6a0bc9c2c58](../../data/actions.csv) · D287 — Centre québécois du droit de l’environnement and partners · Sought a declaration that the provincial environmental assessment procedure applied. Counsel accepted suspension of the case.
+- [Evidence review · R2-22](../../data/reviews.csv) · D287 — Centre québécois du droit de l’environnement and partners · Counsel accepted suspension on May 6 after an April 21 letter offering voluntary participation under reservation. The proponent disputed applicability. Counsel reserved the option to seek resumption. The sponsor linked its filing to ministry contact. No declaration or distinct applicant influence is established. See the additional evidence in the review.
+- [Group action · A-cfd70c2a5c00](../../data/actions.csv) · D296 — Nipissing First Nation · Asked the Board to assess induced upstream production and downstream consumption emissions.
+
+## D260 · Energy East and Eastern Mainline, Lists of Issues and Factors and Scope of the Factors for the Environmental Assessments, A85619-1
+
+[National Energy Board](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3320560>) · 2017-08-23
+
+The Board included upstream and downstream emissions in its review and explained its reasoning.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [National Energy Board, 2017, section 1.2.1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3320560>)
+
+**D260** · P. 3, section 1.2.1, rationale
+
+> increasing public interest in GHG emissions, together with increasing governmental actions and commitments
+
+**D261** · P. 3, section 1.2.1, indirect emissions in public interest review
+
+> incremental upstream and incremental downstream GHG emissions, as well as incremental emissions resulting from third-party electricity generation
+
+**D294** · P. 3, section 1.2 opening, additional issues in May draft
+
+> the Board sought specific comments on a series of additional issues
+
+**Use in the analysis**
+
+- [Group action · A-cfd70c2a5c00](../../data/actions.csv) · D260, D261, D294 — Nipissing First Nation · Asked the Board to assess induced upstream production and downstream consumption emissions.
+- [Group action · A-71344420812b](../../data/actions.csv) · D260, D261 — Centre québécois du droit de l’environnement · Reiterated opposition, welcomed proposed indirect emissions review and recommended detailed upstream coverage.
+- [Evidence review · R2-26](../../data/reviews.csv) · D260, D261 — Centre québécois du droit de l’environnement · The draft already contemplated indirect emissions. The Board included incremental upstream, downstream and third-party electricity emissions in public interest and environmental review, citing public interest and governmental action. Neither reliance on CQDE nor adoption of its detailed approach is shown.
+
+## D274 · First Nations organizing leads to TransCanada Ending Its East Energy East Pipeline and Eastern Mainline proposals. – Indigenous Environmental Network
+
+[Indigenous Climate Action and Indigenous Environmental Network](<https://www.ienearth.org/first-nations-organizing-leads-to-transcanada-ending-its-east-energy-east-pipeline-and-eastern-mainline-proposals/>) · 2017-10-05
+
+Indigenous Climate Action credited First Nations organizing for the withdrawal. This is the group’s interpretation.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Indigenous Climate Action & Indigenous Environmental Network, 2017](<https://www.ienearth.org/first-nations-organizing-leads-to-transcanada-ending-its-east-energy-east-pipeline-and-eastern-mainline-proposals/>)
+
+**D274** · Headline, joint response and first statement
+
+> First Nations organizing leads to TransCanada Ending
+
+**D275** · Statement by Wolastoq Grand Chief Spasaqsit Possesom
+
+> Energy East Project was a major concern for the safety of our waterways
+
+**Use in the analysis**
+
+- [Group action · A-c85b4cbabd70](../../data/actions.csv) · D274 — Indigenous Climate Action and Indigenous Environmental Network · Welcomed the withdrawal and credited organizing by First Nations.
+- [Group action · A-c3295e7ff7af](../../data/actions.csv) · D275 — Wolastoq Grand Chief Spasaqsit Possesom · Welcomed the decision and cited risks to waterways, fish and people.
 
 ## D270 · TransCanada Announces Termination of Energy East Pipeline and Eastern Mainline Projects
 
@@ -295,50 +404,6 @@ The Board records Grand Council Treaty #3’s objections to allowing a reply.
 
 - [Group action · A-bc9c4e033062](../../data/actions.csv) · D253 — Grand Council Treaty #3 · Opposed the applicants’ extra reply period.
 
-## D257 · Letter of Comment, Energy East and Eastern Mainline List of Issues and EA Scope, A83994-1
-
-[Nipissing First Nation](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3283281>) · 2017-05-30
-
-Nipissing First Nation asked the Board to consider emissions associated with production and use.
-
-**D257** · Requested change 4, Energy East, previous hearing and proposed scope
-
-> production resulting from project operations (upstream emissions) and changes to the amount of oil consumption
-
-**Use in the analysis**
-
-- [Group action · A-cfd70c2a5c00](../../data/actions.csv) · D257 — Nipissing First Nation · Asked the Board to assess induced upstream production and downstream consumption emissions.
-
-## D258 · Commentaires du Centre québécois du droit de l’environnement sur les listes de questions provisoires
-
-[Centre québécois du droit de l’environnement](<https://cqde.org/wp-content/uploads/2025/08/Commentaires-du-CQDE-sur-linclusion-des-considerations-climatiques-dans-levaluation-du-projet-de-pipeline-Energie-Est-a-lONE.pdf>) · 2017-05-31
-
-The Quebec environmental law centre argued for a comprehensive assessment of upstream emissions.
-
-**D258** · Recommendations 6–8, completeness of GHG analysis
-
-> Les évaluations des émissions de GES en amont doivent être complètes
-
-**D287** · P. 1, prior legal action, proceeding in 2016
-
-> déposé un recours en jugement déclaratoire à l’encontre de TransCanada Pipelines Ltée
-
-**D295** · P. 2, opening comments, opposition in spring 2016
-
-> prenait position contre le projet Énergie Est sur la base de nos engagements collectifs
-
-**D296** · P. 2, second comments paragraph, draft treatment of climate issues
-
-> le premier pas de l’Office à inclure les émissions de GES en amont et en aval
-
-**Use in the analysis**
-
-- [Group action · A-71344420812b](../../data/actions.csv) · D258, D295, D296 — Centre québécois du droit de l’environnement · Reiterated opposition, welcomed proposed indirect emissions review and recommended detailed upstream coverage.
-- [Evidence review · R2-26](../../data/reviews.csv) · D258, D295, D296 — Centre québécois du droit de l’environnement · The draft already contemplated indirect emissions. The Board included incremental upstream, downstream and third-party electricity emissions in public interest and environmental review, citing public interest and governmental action. Neither reliance on CQDE nor adoption of its detailed approach is shown.
-- [Group action · A-e6a0bc9c2c58](../../data/actions.csv) · D287 — Centre québécois du droit de l’environnement and partners · Sought a declaration that the provincial environmental assessment procedure applied. Counsel accepted suspension of the case.
-- [Evidence review · R2-22](../../data/reviews.csv) · D287 — Centre québécois du droit de l’environnement and partners · Counsel accepted suspension on May 6 after an April 21 letter offering voluntary participation under reservation. The proponent disputed applicability. Counsel reserved the option to seek resumption. The sponsor linked its filing to ministry contact. No declaration or distinct applicant influence is established. See the additional evidence in the review.
-- [Group action · A-cfd70c2a5c00](../../data/actions.csv) · D296 — Nipissing First Nation · Asked the Board to assess induced upstream production and downstream consumption emissions.
-
 ## D254 · Energy East and Eastern Mainline, Ruling No. 7, Grand Council Treaty #3 request for right to reply, A84229-1
 
 [National Energy Board](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3287679>) · 2017-06-06
@@ -361,46 +426,3 @@ The Board allowed the applicants to respond.
 
 - [Group action · A-bc9c4e033062](../../data/actions.csv) · D254 — Grand Council Treaty #3 · Opposed the applicants’ extra reply period.
 - [Group action · A-7b6baca4c14a](../../data/actions.csv) · D255, D256 — Grand Council Treaty #3 · Asked for an extension to July 5 to respond to the applicants and others.
-
-## D260 · Energy East and Eastern Mainline, Lists of Issues and Factors and Scope of the Factors for the Environmental Assessments, A85619-1
-
-[National Energy Board](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3320560>) · 2017-08-23
-
-The Board included upstream and downstream emissions in its review and explained its reasoning.
-
-**D260** · P. 3, section 1.2.1, rationale
-
-> increasing public interest in GHG emissions, together with increasing governmental actions and commitments
-
-**D261** · P. 3, section 1.2.1, indirect emissions in public interest review
-
-> incremental upstream and incremental downstream GHG emissions, as well as incremental emissions resulting from third-party electricity generation
-
-**D294** · P. 3, section 1.2 opening, additional issues in May draft
-
-> the Board sought specific comments on a series of additional issues
-
-**Use in the analysis**
-
-- [Group action · A-cfd70c2a5c00](../../data/actions.csv) · D260, D261, D294 — Nipissing First Nation · Asked the Board to assess induced upstream production and downstream consumption emissions.
-- [Group action · A-71344420812b](../../data/actions.csv) · D260, D261 — Centre québécois du droit de l’environnement · Reiterated opposition, welcomed proposed indirect emissions review and recommended detailed upstream coverage.
-- [Evidence review · R2-26](../../data/reviews.csv) · D260, D261 — Centre québécois du droit de l’environnement · The draft already contemplated indirect emissions. The Board included incremental upstream, downstream and third-party electricity emissions in public interest and environmental review, citing public interest and governmental action. Neither reliance on CQDE nor adoption of its detailed approach is shown.
-
-## D274 · First Nations organizing leads to TransCanada Ending Its East Energy East Pipeline and Eastern Mainline proposals. – Indigenous Environmental Network
-
-[Indigenous Climate Action and Indigenous Environmental Network](<https://www.ienearth.org/first-nations-organizing-leads-to-transcanada-ending-its-east-energy-east-pipeline-and-eastern-mainline-proposals/>) · 2017-10-05
-
-Indigenous Climate Action credited First Nations organizing for the withdrawal. This is the group’s interpretation.
-
-**D274** · Headline, joint response and first statement
-
-> First Nations organizing leads to TransCanada Ending
-
-**D275** · Statement by Wolastoq Grand Chief Spasaqsit Possesom
-
-> Energy East Project was a major concern for the safety of our waterways
-
-**Use in the analysis**
-
-- [Group action · A-c85b4cbabd70](../../data/actions.csv) · D274 — Indigenous Climate Action and Indigenous Environmental Network · Welcomed the withdrawal and credited organizing by First Nations.
-- [Group action · A-c3295e7ff7af](../../data/actions.csv) · D275 — Wolastoq Grand Chief Spasaqsit Possesom · Welcomed the decision and cited risks to waterways, fish and people.

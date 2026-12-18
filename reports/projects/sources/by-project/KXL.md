@@ -4,27 +4,13 @@
 
 Crews had installed about 150 km of pipe in Canada by the end of 2020. President Joe Biden revoked the border permit in January 2021. TC Energy suspended construction that month and terminated the project in June.
 
-## D158 · CER continues oversight role of KXL
-
-[Canada Energy Regulator](<https://www.cer-rec.gc.ca/en/about/news-room/whats-new/2021/cer-continues-oversight-role-kxl.html>) · 2021-01-25
-
-The Canadian regulator reports that crews had already installed about 150 km of pipe.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [Canada Energy Regulator, 2021](<https://www.cer-rec.gc.ca/en/about/news-room/whats-new/2021/cer-continues-oversight-role-kxl.html>)
-
-**D158** · Canadian construction status at end of 2020, last project paragraph
-
-> about 150 km of pipe installed on that impacted right of way.
-
-**Use in the analysis**
-
-- [Project outcome · KXL](../../data/outcomes.csv) · D158 — Crews had installed about 150 km of pipe in Canada by the end of 2020. TC Energy suspended construction in January 2021 after losing the border permit and terminated the project in June.
-
 ## D115 · Complaint for Declaratory and Injunctive Relief, Indigenous Environmental Network et al. v. U.S. Department of State et al., 4:17-cv-00029, Doc. 1
 
 [Indigenous Environmental Network and North Coast Rivers Alliance](<https://www.ienearth.org/wp-content/uploads/2017/03/Complaint_for_Declaratory_and_Injunctive_Relief.pdf>) · 2017-03-27
 
 The plaintiffs asked the court to require withdrawal of the environmental review and project approvals.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Indigenous Environmental Network et al., 2017, p. 1](<https://www.ienearth.org/wp-content/uploads/2017/03/Complaint_for_Declaratory_and_Injunctive_Relief.pdf>)
 
 **D115** · Filed stamp and caption p. 1, prayer for relief p. 27, item 3
 
@@ -38,26 +24,13 @@ The plaintiffs asked the court to require withdrawal of the environmental review
 - [Request · R2-30](../../data/participants.csv) · D115 — Indigenous Environmental Network · Record of decision and injunction · 2018-11-08
 - [Evidence review · R2-30](../../data/reviews.csv) · D115 — Indigenous Environmental Network · The joint plaintiffs in 17-29 and 17-31 secured vacatur of the 2017 record of decision and a construction injunction. Deficient analysis and an unexplained policy reversal were separate grounds. Earlier relief was narrower. A partial stay allowed specified pipe handling. A replacement permit and mootness led to dissolution and judgment vacatur. The 2021 revocation was separate.
 
-## D117 · Complaint for Declaratory and Injunctive Relief, Northern Plains Resource Council et al. v. Shannon et al., 4:17-cv-00031, Doc. 1
-
-[Northern Plains Resource Council and co-plaintiffs](<https://climatecasechart.com/wp-content/uploads/case-documents/2017/20170330_docket-417-cv-00031_complaint.pdf>) · 2017-03-30
-
-Northern Plains and its partners sought an order blocking construction and operation.
-
-**D117** · Filed stamp and six plaintiffs p. 1, requested relief p. 45
-
-> prohibiting any activity in furtherance of the construction or operation of Keystone XL
-
-**Use in the analysis**
-
-- [Project outcome · KXL](../../data/outcomes.csv) · D117 — Crews had installed about 150 km of pipe in Canada by the end of 2020. TC Energy suspended construction in January 2021 after losing the border permit and terminated the project in June.
-- [Group action · A-ad3942691e64](../../data/actions.csv) · D117 — Northern Plains Resource Council, Bold Alliance, Center for Biological Diversity, Friends of the Earth, Natural Resources Defense Council and Sierra Club · Challenged the 2017 US authorization in federal court.
-
 ## D121 · Indigenous Environmental Network et al. v. U.S. Department of State et al., 4:17-cv-00029 and 4:17-cv-00031, Order, Doc. 218
 
 [U.S. District Court for the District of Montana](<https://www.govinfo.gov/content/pkg/USCOURTS-mtd-4_17-cv-00029/pdf/USCOURTS-mtd-4_17-cv-00029-14.pdf>) · 2018-11-08
 
 The court halted work pending additional environmental analysis, including oil market and spill risks.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [U.S. District Court, Montana, 2018, p. 54](<https://www.govinfo.gov/content/pkg/USCOURTS-mtd-4_17-cv-00029/pdf/USCOURTS-mtd-4_17-cv-00029-14.pdf>)
 
 **D121** · Doc. 218, pp. 1–2 and 51, Claim 1, economics, cumulative emissions, cultural resources and spill analysis
 
@@ -87,6 +60,8 @@ The court halted work pending additional environmental analysis, including oil m
 
 The appeals court dissolved the injunction after the original permit dispute became moot.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Ninth Circuit, 2019, p. 4](<https://climatecasechart.com/wp-content/uploads/case-documents/2019/20190606_docket-18-36068_order.pdf>)
+
 **D127** · Docket 18-36068, consolidated order, p. 4, dismissal for mootness, directions on judgments and injunctions
 
 > dissolve the district court’s permanent injunction orders
@@ -100,25 +75,13 @@ The appeals court dissolved the injunction after the original permit dispute bec
 - [Request · R2-30](../../data/participants.csv) · D127 — Indigenous Environmental Network · Record of decision and injunction · 2018-11-08
 - [Evidence review · R2-30](../../data/reviews.csv) · D127 — Indigenous Environmental Network · The joint plaintiffs in 17-29 and 17-31 secured vacatur of the 2017 record of decision and a construction injunction. Deficient analysis and an unexplained policy reversal were separate grounds. Earlier relief was narrower. A partial stay allowed specified pipe handling. A replacement permit and mootness led to dissolution and judgment vacatur. The 2021 revocation was separate.
 
-## D141 · TC Energy to Build Keystone XL Pipeline
-
-[TC Energy Corporation](<https://www.tcenergy.com/announcements/2020/2020-03-31tc-energy-to-build-keystone-xl-pipeline/>) · 2020-03-31
-
-TC Energy describes an 830,000 barrel per day pipeline from Alberta to Nebraska.
-
-**D141** · Third paragraph, Hardisty to Steele City, expected in-service year and capacity
-
-> 830,000 barrels per day (Bbl/day) of crude oil from Hardisty, Alberta to Steele City, Nebraska
-
-**Use in the analysis**
-
-- [Project outcome · KXL](../../data/outcomes.csv) · D141 — Crews had installed about 150 km of pipe in Canada by the end of 2020. TC Energy suspended construction in January 2021 after losing the border permit and terminated the project in June.
-
 ## D153 · Executive Order 13990 of January 20, 2021, Protecting Public Health and the Environment and Restoring Science To Tackle the Climate Crisis
 
 [President of the United States, Federal Register](<https://www.govinfo.gov/content/pkg/FR-2021-01-25/pdf/2021-01765.pdf>) · 2021-01-25
 
 President Biden revoked the border permit on 20 January 2021.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Executive Order 13990, 2021, s. 6(a)](<https://www.govinfo.gov/content/pkg/FR-2021-01-25/pdf/2021-01765.pdf>)
 
 **D153** · 86 FR 7041, Executive Order 13990, s. 6(a), January 20 revocation
 
@@ -137,11 +100,31 @@ President Biden revoked the border permit on 20 January 2021.
 - [Evidence review · R2-30](../../data/reviews.csv) · D153 — Indigenous Environmental Network · The joint plaintiffs in 17-29 and 17-31 secured vacatur of the 2017 record of decision and a construction injunction. Deficient analysis and an unexplained policy reversal were separate grounds. Earlier relief was narrower. A partial stay allowed specified pipe handling. A replacement permit and mootness led to dissolution and judgment vacatur. The 2021 revocation was separate.
 - [Evidence review · R2-31](../../data/reviews.csv) · D153 — Rosebud Sioux Tribe and Fort Belknap Indian Community · In 18-118 the court denied a preliminary injunction and a temporary restraining order (page 22), citing unresolved merits and insufficient harm evidence. The parties then stipulated to dismissal without prejudice. No final treaty ruling followed. The separate executive revocation preceded dismissal.
 
+## D158 · CER continues oversight role of KXL
+
+[Canada Energy Regulator](<https://www.cer-rec.gc.ca/en/about/news-room/whats-new/2021/cer-continues-oversight-role-kxl.html>) · 2021-01-25
+
+The Canadian regulator reports that crews had already installed about 150 km of pipe.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [Canada Energy Regulator, 2021](<https://www.cer-rec.gc.ca/en/about/news-room/whats-new/2021/cer-continues-oversight-role-kxl.html>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Canada Energy Regulator, 2021](<https://www.cer-rec.gc.ca/en/about/news-room/whats-new/2021/cer-continues-oversight-role-kxl.html>)
+
+**D158** · Canadian construction status at end of 2020, last project paragraph
+
+> about 150 km of pipe installed on that impacted right of way.
+
+**Use in the analysis**
+
+- [Project outcome · KXL](../../data/outcomes.csv) · D158 — Crews had installed about 150 km of pipe in Canada by the end of 2020. TC Energy suspended construction in January 2021 after losing the border permit and terminated the project in June.
+
 ## D156 · TC Energy reports record earnings again in 2020
 
 [TC Energy Corporation](<https://www.tcenergy.com/announcements/2021/2021-02-18-tc-energy-reports-record-earnings-again-in-2020/>) · 2021-02-18
 
 TC Energy links suspension of work to revocation of the permit.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [TC Energy, 2021](<https://www.tcenergy.com/announcements/2021/2021-02-18-tc-energy-reports-record-earnings-again-in-2020/>)
 
 **D156** · Liquids Pipelines, Keystone XL, action following January 20 decision
 
@@ -157,6 +140,8 @@ TC Energy links suspension of work to revocation of the permit.
 
 TC Energy announced termination after consulting its partner, the Government of Alberta.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [TC Energy, 2021](<https://www.tcenergy.com/announcements/2021/2021-06-09-tc-energy-confirms-termination-of-keystone-xl-pipeline-project/>)
+
 **D157** · Opening two paragraphs, consultation, termination and prior suspension
 
 > in consultation with its partner, the Government of Alberta, it has terminated the Keystone XL Pipeline Project
@@ -164,6 +149,35 @@ TC Energy announced termination after consulting its partner, the Government of 
 **Use in the analysis**
 
 - [Project outcome · KXL](../../data/outcomes.csv) · D157 — Crews had installed about 150 km of pipe in Canada by the end of 2020. TC Energy suspended construction in January 2021 after losing the border permit and terminated the project in June.
+
+## D117 · Complaint for Declaratory and Injunctive Relief, Northern Plains Resource Council et al. v. Shannon et al., 4:17-cv-00031, Doc. 1
+
+[Northern Plains Resource Council and co-plaintiffs](<https://climatecasechart.com/wp-content/uploads/case-documents/2017/20170330_docket-417-cv-00031_complaint.pdf>) · 2017-03-30
+
+Northern Plains and its partners sought an order blocking construction and operation.
+
+**D117** · Filed stamp and six plaintiffs p. 1, requested relief p. 45
+
+> prohibiting any activity in furtherance of the construction or operation of Keystone XL
+
+**Use in the analysis**
+
+- [Project outcome · KXL](../../data/outcomes.csv) · D117 — Crews had installed about 150 km of pipe in Canada by the end of 2020. TC Energy suspended construction in January 2021 after losing the border permit and terminated the project in June.
+- [Group action · A-ad3942691e64](../../data/actions.csv) · D117 — Northern Plains Resource Council, Bold Alliance, Center for Biological Diversity, Friends of the Earth, Natural Resources Defense Council and Sierra Club · Challenged the 2017 US authorization in federal court.
+
+## D141 · TC Energy to Build Keystone XL Pipeline
+
+[TC Energy Corporation](<https://www.tcenergy.com/announcements/2020/2020-03-31tc-energy-to-build-keystone-xl-pipeline/>) · 2020-03-31
+
+TC Energy describes an 830,000 barrel per day pipeline from Alberta to Nebraska.
+
+**D141** · Third paragraph, Hardisty to Steele City, expected in-service year and capacity
+
+> 830,000 barrels per day (Bbl/day) of crude oil from Hardisty, Alberta to Steele City, Nebraska
+
+**Use in the analysis**
+
+- [Project outcome · KXL](../../data/outcomes.csv) · D141 — Crews had installed about 150 km of pipe in Canada by the end of 2020. TC Energy suspended construction in January 2021 after losing the border permit and terminated the project in June.
 
 ## D116 · Native American and Environmental Groups File Lawsuit to Overturn President Trump’s Keystone XL Pipeline Permit
 

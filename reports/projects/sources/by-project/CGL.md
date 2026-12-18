@@ -4,30 +4,13 @@
 
 The Supreme Court of British Columbia dismissed the petition in April 2021. The pipeline entered commercial service in 2024.
 
-## D007 · TransCanada to Construct Coastal GasLink Pipeline Project
-
-[TransCanada Corporation](<https://www.tcenergy.com/announcements/2018/2018-10-02transcanada-to-construct-coastal-gaslink-pipeline-project/>) · 2018-10-02
-
-TransCanada announced its construction plans and expected schedule for Coastal GasLink.
-
-**D007** · Opening paragraphs, sanction, initial capacity and planned in-service year
-
-> Construction activities are expected to begin in early 2019 with a planned in-service date in 2023.
-
-**D054** · Paragraph describing 670-km pipeline, initial capacity, expansion and target
-
-> initial capacity of approximately 2.1 billion cubic feet per day
-
-**Use in the analysis**
-
-- [Group action · A-b98b5a3d2ee6](../../data/actions.csv) · D007 — Ts’il Kaz Koh First Nation elected chief · Defended the project’s benefits and called on governing bodies to work together in a signed column.
-- [Project outcome · CGL](../../data/outcomes.csv) · D054 — Commercial tolls became effective. The court had upheld the certificate extension. The date refers to tolls only.
-
 ## D031 · Wet’suwet’en Hereditary Chiefs Evict Coastal GasLink from Territory
 
 [Unist’ot’en](<https://unistoten.camp/wetsuweten-hereditary-chiefs-evict-coastal-gaslink-from-territory/>) · 2020-01-04
 
 Wet’suwet’en hereditary chiefs issued an eviction notice to Coastal GasLink.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Unist’ot’en, 2020](<https://unistoten.camp/wetsuweten-hereditary-chiefs-evict-coastal-gaslink-from-territory/>)
 
 **D031** · Release opening and closing requests on Wet’suwet’en law and consent
 
@@ -43,6 +26,12 @@ Wet’suwet’en hereditary chiefs issued an eviction notice to Coastal GasLink.
 [Supreme Court of British Columbia](<https://www.bccourts.ca/jdb-txt/sc/21/07/2021BCSC0717.htm>) · 2021-04-20
 
 The B.C. court dismissed the challenge to the extension of Coastal GasLink’s environmental certificate.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [2021 BCSC 717, 140–142](<https://www.bccourts.ca/jdb-txt/sc/21/07/2021BCSC0717.htm>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [2021 BCSC 717, Paras. 1–4](<https://www.bccourts.ca/jdb-txt/sc/21/07/2021BCSC0717.htm>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [2021 BCSC 717, 140–142](<https://www.bccourts.ca/jdb-txt/sc/21/07/2021BCSC0717.htm>)
 
 **D028** · Paras. 1–4, applicant, capacity, five-year extension and relief sought
 
@@ -68,6 +57,110 @@ The B.C. court dismissed the challenge to the extension of Coastal GasLink’s e
 - [Group action · A-d8b7e400834d](../../data/actions.csv) · D028, D030, D053 — Wet’suwet’en Treaty Office Society · Asked the B.C. Supreme Court to quash the extension and remit the matter.
 - [Evidence review · R2-21](../../data/reviews.csv) · D028, D030, D053 — Wet’suwet’en Treaty Office Society · The Society’s petition to overturn the five-year extension failed. The court found sufficient reasons and sustained the compliance and Inquiry Report analysis, while expressly recognizing the importance of the report. October 2020 marks the hearings. Judgment followed April 20, 2021.
 
+## D042 · Coastal GasLink announces commercial in-service
+
+[Coastal GasLink](<https://www.coastalgaslink.com/newsroom/news-stories/2024/2024-11-19-cgl-announces-commercial-in-service/>) · 2024-11-19
+
+The company announced commercial service and the date from which it could collect tolls.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [Coastal GasLink, 2024](<https://www.coastalgaslink.com/newsroom/news-stories/2024/2024-11-19-cgl-announces-commercial-in-service/>)
+
+**D042** · Opening paragraph, agreement and toll effective date
+
+> allowing for the collection of tolls from customers retroactive to Oct. 1, 2024.
+
+**Use in the analysis**
+
+- [Project outcome · CGL](../../data/outcomes.csv) · D042 — Commercial tolls became effective. The court had upheld the certificate extension. The date refers to tolls only.
+- [Group action · A-34c3495aae0c](../../data/actions.csv) · D042 — Canadian Union of Postal Workers · Condemned the injunction and called on B.C. to revoke permits.
+- [Group action · A-56d59feffd55](../../data/actions.csv) · D042 — Wet’suwet’en Hereditary Chiefs issuing the notice · Issued an eviction notice under Wet’suwet’en law and called on B.C. to respect their jurisdiction.
+- [Group action · A-2e6e0cd4726c](../../data/actions.csv) · D042 — Wilderness Committee · Publicized the joint request to withdraw financing for Coastal GasLink and LNG Canada.
+- [Evidence review · R2-20](../../data/reviews.csv) · D042 — Canadian Union of Postal Workers · The union sought provincial permit revocation. Commercial service, tolls and later reported flows show development proceeded. No decision specifically responding to the union or determination of title is established.
+
+## D018 · Wet’suwet’en Stand Unwavering as Judge Expands Coastal GasLink Injunction
+
+[Unist’ot’en](<https://unistoten.camp/wetsuweten-stand-unwavering-as-judge-expands-coastal-gaslink-injunction/>) · 2018-12-25
+
+Unist’ot’en recounts events at a second checkpoint on the access route.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Unist’ot’en, 2018](<https://unistoten.camp/wetsuweten-stand-unwavering-as-judge-expands-coastal-gaslink-injunction/>)
+
+**D018** · Opening three paragraphs, Unist’ot’en and Gitdumt’en checkpoints
+
+> they were stopped by a second checkpoint on the route, on Gitdumt’en Territory.
+
+**Use in the analysis**
+
+- [Group action · A-c93bcf05af83](../../data/actions.csv) · D018 — Dark House · Its spokesperson opposed the pipeline and refused access at the bridge. The November access problem continued after the interim order.
+- [Group action · A-fcf1b4b072dc](../../data/actions.csv) · D018 — Gitdumt’en checkpoint participants · Established a second checkpoint after the bridge injunction.
+- [Evidence review · R2-18](../../data/reviews.csv) · D018 — Dark House · The Dark House spokesperson refused entry. Defendants used gates to enforce the consent protocol. The later checkpoint overlapped. After enforcement, access remained impaired until January 11 on company evidence. An April protocol followed. Paragraphs 14, 18–19, 33–39 and 234 show restricted access and an injunction favouring the company. No distinct duration is attributable.
+- [Evidence review · R2-19](../../data/reviews.csv) · D018 — Gitdumt’en checkpoint participants · KM 44 temporarily prevented entry after the first injunction. The court extended that order against obstruction. January 7 enforcement preceded restored access. The November survey problem predated this checkpoint. Bridge procurement and the other blockade preclude separating delays. See paragraphs 1–4 and 31–39.
+
+## D010 · Coastal GasLink Pipeline Ltd. v. Huson, 2019 BCSC 2264 (corrected reasons)
+
+[Supreme Court of British Columbia](<https://www.bccourts.ca/jdb-txt/sc/19/22/2019BCSC2264cor1.htm>) · 2019-12-31
+
+The court describes disputes over access and differences between Wet’suwet’en groups.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [2019 BCSC 2264, Paras. 36–39](<https://www.bccourts.ca/jdb-txt/sc/19/22/2019BCSC2264cor1.htm>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [2019 BCSC 2264, Para. 39](<https://www.bccourts.ca/jdb-txt/sc/19/22/2019BCSC2264cor1.htm>)
+
+**D010** · Paras. 53–57, the Office, Dark House and elected councils
+
+> Dark House has chosen to operate independently from the Office of the Wet’suwet’en
+
+**D013** · Paras. 64–68, benefit agreements and conditions
+
+> The plaintiff has entered into community and benefit agreements with all five Wet’suwet’en Bands
+
+**D016** · Paras. 14, 18–19, 61–63, spokesperson, consent protocol and access
+
+> Dark House has not participated in formal consultation processes with the plaintiff but has expressed, through its representatives, its opposition to the Pipeline Project.
+
+**D017** · Paras. 1–4 and 31–32, injunction application, orders and second blockade
+
+> On December 14, 2018, I granted an interim injunction enjoining the defendants from blockading the Morice West FSR
+
+**D019** · Paras. 26–28 and 36–39, timing of surveys, January access and new bridge needs
+
+> approximately five new bridges were required
+
+**D020** · Para. 39, Section 8 after missed access surveys and additional bridge procurement
+
+> the start of the Section 8 right-of-way was delayed by approximately two months
+
+**D055** · Paras. 36–39 and 41, occupied camp and contractor estimates
+
+> The plaintiff was unable to access and conduct surveys of the access roads
+
+**Use in the analysis**
+
+- [Group action · A-c93bcf05af83](../../data/actions.csv) · D010, D016, D017, D019, D020, D055 — Dark House · Its spokesperson opposed the pipeline and refused access at the bridge. The November access problem continued after the interim order.
+- [Evidence review · R2-18](../../data/reviews.csv) · D010, D016, D017, D019, D020, D055 — Dark House · The Dark House spokesperson refused entry. Defendants used gates to enforce the consent protocol. The later checkpoint overlapped. After enforcement, access remained impaired until January 11 on company evidence. An April protocol followed. Paragraphs 14, 18–19, 33–39 and 234 show restricted access and an injunction favouring the company. No distinct duration is attributable.
+- [Group action · A-04500dcb8970](../../data/actions.csv) · D013 — Skin Tyee band councillor · Expressed support for the pipeline after discussions about the agreement.
+- [Group action · A-fcf1b4b072dc](../../data/actions.csv) · D017, D019, D020, D055 — Gitdumt’en checkpoint participants · Established a second checkpoint after the bridge injunction.
+- [Evidence review · R2-19](../../data/reviews.csv) · D017, D019, D020, D055 — Gitdumt’en checkpoint participants · KM 44 temporarily prevented entry after the first injunction. The court extended that order against obstruction. January 7 enforcement preceded restored access. The November survey problem predated this checkpoint. Bridge procurement and the other blockade preclude separating delays. See paragraphs 1–4 and 31–39.
+
+## D007 · TransCanada to Construct Coastal GasLink Pipeline Project
+
+[TransCanada Corporation](<https://www.tcenergy.com/announcements/2018/2018-10-02transcanada-to-construct-coastal-gaslink-pipeline-project/>) · 2018-10-02
+
+TransCanada announced its construction plans and expected schedule for Coastal GasLink.
+
+**D007** · Opening paragraphs, sanction, initial capacity and planned in-service year
+
+> Construction activities are expected to begin in early 2019 with a planned in-service date in 2023.
+
+**D054** · Paragraph describing 670-km pipeline, initial capacity, expansion and target
+
+> initial capacity of approximately 2.1 billion cubic feet per day
+
+**Use in the analysis**
+
+- [Group action · A-b98b5a3d2ee6](../../data/actions.csv) · D007 — Ts’il Kaz Koh First Nation elected chief · Defended the project’s benefits and called on governing bodies to work together in a signed column.
+- [Project outcome · CGL](../../data/outcomes.csv) · D054 — Commercial tolls became effective. The court had upheld the certificate extension. The date refers to tolls only.
+
 ## D041 · Coastal GasLink achieves mechanical completion, ahead of 2023 year-end target
 
 [Coastal GasLink](<https://www.coastalgaslink.com/newsroom/news-stories/2023/2023-11-08-coastal-gaslink-achieves-mechanical-completion-ahead-of-2023-year-end-target/>) · 2023-11-08
@@ -81,24 +174,6 @@ The company reported mechanical completion in November 2023.
 **Use in the analysis**
 
 - [Project outcome · CGL](../../data/outcomes.csv) · D041 — Commercial tolls became effective. The court had upheld the certificate extension. The date refers to tolls only.
-
-## D042 · Coastal GasLink announces commercial in-service
-
-[Coastal GasLink](<https://www.coastalgaslink.com/newsroom/news-stories/2024/2024-11-19-cgl-announces-commercial-in-service/>) · 2024-11-19
-
-The company announced commercial service and the date from which it could collect tolls.
-
-**D042** · Opening paragraph, agreement and toll effective date
-
-> allowing for the collection of tolls from customers retroactive to Oct. 1, 2024.
-
-**Use in the analysis**
-
-- [Project outcome · CGL](../../data/outcomes.csv) · D042 — Commercial tolls became effective. The court had upheld the certificate extension. The date refers to tolls only.
-- [Group action · A-34c3495aae0c](../../data/actions.csv) · D042 — Canadian Union of Postal Workers · Condemned the injunction and called on B.C. to revoke permits.
-- [Group action · A-56d59feffd55](../../data/actions.csv) · D042 — Wet’suwet’en Hereditary Chiefs issuing the notice · Issued an eviction notice under Wet’suwet’en law and called on B.C. to respect their jurisdiction.
-- [Group action · A-2e6e0cd4726c](../../data/actions.csv) · D042 — Wilderness Committee · Publicized the joint request to withdraw financing for Coastal GasLink and LNG Canada.
-- [Evidence review · R2-20](../../data/reviews.csv) · D042 — Canadian Union of Postal Workers · The union sought provincial permit revocation. Commercial service, tolls and later reported flows show development proceeded. No decision specifically responding to the union or determination of title is established.
 
 ## D046 · Coastal GasLink Phase 2 to proceed following LNG Canada Final Investment Decision
 
@@ -220,65 +295,6 @@ The postal workers’ union expressed solidarity with Unist’ot’en and called
 
 - [Group action · A-34c3495aae0c](../../data/actions.csv) · D032 — Canadian Union of Postal Workers · Condemned the injunction and called on B.C. to revoke permits.
 - [Evidence review · R2-20](../../data/reviews.csv) · D032 — Canadian Union of Postal Workers · The union sought provincial permit revocation. Commercial service, tolls and later reported flows show development proceeded. No decision specifically responding to the union or determination of title is established.
-
-## D018 · Wet’suwet’en Stand Unwavering as Judge Expands Coastal GasLink Injunction
-
-[Unist’ot’en](<https://unistoten.camp/wetsuweten-stand-unwavering-as-judge-expands-coastal-gaslink-injunction/>) · 2018-12-25
-
-Unist’ot’en recounts events at a second checkpoint on the access route.
-
-**D018** · Opening three paragraphs, Unist’ot’en and Gitdumt’en checkpoints
-
-> they were stopped by a second checkpoint on the route, on Gitdumt’en Territory.
-
-**Use in the analysis**
-
-- [Group action · A-c93bcf05af83](../../data/actions.csv) · D018 — Dark House · Its spokesperson opposed the pipeline and refused access at the bridge. The November access problem continued after the interim order.
-- [Group action · A-fcf1b4b072dc](../../data/actions.csv) · D018 — Gitdumt’en checkpoint participants · Established a second checkpoint after the bridge injunction.
-- [Evidence review · R2-18](../../data/reviews.csv) · D018 — Dark House · The Dark House spokesperson refused entry. Defendants used gates to enforce the consent protocol. The later checkpoint overlapped. After enforcement, access remained impaired until January 11 on company evidence. An April protocol followed. Paragraphs 14, 18–19, 33–39 and 234 show restricted access and an injunction favouring the company. No distinct duration is attributable.
-- [Evidence review · R2-19](../../data/reviews.csv) · D018 — Gitdumt’en checkpoint participants · KM 44 temporarily prevented entry after the first injunction. The court extended that order against obstruction. January 7 enforcement preceded restored access. The November survey problem predated this checkpoint. Bridge procurement and the other blockade preclude separating delays. See paragraphs 1–4 and 31–39.
-
-## D010 · Coastal GasLink Pipeline Ltd. v. Huson, 2019 BCSC 2264 (corrected reasons)
-
-[Supreme Court of British Columbia](<https://www.bccourts.ca/jdb-txt/sc/19/22/2019BCSC2264cor1.htm>) · 2019-12-31
-
-The court describes disputes over access and differences between Wet’suwet’en groups.
-
-**D010** · Paras. 53–57, the Office, Dark House and elected councils
-
-> Dark House has chosen to operate independently from the Office of the Wet’suwet’en
-
-**D013** · Paras. 64–68, benefit agreements and conditions
-
-> The plaintiff has entered into community and benefit agreements with all five Wet’suwet’en Bands
-
-**D016** · Paras. 14, 18–19, 61–63, spokesperson, consent protocol and access
-
-> Dark House has not participated in formal consultation processes with the plaintiff but has expressed, through its representatives, its opposition to the Pipeline Project.
-
-**D017** · Paras. 1–4 and 31–32, injunction application, orders and second blockade
-
-> On December 14, 2018, I granted an interim injunction enjoining the defendants from blockading the Morice West FSR
-
-**D019** · Paras. 26–28 and 36–39, timing of surveys, January access and new bridge needs
-
-> approximately five new bridges were required
-
-**D020** · Para. 39, Section 8 after missed access surveys and additional bridge procurement
-
-> the start of the Section 8 right-of-way was delayed by approximately two months
-
-**D055** · Paras. 36–39 and 41, occupied camp and contractor estimates
-
-> The plaintiff was unable to access and conduct surveys of the access roads
-
-**Use in the analysis**
-
-- [Group action · A-c93bcf05af83](../../data/actions.csv) · D010, D016, D017, D019, D020, D055 — Dark House · Its spokesperson opposed the pipeline and refused access at the bridge. The November access problem continued after the interim order.
-- [Evidence review · R2-18](../../data/reviews.csv) · D010, D016, D017, D019, D020, D055 — Dark House · The Dark House spokesperson refused entry. Defendants used gates to enforce the consent protocol. The later checkpoint overlapped. After enforcement, access remained impaired until January 11 on company evidence. An April protocol followed. Paragraphs 14, 18–19, 33–39 and 234 show restricted access and an injunction favouring the company. No distinct duration is attributable.
-- [Group action · A-04500dcb8970](../../data/actions.csv) · D013 — Skin Tyee band councillor · Expressed support for the pipeline after discussions about the agreement.
-- [Group action · A-fcf1b4b072dc](../../data/actions.csv) · D017, D019, D020, D055 — Gitdumt’en checkpoint participants · Established a second checkpoint after the bridge injunction.
-- [Evidence review · R2-19](../../data/reviews.csv) · D017, D019, D020, D055 — Gitdumt’en checkpoint participants · KM 44 temporarily prevented entry after the first injunction. The court extended that order against obstruction. January 7 enforcement preceded restored access. The November survey problem predated this checkpoint. Bridge procurement and the other blockade preclude separating delays. See paragraphs 1–4 and 31–39.
 
 ## D033 · CUPE calls for dialogue and reconciliation in Wet’suwet’en territory
 
