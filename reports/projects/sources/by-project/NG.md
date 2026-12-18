@@ -30,6 +30,8 @@ The application specifies design capacity for the proposed oil and condensate pi
 
 The court found consultation inadequate, set aside federal approval and sent the matter back to Cabinet.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [2016 FCA 187, paras. 343–344](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=189>)
+
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [2016 FCA 187, para. 69](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=99>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [2016 FCA 187, paras. 325–332](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=185>)
@@ -37,6 +39,8 @@ The court found consultation inadequate, set aside federal approval and sent the
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [2016 FCA 187, paras. 343–344](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=189>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [2016 FCA 187, para. 347](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=190>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [2016 FCA 187, paras. 333–341](<https://publications.gc.ca/collections/collection_2017/cmf-fja/JU1-2-1-2016-4-3.pdf#page=187>)
 
 **A025** · paras. 1–8, consolidation and administrative law (PDF p. 73)
 
@@ -112,6 +116,31 @@ The court found consultation inadequate, set aside federal approval and sent the
 - [Project outcome · NG](../../data/outcomes.csv) · A026, A029, A036, A039, A041 — Dismissed the application after the Court of Appeal removed approval and Cabinet chose rejection.
 - [Evidence review · R2-07](../../data/reviews.csv) · A026, A028, A038, A039, A091 — ForestEthics Advocacy Association, Living Oceans Society and Raincoast Conservation Foundation · The court dismissed A-56-14 because the panel report could not be challenged independently. The docket records refusal of Supreme Court leave on February 9, 2017. Relief on the Cabinet order was a separate proceeding.
 
+## A083 · Enbridge Northern Gateway Project, Project application dismissal and rescinding of certificates, A80935-1
+
+[National Energy Board](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3096529>) · 2016-12-06
+
+The Board confirmed dismissal of the application and ended work on the project.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [National Energy Board, 2016, PDF p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3096529#page=1>)
+
+**A083** · pp. 1–2, dismissal, cessation of Board activities and superseding decision statement (PDF p. 1)
+
+> orders RO-OC-060 and RO-OC-061) and confirms that the Project application is dismissed.
+
+**A084** · p. 1, Regulatory matters, final paragraph, compliance and sunset clause extension (PDF p. 1)
+
+> The Board will not proceed with any further activities associated with the Project
+
+**Use in the analysis**
+
+- [Project outcome · NG](../../data/outcomes.csv) · A083, A084 — Dismissed the application after the Court of Appeal removed approval and Cabinet chose rejection.
+- [Group action · A-88e066916a42](../../data/actions.csv) · A083, A084 — Sierra Club BC · Urged rejection of the extension over rainforest and tanker risks.
+- [Group action · A-c0b07dc14f7d](../../data/actions.csv) · A084 — Aboriginal Equity Partners Stewards · Endorsed phased compliance on traditional land use investigations.
+- [Group action · A-0f375f8949d6](../../data/actions.csv) · A084 — Aboriginal Equity Partners Stewards · Applied to extend the construction commencement deadline through condition compliance.
+- [Group action · A-68abc34f4962](../../data/actions.csv) · A084 — Whitefish Lake First Nation #128 · Supported the requested extension to allow collaboration and protection of traditional lands.
+- [Group action · A-653321a603f5](../../data/actions.csv) · A084 — Montana First Nation · Supported the requested extension to allow collaboration and protection of traditional lands.
+
 ## A017 · P.C. 2016-1047, Order — Certificates of Public Convenience and Necessity OC-060 and OC-061 to Northern Gateway Pipelines Inc. in respect of the Northern Gateway Pipeline Project
 
 [Governor in Council](<https://gazette.gc.ca/rp-pr/p1/2016/2016-12-10/html/order-decret-eng.html>) · 2016-12-10
@@ -138,28 +167,22 @@ Cabinet directed the Board to dismiss Northern Gateway’s application after the
 - [Request · R2-03](../../data/participants.csv) · A017 — Gitxaala Nation · Federal approval and certificates · 2016-06-23
 - [Evidence review · R2-03](../../data/reviews.csv) · A017 — Gitxaala Nation · The judgment granted A-437-14 on June 23, 2016. The majority found deficient Crown dialogue, quashed the direction and remitted the matter. Cabinet could dismiss or reconsider after consultation. Shared relief does not establish that this applicant was indispensable.
 
-## A083 · Enbridge Northern Gateway Project, Project application dismissal and rescinding of certificates, A80935-1
+## A050 · Recorded entry(ies) for A-442-14
 
-[National Energy Board](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3096529>) · 2016-12-06
+[Federal Court of Appeal](<https://www.fca-caf.ca/en/pages/hearings/recorded-entries?cn=A-442-14>) · Court file through 2016-06-30
 
-The Board confirmed dismissal of the application and ended work on the project.
+Unifor filed in October 2014, before the study period, even though the court ruled during it.
 
-**A083** · pp. 1–2, dismissal, cessation of Board activities and superseding decision statement (PDF p. 1)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Court file A-442-14, 2014–2016](<https://www.fca-caf.ca/en/pages/hearings/recorded-entries?cn=A-442-14>)
 
-> orders RO-OC-060 and RO-OC-061) and confirms that the Project application is dismissed.
+**A050** · Additional information, filing date and initial notice in recorded entries
 
-**A084** · p. 1, Regulatory matters, final paragraph, compliance and sunset clause extension (PDF p. 1)
-
-> The Board will not proceed with any further activities associated with the Project
+> Notice of application and 2 copies with regard to Judicial Review (s.28) filed on 03-OCT-2014
 
 **Use in the analysis**
 
-- [Project outcome · NG](../../data/outcomes.csv) · A083, A084 — Dismissed the application after the Court of Appeal removed approval and Cabinet chose rejection.
-- [Group action · A-88e066916a42](../../data/actions.csv) · A083, A084 — Sierra Club BC · Urged rejection of the extension over rainforest and tanker risks.
-- [Group action · A-c0b07dc14f7d](../../data/actions.csv) · A084 — Aboriginal Equity Partners Stewards · Endorsed phased compliance on traditional land use investigations.
-- [Group action · A-0f375f8949d6](../../data/actions.csv) · A084 — Aboriginal Equity Partners Stewards · Applied to extend the construction commencement deadline through condition compliance.
-- [Group action · A-68abc34f4962](../../data/actions.csv) · A084 — Whitefish Lake First Nation #128 · Supported the requested extension to allow collaboration and protection of traditional lands.
-- [Group action · A-653321a603f5](../../data/actions.csv) · A084 — Montana First Nation · Supported the requested extension to allow collaboration and protection of traditional lands.
+- [Request · R2-06](../../data/participants.csv) · A050 — Unifor · Federal approval and certificates · 2016-06-23
+- [Evidence review · R2-06](../../data/reviews.csv) · A050 — Unifor · The court upheld Unifor’s standing and granted A-442-14 (A050 entry 32, paras. 69, 84, 87, 343–344). Its certificate appeal A-517-14 also succeeded. The common order quashed Cabinet’s direction for inadequate Crown consultation and allowed reconsideration. The reasons do not establish reliance on a distinct union argument.
 
 ## G005 · Public Interest Benefit Evaluation of the Enbridge Northern Gateway Pipeline Project, Update and Reply Evidence, B83-4, A2V1R8, July 2012
 
@@ -594,21 +617,6 @@ The environmental groups filed for judicial review in October 2014.
 - [Request · R2-05](../../data/participants.csv) · A048 — ForestEthics Advocacy Association, Living Oceans Society and Raincoast Conservation Foundation · Federal approval and certificates · 2016-06-23
 - [Evidence review · R2-05](../../data/reviews.csv) · A048 — ForestEthics Advocacy Association, Living Oceans Society and Raincoast Conservation Foundation · The court upheld standing and granted the coalition’s A-440-14 (A048 entry 37, paras. 69, 84, 87, 343–344). Its report challenge A-56-14 failed and its certificate appeal A-514-14 succeeded. The common consultation defect justified quashing and remittal. No separate coalition argument is shown to have secured the result.
 - [Evidence review · R2-07](../../data/reviews.csv) · A048 — ForestEthics Advocacy Association, Living Oceans Society and Raincoast Conservation Foundation · The court dismissed A-56-14 because the panel report could not be challenged independently. The docket records refusal of Supreme Court leave on February 9, 2017. Relief on the Cabinet order was a separate proceeding.
-
-## A050 · Recorded entry(ies) for A-442-14
-
-[Federal Court of Appeal](<https://www.fca-caf.ca/en/pages/hearings/recorded-entries?cn=A-442-14>) · Court file through 2016-06-30
-
-Unifor filed in October 2014, before the study period, even though the court ruled during it.
-
-**A050** · Additional information, filing date and initial notice in recorded entries
-
-> Notice of application and 2 copies with regard to Judicial Review (s.28) filed on 03-OCT-2014
-
-**Use in the analysis**
-
-- [Request · R2-06](../../data/participants.csv) · A050 — Unifor · Federal approval and certificates · 2016-06-23
-- [Evidence review · R2-06](../../data/reviews.csv) · A050 — Unifor · The court upheld Unifor’s standing and granted A-442-14 (A050 entry 32, paras. 69, 84, 87, 343–344). Its certificate appeal A-517-14 also succeeded. The common order quashed Cabinet’s direction for inadequate Crown consultation and allowed reconsideration. The reasons do not establish reliance on a distinct union argument.
 
 ## A052 · Recorded entry(ies) for A-56-14
 

@@ -107,6 +107,8 @@ The appeal court restored the finding of serious and irreversible harm to Blandi
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [2015 ONCA 269, ¶101](<https://www.ontariocourts.ca/decisions/2015/2015ONCA0269.pdf#page=32>)
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [2015 ONCA 269, remedy, ¶101](<https://www.ontariocourts.ca/decisions/2015/2015ONCA0269.pdf#page=33>)
+
 **C330** · Appearance list, Nature Canada, South Shore Conservancy and Canadian Wind Energy Association, hearing date (PDF p. 1)
 
 > for the intervener Nature Canada

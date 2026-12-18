@@ -244,6 +244,8 @@ Teck withdrew its application and described investor concerns about climate and 
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Teck, 2020](<https://www.teck.com/news/news-releases/2020/teck-withdraws-regulatory-application-for-frontier-project>)
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Teck, 2020](<https://www.teck.com/news/news-releases/2020/teck-withdraws-regulatory-application-for-frontier-project>)
+
 **D517** · Letter to Minister Wilkinson, opening paragraph
 
 > formally withdraw our regulatory application for the Frontier oil sands project from the federal environmental assessment process
@@ -284,6 +286,25 @@ The Alberta Wilderness Association urged Ottawa to refuse the mine.
 
 - [Group action · A-ec801140ff00](../../data/actions.csv) · D508 — Alberta Wilderness Association · Called for federal rejection over biodiversity, ecosystems and Indigenous rights.
 - [Evidence review · R2-29](../../data/reviews.csv) · D508 — Alberta Wilderness Association · The association requested federal refusal (D508 p. 1). The provincial authorization to grant approval was already in place. Teck withdrew on February 23, 2020 and the ministers confirmed that Cabinet would make no decision. Teck discussed markets and climate policy without identifying this submission as a cause.
+
+## D522 · Joint Statement by Minister Jonathan Wilkinson and Minister Seamus O’Regan on the Decision by Teck Resources Limited to Cancel the Frontier Oil Sands Project - Canada.ca
+
+[Environment and Climate Change Canada](<https://www.canada.ca/en/environment-climate-change/news/2020/02/joint-statement-by-minister-jonathan-wilkinson-and-minister-seamus-oregan-on-the-decision-by-teck-resources-limited-to-cancel-the-frontier-oil-sand.html>) · 2020-02-23
+
+Federal ministers confirmed Cabinet would no longer make a decision after Teck withdrew.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Environment and Climate Change Canada, 2020](<https://www.canada.ca/en/environment-climate-change/news/2020/02/joint-statement-by-minister-jonathan-wilkinson-and-minister-seamus-oregan-on-the-decision-by-teck-resources-limited-to-cancel-the-frontier-oil-sand.html>)
+
+**D522** · Ministers’ opening paragraphs
+
+> As a result, Cabinet will no longer be making a decision on this project.
+
+**Use in the analysis**
+
+- [Group action · A-d5862a80747b](../../data/actions.csv) · D522 — Kátł’odeeche First Nation · Opposed approval because of risks to species and Wood Buffalo National Park. Requested federal conditions if approved.
+- [Group action · A-ec801140ff00](../../data/actions.csv) · D522 — Alberta Wilderness Association · Called for federal rejection over biodiversity, ecosystems and Indigenous rights.
+- [Group action · A-8d6ede521213](../../data/actions.csv) · D522 — Union of BC Indian Chiefs · Wrote to the Prime Minister and environment minister urging rejection over climate, habitat and downstream risks.
+- [Evidence review · R2-29](../../data/reviews.csv) · D522 — Alberta Wilderness Association · The association requested federal refusal (D508 p. 1). The provincial authorization to grant approval was already in place. Teck withdrew on February 23, 2020 and the ministers confirmed that Cabinet would make no decision. Teck discussed markets and climate policy without identifying this submission as a cause.
 
 ## D529 · Frontier Oil Sands Mine Project Update, Volume 1, Project Description
 
@@ -398,23 +419,6 @@ The union of chiefs offered its assessment of market conditions after withdrawal
 **Use in the analysis**
 
 - [Group action · A-8d6ede521213](../../data/actions.csv) · D510 — Union of BC Indian Chiefs · Wrote to the Prime Minister and environment minister urging rejection over climate, habitat and downstream risks.
-
-## D522 · Joint Statement by Minister Jonathan Wilkinson and Minister Seamus O’Regan on the Decision by Teck Resources Limited to Cancel the Frontier Oil Sands Project - Canada.ca
-
-[Environment and Climate Change Canada](<https://www.canada.ca/en/environment-climate-change/news/2020/02/joint-statement-by-minister-jonathan-wilkinson-and-minister-seamus-oregan-on-the-decision-by-teck-resources-limited-to-cancel-the-frontier-oil-sand.html>) · 2020-02-23
-
-Federal ministers confirmed Cabinet would no longer make a decision after Teck withdrew.
-
-**D522** · Ministers’ opening paragraphs
-
-> As a result, Cabinet will no longer be making a decision on this project.
-
-**Use in the analysis**
-
-- [Group action · A-d5862a80747b](../../data/actions.csv) · D522 — Kátł’odeeche First Nation · Opposed approval because of risks to species and Wood Buffalo National Park. Requested federal conditions if approved.
-- [Group action · A-ec801140ff00](../../data/actions.csv) · D522 — Alberta Wilderness Association · Called for federal rejection over biodiversity, ecosystems and Indigenous rights.
-- [Group action · A-8d6ede521213](../../data/actions.csv) · D522 — Union of BC Indian Chiefs · Wrote to the Prime Minister and environment minister urging rejection over climate, habitat and downstream risks.
-- [Evidence review · R2-29](../../data/reviews.csv) · D522 — Alberta Wilderness Association · The association requested federal refusal (D508 p. 1). The provincial authorization to grant approval was already in place. Teck withdrew on February 23, 2020 and the ministers confirmed that Cabinet would make no decision. Teck discussed markets and climate policy without identifying this submission as a cause.
 
 ## D511 · The Teck lesson: “Kenney’s climate belligerence is doing more to drive away investment and kill jobs than anything that’s been done by environmentalists or Indigenous protesters.” - AFL - Alberta Federation of Labour
 

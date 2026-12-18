@@ -1,18 +1,18 @@
 {
   "sha256": {
-    "en": "1bae50b3134819a65f46abf42b78768792d6e8e29ed886928e5feb0630ba2672",
-    "fr": "89b49932bca31d3ecf47f91af5f0fade122b6a13bb1412a28eb669773d858536",
+    "en": "cd0fc857d0f2a047c1725b2d7f810f50d32655c83358da6e021177c59bdb4f21",
+    "fr": "e5466465cfe9c4bcad6127f8fba97de770632e9aeb6bb8df939b5fe422de13e6",
     "lexicon": "40b7f07d32944f2dcca5fc4b50bde8766d16b66f5d176e9e8d1dfaa86336b52b",
     "passages": "13f619916ac7abd38fad00ecf4b94c4cc0f2f5e790fde4aadb4f358f5f8231cb"
   },
   "reader": {
-    "name": "narrativereader (AI)",
+    "name": "reader (AI)",
     "decision": "pass",
-    "notes": "Read the chart, table and openings before both drafts. Rechecked the date range, overlap question, five developer decisions, consultation limits and conclusion after revisions."
+    "notes": "Read both sets of openings before reading the full editions. Distinguished 16 objections from 12 decisions and 10 projects. Rechecked the French wording on the Kincardine vote, Cabinet instructions and citation labels."
   },
   "verifier": {
     "name": "records (AI)",
     "decision": "pass",
-    "notes": "Recomputed 17 outcomes and the chart counts. Verified 96 cited case records against archived hashes, the legislative history and the bill text. Checked the names, interventions and developer accounts in both languages, including the corrected D242 locator and D517 letter."
+    "notes": "Recomputed the outcomes, chart, decision types and overlaps. Checked the cited case records, additional PDF passages and both languages of the legislation, including consultation extensions. Rechecked the final edits. See review/reading.md and verification/review-report.md for scope and limits."
   }
 }

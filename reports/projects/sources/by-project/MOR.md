@@ -32,6 +32,8 @@ Lake Babine Nation asked the province to end the additional assessment.
 
 Ministers again refused the certificate, citing risks to water and fish.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [British Columbia, 2022, p. 1](<https://projects.eao.gov.bc.ca/api/document/620195dc7255e7002238f171/fetch#page=1>)
+
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#who-opposed-the-projects-and-why) · [British Columbia, 2022, PDF p. 4](<https://projects.eao.gov.bc.ca/api/document/620195dc7255e7002238f171/fetch#page=4>)
 
 **B720** · PDF p. 1, Operative conclusion, section 17(3)(c)

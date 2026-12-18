@@ -27,8 +27,6 @@ Wet’suwet’en hereditary chiefs issued an eviction notice to Coastal GasLink.
 
 The B.C. court dismissed the challenge to the extension of Coastal GasLink’s environmental certificate.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [2021 BCSC 717, 140–142](<https://www.bccourts.ca/jdb-txt/sc/21/07/2021BCSC0717.htm>)
-
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [2021 BCSC 717, Paras. 1–4](<https://www.bccourts.ca/jdb-txt/sc/21/07/2021BCSC0717.htm>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [2021 BCSC 717, 140–142](<https://www.bccourts.ca/jdb-txt/sc/21/07/2021BCSC0717.htm>)

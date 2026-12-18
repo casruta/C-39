@@ -106,8 +106,6 @@ President Biden revoked the border permit on 20 January 2021.
 
 The Canadian regulator reports that crews had already installed about 150 km of pipe.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [Canada Energy Regulator, 2021](<https://www.cer-rec.gc.ca/en/about/news-room/whats-new/2021/cer-continues-oversight-role-kxl.html>)
-
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Canada Energy Regulator, 2021](<https://www.cer-rec.gc.ca/en/about/news-room/whats-new/2021/cer-continues-oversight-role-kxl.html>)
 
 **D158** · Canadian construction status at end of 2020, last project paragraph
@@ -124,7 +122,7 @@ The Canadian regulator reports that crews had already installed about 150 km of 
 
 TC Energy links suspension of work to revocation of the permit.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [TC Energy, 2021](<https://www.tcenergy.com/announcements/2021/2021-02-18-tc-energy-reports-record-earnings-again-in-2020/>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [TC Energy, February 2021](<https://www.tcenergy.com/announcements/2021/2021-02-18-tc-energy-reports-record-earnings-again-in-2020/>)
 
 **D156** · Liquids Pipelines, Keystone XL, action following January 20 decision
 
@@ -140,7 +138,7 @@ TC Energy links suspension of work to revocation of the permit.
 
 TC Energy announced termination after consulting its partner, the Government of Alberta.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [TC Energy, 2021](<https://www.tcenergy.com/announcements/2021/2021-06-09-tc-energy-confirms-termination-of-keystone-xl-pipeline-project/>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [TC Energy, June 2021](<https://www.tcenergy.com/announcements/2021/2021-06-09-tc-energy-confirms-termination-of-keystone-xl-pipeline-project/>)
 
 **D157** · Opening two paragraphs, consultation, termination and prior suspension
 

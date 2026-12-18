@@ -1,6 +1,6 @@
 {
   "reviewed_files": {
-    "README.md": "1bae50b3134819a65f46abf42b78768792d6e8e29ed886928e5feb0630ba2672",
+    "README.md": "cd0fc857d0f2a047c1725b2d7f810f50d32655c83358da6e021177c59bdb4f21",
     "brief.pdf": "a78ca085e9ff27de89da709ac636f9f43c898381cd074276a437b309372864a8",
     "data/actions.csv": "460cd6bf620b65ff5b36d481dfdc732399f76af7297999fa1def72ffc473d54c",
     "data/costs.csv": "8d7f50bf3bc23abd11ee43cfdad6cfa1cad3e52036ec2253a695c74f5b67b61d",
@@ -23,19 +23,19 @@
     "guide.md": "04a1936d493227bfc1f5db43c6c7df6cf1dc2ddf1b142fecca8148d157cea06b",
     "methods.md": "0695afc2169e31f1db15c894ed9b4cb05ab7faabf5217defba4c29b2d8c75e68",
     "review/draft-reading.txt": "f1c383ed70f995bf94708a35340023b867036c563d9f8225d582248bb166bc30",
-    "review/openings.txt": "7227fe0689e791a6a87f551409945178dc37e2f224e8639a51a18ca5a49c682c",
-    "review/reading.md": "717deae96cf741bf68834d8788c119bb06a97d05e98e721eca401db1754babf2",
+    "review/openings.txt": "efd283ac0b43563433decccd95ff5562a72af05c66ae9cc5d588d98fb37a70f4",
+    "review/reading.md": "7a75fb3400e1b1e8c8298a1ec6a60709727531d312fcd05ac285a7c1ee41e7ac",
     "review/lexicon.json": "40b7f07d32944f2dcca5fc4b50bde8766d16b66f5d176e9e8d1dfaa86336b52b",
-    "review/semantic-review.json": "08b997ec94413284fee15d568254678c96d98d1bc970c83a7bc65fcd7d86ed3f",
+    "review/semantic-review.json": "be029ddef3a50c23f5c20bd93c2ea5bdf446762ea02fc0b487ea234848205d6c",
     "review/semantic-changes.md": "b86590ffc779291d588664bcad278d3537901d44ef3ad51e077610e8c47ecb1b"
   },
   "editorial": {
-    "report_sha256": "1bae50b3134819a65f46abf42b78768792d6e8e29ed886928e5feb0630ba2672",
+    "report_sha256": "cd0fc857d0f2a047c1725b2d7f810f50d32655c83358da6e021177c59bdb4f21",
     "record": "review/reading.md",
     "decision": "pass",
     "point_first": {
       "outline": "review/openings.txt",
-      "reading": "One vote and two appeals give the clearest evidence of opponents stopping proposals. Two pipeline rulings led to different decisions afterwards.",
+      "reading": "The story turns on the difference between raising an objection, changing a decision and ending a project.",
       "decision": "pass"
     },
     "figures": {
@@ -44,7 +44,7 @@
         "unit": "project",
         "subject": "Indigenous support",
         "comparison": "Indigenous objection",
-        "reading": "All eight projects with recorded Indigenous support also drew an Indigenous objection. Positions can concern separate applications."
+        "reading": "Each project counts once per bar and can appear in several bars. Environmental support at zero means no support was found in the records."
       }
     }
   }

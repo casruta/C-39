@@ -87,8 +87,6 @@ The assessment records design changes and extension of consultation to communiti
 
 B.C. welcomed the federal decision to approve the terminal subject to conditions.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [British Columbia, 2016](<https://news.gov.bc.ca/releases/2016PREM0114-001829>)
-
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [British Columbia, 2016](<https://news.gov.bc.ca/releases/2016PREM0114-001829>)
 
 **D348** · Premier’s statement on federal approval, conditions and outstanding investment decision
@@ -124,8 +122,6 @@ PETRONAS said it would review the conditions before deciding whether to invest.
 [PETRONAS](<https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project>) · 2017-07-26
 
 PETRONAS and its partners cited prolonged low prices and industry changes when declining to build.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [PETRONAS, 2017](<https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [PETRONAS, 2017](<https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project>)
 
