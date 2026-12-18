@@ -10,7 +10,7 @@ A new panel restarted the review and kept the applications open. Energy East Pip
 
 Transition Initiative Kenora asked panel members to step aside over concerns about bias.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Transition Initiative Kenora, 2016, paras. 4 and 7](<https://ecojustice.ca/wp-content/uploads/2016/08/2016-08-22-Notice-of-Motion-re-Recusal-motion.pdf#page=2>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Transition Initiative Kenora, 2016, ¶¶ 4, 7](<https://ecojustice.ca/wp-content/uploads/2016/08/2016-08-22-Notice-of-Motion-re-Recusal-motion.pdf#page=2>)
 
 **D242** · Motion p. 1, remedies A–C
 
@@ -67,6 +67,10 @@ The hearing panel stepped aside and suspended the hearing pending replacement.
 
 The new panel voided earlier procedural decisions and restarted review while retaining the applications.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [National Energy Board, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [National Energy Board, 2017, p. 3](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887>)
+
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [National Energy Board, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [National Energy Board, 2017, p. 2](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3178887>)
@@ -117,9 +121,9 @@ The new panel voided earlier procedural decisions and restarted review while ret
 
 The applicants cited uncertainty over scope, time and cost when withdrawing their applications.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Energy East and TransCanada, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3336063>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Energy East and TransCanada, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3336063#page=1>)
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-would-bill-c-39-change) · [Energy East and TransCanada, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3336063>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-would-bill-c-39-change) · [Energy East and TransCanada, 2017, p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3336063#page=1>)
 
 **D267** · English p. 1, penultimate paragraph and jurisdiction
 
@@ -141,7 +145,7 @@ The applicants cited uncertainty over scope, time and cost when withdrawing thei
 
 Nipissing First Nation asked the Board to consider emissions associated with production and use.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Nipissing First Nation, 2017, Requested change 4](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3283281>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Nipissing First Nation, 2017, § 4](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3283281#page=7>)
 
 **D257** · Requested change 4, Energy East, previous hearing and proposed scope
 
@@ -157,7 +161,7 @@ Nipissing First Nation asked the Board to consider emissions associated with pro
 
 The Quebec environmental law centre argued for a comprehensive assessment of upstream emissions.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Centre québécois du droit de l’environnement, 2017, Recommendations 6–8](<https://cqde.org/wp-content/uploads/2025/08/Commentaires-du-CQDE-sur-linclusion-des-considerations-climatiques-dans-levaluation-du-projet-de-pipeline-Energie-Est-a-lONE.pdf>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Centre québécois du droit de l’environnement, 2017, § 6](<https://cqde.org/wp-content/uploads/2025/08/Commentaires-du-CQDE-sur-linclusion-des-considerations-climatiques-dans-levaluation-du-projet-de-pipeline-Energie-Est-a-lONE.pdf#page=5>)
 
 **D258** · Recommendations 6–8, completeness of GHG analysis
 
@@ -189,7 +193,7 @@ The Quebec environmental law centre argued for a comprehensive assessment of ups
 
 The Board included upstream and downstream emissions in its review and explained its reasoning.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [National Energy Board, 2017, section 1.2.1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3320560>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [National Energy Board, 2017, section 1.2.1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3320560#page=3>)
 
 **D260** · P. 3, section 1.2.1, rationale
 

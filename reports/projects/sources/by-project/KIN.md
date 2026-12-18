@@ -10,6 +10,8 @@ The utility gave notice on 20 February that it would end its agreement with Kinc
 
 The review panel records Ontario Power Generation’s promise to obtain Saugeen Ojibway Nation consent.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [Joint Review Panel, 2015, p. 302](<https://publications.gc.ca/collections/collection_2015/ec/En106-139-2015-eng.pdf#page=326>)
+
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Joint Review Panel, 2015, p. i](<https://publications.gc.ca/collections/collection_2015/ec/En106-139-2015-eng.pdf#page=11>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Joint Review Panel, 2015, p. 302](<https://publications.gc.ca/collections/collection_2015/ec/En106-139-2015-eng.pdf#page=326>)
@@ -28,6 +30,33 @@ The review panel records Ontario Power Generation’s promise to obtain Saugeen 
 - [Group action · A-9f78521b896c](../../data/actions.csv) · C208 — Saugeen Ojibway Nation · Members withheld support for OPG’s specific disposal project by 1,058 votes to 170, with four spoiled ballots.
 - [Request · R1-28](../../data/participants.csv) · C208 — Saugeen Ojibway Nation · Notice of termination to host · 2020-02-20
 - [Evidence review · R1-28](../../data/reviews.csv) · C208 — Saugeen Ojibway Nation · The count confirms 1,058 opposed, 170 in favour and four spoiled. Under OPG’s prior site-specific commitment the vote triggered its decision to abandon this repository. The municipality records notice to end the hosting agreement. OPG expressly links cancellation to the vote. Alternative waste-management options remain separate.
+
+## C224 · Saugeen Ojibway Nation Votes No on DGR
+
+[Chiefs and Councils, Saugeen Ojibway Nation](<https://www.saugeenojibwaynation.ca/sites/default/files/inline-images/Press-Release-Vote_Page_1-791x1024.jpg>) · 2020-01-31
+
+The councils report 1,058 votes against the repository and 170 in favour.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Saugeen Ojibway Nation councils, 2020, p. 1](<https://www.saugeenojibwaynation.ca/sites/default/files/inline-images/Press-Release-Vote_Page_1-791x1024.jpg>)
+
+**C224** · Release p. 1, opening definition of the two constituent First Nations
+
+> the Chippewas of Nawash Unceded First Nation and the Chippewas of Saugeen First Nation are referred to as the Saugeen Ojibway Nation
+
+**C225** · Release p. 1, paragraph immediately preceding vote result
+
+> This vote marks a historic exercising of our Aboriginal and Treaty Rights and free, prior and informed consent in our Territory.
+
+**C226** · Release p. 1, vote tally, also checked against the ratification officer’s All Ballots table
+
+> 170 yes 1058 no 4 spoiled ballots 1,232 total votes
+
+**Use in the analysis**
+
+- [Project outcome · KIN](../../data/outcomes.csv) · C224, C226 — Gave notice ending the hosting agreement after the Nation voted against the site. The federal minister agreed to end the assessment in June 2020.
+- [Group action · A-9f78521b896c](../../data/actions.csv) · C224, C225, C226 — Saugeen Ojibway Nation · Members withheld support for OPG’s specific disposal project by 1,058 votes to 170, with four spoiled ballots.
+- [Request · R1-28](../../data/participants.csv) · C224, C225, C226 — Saugeen Ojibway Nation · Notice of termination to host · 2020-02-20
+- [Evidence review · R1-28](../../data/reviews.csv) · C224, C225, C226 — Saugeen Ojibway Nation · The count confirms 1,058 opposed, 170 in favour and four spoiled. Under OPG’s prior site-specific commitment the vote triggered its decision to abandon this repository. The municipality records notice to end the hosting agreement. OPG expressly links cancellation to the vote. Alternative waste-management options remain separate.
 
 ## C217 · Annual Information Form for the Year Ended December 31, 2019
 
@@ -85,7 +114,9 @@ The utility records the minister’s decision to terminate assessment at its req
 
 The municipal accounts connect the community vote to notice ending the host agreement.
 
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Kincardine, 2021, p. 23](<https://www.kincardine.ca/media/in4djzfo/2020auditedfinancialstatements.pdf#page=28>)
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [Kincardine, 2021, p. 23](<https://www.kincardine.ca/media/in4djzfo/2020auditedfinancialstatements.pdf#page=28>)
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#how-did-opponents-influence-decisions) · [Kincardine (notice), 2021, p. 23](<https://www.kincardine.ca/media/in4djzfo/2020auditedfinancialstatements.pdf#page=28>)
 
 **C228** · Note 19(a), p. 23, result and effect of the community vote (PDF p. 28)
 
@@ -141,31 +172,6 @@ The ratification materials give the precise question members were asked to decid
 - [Group action · A-9f78521b896c](../../data/actions.csv) · C223 — Saugeen Ojibway Nation · Members withheld support for OPG’s specific disposal project by 1,058 votes to 170, with four spoiled ballots.
 - [Request · R1-28](../../data/participants.csv) · C223 — Saugeen Ojibway Nation · Notice of termination to host · 2020-02-20
 - [Evidence review · R1-28](../../data/reviews.csv) · C223 — Saugeen Ojibway Nation · The count confirms 1,058 opposed, 170 in favour and four spoiled. Under OPG’s prior site-specific commitment the vote triggered its decision to abandon this repository. The municipality records notice to end the hosting agreement. OPG expressly links cancellation to the vote. Alternative waste-management options remain separate.
-
-## C224 · Saugeen Ojibway Nation Votes No on DGR
-
-[Chiefs and Councils, Saugeen Ojibway Nation](<https://www.saugeenojibwaynation.ca/sites/default/files/inline-images/Press-Release-Vote_Page_1-791x1024.jpg>) · 2020-01-31
-
-The councils report 1,058 votes against the repository and 170 in favour.
-
-**C224** · Release p. 1, opening definition of the two constituent First Nations
-
-> the Chippewas of Nawash Unceded First Nation and the Chippewas of Saugeen First Nation are referred to as the Saugeen Ojibway Nation
-
-**C225** · Release p. 1, paragraph immediately preceding vote result
-
-> This vote marks a historic exercising of our Aboriginal and Treaty Rights and free, prior and informed consent in our Territory.
-
-**C226** · Release p. 1, vote tally, also checked against the ratification officer’s All Ballots table
-
-> 170 yes 1058 no 4 spoiled ballots 1,232 total votes
-
-**Use in the analysis**
-
-- [Project outcome · KIN](../../data/outcomes.csv) · C224, C226 — Gave notice ending the hosting agreement after the Nation voted against the site. The federal minister agreed to end the assessment in June 2020.
-- [Group action · A-9f78521b896c](../../data/actions.csv) · C224, C225, C226 — Saugeen Ojibway Nation · Members withheld support for OPG’s specific disposal project by 1,058 votes to 170, with four spoiled ballots.
-- [Request · R1-28](../../data/participants.csv) · C224, C225, C226 — Saugeen Ojibway Nation · Notice of termination to host · 2020-02-20
-- [Evidence review · R1-28](../../data/reviews.csv) · C224, C225, C226 — Saugeen Ojibway Nation · The count confirms 1,058 opposed, 170 in favour and four spoiled. Under OPG’s prior site-specific commitment the vote triggered its decision to abandon this repository. The municipality records notice to end the hosting agreement. OPG expressly links cancellation to the vote. Alternative waste-management options remain separate.
 
 ## C232 · Assessment inventory, project 17520, Deep Geologic Repository Project for Low and Intermediate Level Radioactive Waste
 

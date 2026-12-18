@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "status": "reviewed",
-  "scope": "Archive review of 17 December plus independent AI review of the narrative editions on 18 December. No human peer review.",
+  "scope": "Archive review of 17 December and independent AI reviews of the bilingual article, figures and cited evidence on 18 December 2026. No human peer review.",
   "reviews": {
     "sources": {
       "author": "library editor",
@@ -28,7 +28,7 @@
     "docs/analysis/tools/check_readability.py": "c345293bbca140a03e04150983d9dd4dbe203c42a581ace4c60b9f96bf70bfc0",
     "docs/analysis/tools/check_semantics.py": "5a679d318ec162f85edfe82a5eea997a76daa35b540a8ca35ea954a895a66517",
     "docs/analysis/tools/check_structure.py": "4c22af4cef4d99facba0fa4d81f71f5e09d15ef8948c1aa4a42ea215f44535aa",
-    "reports/projects/README.md": "1bae50b3134819a65f46abf42b78768792d6e8e29ed886928e5feb0630ba2672",
+    "reports/projects/README.md": "cd0fc857d0f2a047c1725b2d7f810f50d32655c83358da6e021177c59bdb4f21",
     "reports/projects/check.py": "c4bc21d19f7d8f56415c412d7c2f7733ec2c4c86b88fbc14825d168825800e41",
     "reports/projects/data/actions.csv": "460cd6bf620b65ff5b36d481dfdc732399f76af7297999fa1def72ffc473d54c",
     "reports/projects/data/clean/approvals.csv": "52cfbe494df419eb2dbd56cf32424ab69991a75687cb201d1df9e91c95bf1c68",
@@ -62,14 +62,14 @@
     "reports/projects/methods.md": "0695afc2169e31f1db15c894ed9b4cb05ab7faabf5217defba4c29b2d8c75e68",
     "reports/projects/narrative/README.md": "479fb65ad621b72bf977039bfabc3ffb318e532d1be681802212abe2e923ea16",
     "reports/projects/narrative/article.py": "5a4738335cdb350857a3d56cbf339dd6a26f0cc96dd356871aaf1150c8a7815e",
-    "reports/projects/narrative/en.md": "9791b2587355ee061afd8f22d41b89316cf978f3d7346590b4698b580befd333",
-    "reports/projects/narrative/extra.csv": "93d514a1cf973b51f5ca323702bd719022d0b321adbbe79d60d609b392d44c10",
-    "reports/projects/narrative/fr.md": "27b110313a313468fdd69fb32c6806757ca14db50c9fbf9a5d9e37f4e868c273",
-    "reports/projects/narrative/labels.csv": "77aa1ac3918afc14a013bb12d87973a90969ae6d634117c084ac8892d4ec5fbd",
-    "reports/projects/narrative/outline.json": "6242879e2bc36222e43437c4fe98addb697c771c4d50407d44f338effeb76892",
-    "reports/projects/narrative/resolutions.json": "e669d9698f19984f13c6f93e6b90fc4c5ad92707163114d84f371b33546f053d",
+    "reports/projects/narrative/en.md": "52d17e5294f60f3bac5ec4ff0f171a4b24ab5fa93efe3ee84d02b597e91a4a5e",
+    "reports/projects/narrative/extra.csv": "4059e6bfea45292c3cb89be94f3831f4f2a5bed57e3429fd88bcb5ae77a764aa",
+    "reports/projects/narrative/fr.md": "22e808b05d1f5a8b5f6637a7f2fe9c33ca9f960bfe074b05ea7b976a74940af9",
+    "reports/projects/narrative/labels.csv": "41a07578553c17551d2d4f0d97daa037ca8cb5aec91c18d49f673927848415f9",
+    "reports/projects/narrative/outline.json": "2464a1fd2d6f9e08d0411e4c0388823c6b4bc5d0a521a9dd105324700556bcb3",
+    "reports/projects/narrative/resolutions.json": "14cd8b442f68ec976ac7afa6df292a09075c25923f565831d921a6d43e9d92df",
     "reports/projects/report.md": "237614d7e0bcf7525863dc049735c492646c2fdafe846976e721dd2d02ec30d5",
-    "reports/projects/review.json": "1838461e57739621072de9254c20d13bcd1ff061f7888f7c4ffc7515b1495d48",
+    "reports/projects/review.json": "5837c774c618195162af60dfe2a7194eb8ed55e31c8f6e8f91a1635cc03221b9",
     "reports/projects/sources/build.py": "b874c947d7cc8122045376407b99aab893260175341f9ff1db99fb676617f4f8",
     "reports/projects/sources/introductions.csv": "d9835a33f7906696b1a6bb5205bd85c4437491b0301cf8f2b9ee52afbb708acd",
     "reports/projects/sources/passages.csv": "13f619916ac7abd38fad00ecf4b94c4cc0f2f5e790fde4aadb4f358f5f8231cb",
@@ -79,14 +79,14 @@
     "reports/projects/verification/derive.py": "6c17b24d78749ca332d446fbbc51c08c87ba4713d5cd5c4abb22c93435a780c0",
     "reports/projects/verification/discrepancies.csv": "d6480689f3152bf549a3bce378cc2ac5a7f04ab84df75adbcb716d9d5c75d3d3",
     "reports/projects/verification/receipts.csv": "78862cba7880dfb4b4edd42f6acf1939e471a5dea9b31b35adca9a88d5f8eb11",
-    "reports/projects/verification/review-report.md": "e78f9f0a16b22accbbc9162b81e1b0e6a9d2a1ee655067bfc17eb1a3b5ff5a64",
+    "reports/projects/verification/review-report.md": "3f3d9aa13f80a1541b57f39058b8489b601dfb3be000ebfbd556b4aed3cf2895",
     "reports/projects/verification/validation.py": "ebdcc226304157a5f0a11dc3824eeee5c78a0f373fa60ba1f9ddb2ea5bd1f74e",
     "reports/projects/verification/web.py": "13cd47a3da05165c7f9bd7c7f7cd336bbc38c6fae1c5effdb327fefd4846bb0a",
     "scripts/french.js": "d0ac339e7c5091fe55caf767c0c8c9b73d62a67e52d3d621e5c55e931c464703",
     "src/js/report.js": "d9237edf074db9ee45c6f60c08d6f317d727d0b3fbfe45f266cfe14fe8873807",
     "src/js/research.js": "b713cfcc8397a1d845832e120c3fac2274792e0e5e6e467cdea220343a1dd429",
     "src/research.njk": "b849b058dc9559fc723b569f7ff18fcfb68e1f86c57db2d61e2d893fa5bb2c37",
-    "translations/projects.fr.json": "83ab7fabaae531975ff4db3ce1375cdf19f27beb72a3cddb32c7b477b861bfe5",
+    "translations/projects.fr.json": "cd81448cc59cd6bd38ea08b0fe1d2f5df60c7b460a1f5ea490b0cc932d6be744",
     "translations/ui.fr.json#research": "c448128e6901790405f64bb12767a5b09e4ca198798149f91024f9a3fe8f5ca7"
   },
   "editorial_review": {
@@ -100,9 +100,10 @@
     "scope": "English and French research page titles, Ajax letter display title and original metadata, B300 and B301 excerpts and article citation."
   },
   "narrative": {
-    "reader": "narrativereader",
-    "verifier": "records",
-    "rendering": "render",
-    "notes": "See review/reading.md for readings, corrections, source checks and scope."
+    "reader": "reader (AI)",
+    "verifier": "records (AI)",
+    "figures": "graphics (AI)",
+    "rendering": "Local Chromium at 375 and 1280 pixels",
+    "notes": "See review/reading.md and verification/review-report.md for the readings, corrections, source checks and limits."
   }
 }

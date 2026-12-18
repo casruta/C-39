@@ -1,26 +1,30 @@
 # Reading the narrative editions
 
-Two AI reviewers independently read the revised English and French editions on 18 December 2026. One approached the article as a reader and the other checked claims against the records. No human peer review took place.
+On 18 December 2026 three AI reviewers independently checked the argument, the visuals and the evidence in English and French. No human peer review or legal review took place in this round.
 
 ## What the reader understood
 
-The reader saw the chart and table in isolation before reading the [opening sentences](openings.txt) and then both complete editions. The table counts each project once, with six refusals, three overturned approvals without replacement, five withdrawals or cancellations, two operating pipelines and one mill closure. The chart counts a project once per bar. Neither tally tells readers how often opposition stops development in Canada.
+After reading only the [opening sentences](openings.txt) in English and their French equivalents, the reader described the argument this way.
 
-All eight projects with recorded Indigenous support also drew an Indigenous objection. Positions can concern separate applications.
+> The story turns on the difference between raising an objection, changing a decision and ending a project.
 
-One vote and two appeals give the clearest evidence of opponents stopping proposals. Two pipeline rulings led to different decisions afterwards.
+The reader identified the author’s initial expectation about unions and environmental groups. The French opening makes the question about political authority explicit in its second sentence. Reading the full article, the reviewer distinguished the Saugeen Ojibway Nation vote, which Ontario Power Generation promised to honour, from the change of hearing panel that left Energy East’s application open. The reader also identified who chose what to do after the Northern Gateway and Trans Mountain judgments.
 
-The reader distinguished the promise to respect a community vote from a legal order cancelling an authorization. A new hearing left Energy East’s application open. The decisions on Northern Gateway and Trans Mountain left Cabinet with a choice. The last two sections ask how a voter can identify who exercised that authority.
+The reader counted 12 decisions on 10 projects. Four dealt with procedure, six with authorizations, one was a board recommendation and one was a company notice. The two groups’ totals of nine and five include two shared decisions. The reviews found no basis for assigning a national cancellation rate or measuring the effect of restarting the Energy East review on the developers’ decision to withdraw.
+
+## Chart and table
+
+A separate reviewer saw the chart, captions and outcome tables in isolation.
+
+> Each project counts once per bar and can appear in several bars. Environmental support at zero means no support was found in the records.
+
+The bars alone imply an overlap of six to eight projects. The records show that all eight projects with Indigenous support also drew an Indigenous objection. Different people or different applications may account for the two positions. The table counts each project once. Six refusals, three overturned approvals without replacement and five developer exits account for 14 proposals. Two pipelines entered service and one operating mill closed.
 
 ## What changed after review
 
-- The dates now refer to the outcomes under study. The Baker Lake hunters’ warning preceded the period and the ministerial decision fell within it.
-- The chart question asks about positions in a project file. The reader could not infer how often a single community disagreed internally.
-- The revised Energy East account distinguishes the participants’ claims of credit from the reasons in Kristine Delkus’s letter. The Teck discussion distinguishes the debate over climate policy and Indigenous rights from the effect of individual campaigns.
-- The American injunction and Canadian construction records for Keystone XL describe different jurisdictions. The article no longer infers the date that US crews resumed work.
-- The comparison follows each court decision through Cabinet’s response. The discussion of Bill C-39 distinguishes certificate reporting deadlines from consultation and ultimate authorization.
+The revised French text identifies the Commission as the recipient of Cabinet’s instructions. It also makes the effect of the vote at Kincardine explicit and gives readers French labels for the supporting records. Both editions specify the limit for each consultation extension. The reader and verifier rechecked the revised passages.
 
-The reader and verifier rechecked the revisions in both editions. The verifier recomputed the outcome and chart totals, matched the 96 cited case records to archived files, checked parliamentary records and confirmed the Energy East meeting locator on pages 2–3. The [full report](../report.md) provides additional detail and methods.
+The verifier compared the [requests](../data/participants.csv) and [decisions](../data/rulings-reviewed.csv), recalculated the chart and the count of explicit opposition, and checked the case evidence and parliamentary texts. The [verification report](../verification/review-report.md) records which online copies matched the archive. Checks of both rendered editions at 375 and 1,280 pixels found no horizontal overflow in the article or table.
 
 ## Preserving the introduction
 
@@ -30,8 +34,8 @@ The English opening reproduces the four author-written paragraphs from [the auth
 
 | Feature | Full report | Narrative article |
 | --- | --- | --- |
-| English prose words using the same readability tool | 3,242 | 2,661 |
-| Links to external records, including repeat citations | 84 | 109 |
+| English prose words using the same readability tool | 3,242 | 2,984 |
+| Links to external records, including repeat citations | 84 | 122 |
 | Opening | Key findings and an introduction | The author’s question |
 | Case coverage | Detailed accounts of 17 cases | Outcomes, named participants and their influence, including all five developer exits |
 | End | Disclosure | Accountability, conclusion and disclosure |

@@ -10,6 +10,8 @@ In August 2018, the Federal Court of Appeal set aside approval over shipping and
 
 The court set aside approval over inadequate consultation and the exclusion of project-related shipping from the assessment.
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [2018 FCA 153, para. 774](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=264>)
+
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [2018 FCA 153, para. 52](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=48>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [2018 FCA 153, paras. 764–768](<https://publications.gc.ca/collections/collection_2019/cmf-fja/JU1-2-1-2019-2-1.pdf#page=262>)
@@ -128,13 +130,29 @@ The court set aside approval over inadequate consultation and the exclusion of p
 - [Evidence review · R2-12](../../data/reviews.csv) · A149, A158, A160, A163 — Raincoast Conservation Foundation and Living Oceans Society · Paragraphs 462–464 reject the additional section 77 theory. Cabinet did not authorize shipping and the statutory exception applied to the Board. The applicants’ distinct section 79 argument contributed to a successful Cabinet challenge.
 - [Evidence review · R2-15](../../data/reviews.csv) · A158, A159 — Unifor · The Board found the proposed link between refusing expansion and Canadian refining unpersuasive. Unifor criticized effects on domestic processing. Page 309 attributes the explicit request to encourage local refining to the Alberta Federation of Labour. Later quashing concerned other grounds.
 
+## A180 · Certificate of Public Convenience and Necessity OC-065 and amending orders, C00061-1
+
+[National Energy Board](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3797390>) · 2019-06-21
+
+The Board issued the new certificate and amended related orders for the expansion.
+
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [National Energy Board, 2019, PDF p. 1](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3797390#page=1>)
+
+**A180** · Issuance letter, certificate, amendments and pending route and condition processes (PDF p. 1)
+
+> a copy of Certificate OC-065, and Amending Orders AO-005-OC-2 and
+
+**Use in the analysis**
+
+- [Project outcome · TMX](../../data/outcomes.csv) · A180 — Entered service after renewed approval. The 2018 judgment set aside an earlier approval.
+- [Request · R2-10](../../data/participants.csv) · A180 — Tsleil-Waututh Nation · Federal expansion approval · 2018-08-30
+- [Evidence review · R2-10](../../data/reviews.csv) · A180 — Tsleil-Waututh Nation · A-78-17 was expressly granted. Shipping assessment defects and deficient Crown consultation supported the shared quashing. The certificate lost legal effect. Reconsideration and consultation were required before a new approval, which followed in 2019.
+
 ## A175 · P.C. 2019-820, Certificate of Public Convenience and Necessity OC-65 to Trans Mountain Pipeline ULC in respect of the Trans Mountain Expansion Project and amending orders
 
 [Governor in Council](<https://gazette.gc.ca/rp-pr/p1/2019/2019-06-22/html/sup1-eng.html>) · 2019-06-22
 
 Cabinet describes the overlapping shipping review and renewed consultation before it approved the expansion again.
-
-[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [P.C. 2019-820](<https://gazette.gc.ca/rp-pr/p1/2019/2019-06-22/html/sup1-eng.html>)
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#why-did-northern-gateway-and-trans-mountain-end-differently) · [P.C. 2019-820](<https://gazette.gc.ca/rp-pr/p1/2019/2019-06-22/html/sup1-eng.html>)
 
@@ -272,22 +290,6 @@ The regulator approved the western route change.
 - [Ruling · E-c0fc82d0689b](../../data/rulings-reviewed.csv) · A194 — The Commission communicated its approval of the West Alternative. AO-008-OC-065, considered July 9, varied the certificate, removed condition 39 and bound the company to its commitments. Coldwater supported this route while declining support for the project. The sponsor sought the variance.
 - [Request · R2-14](../../data/participants.csv) · A194 — Coldwater Indian Band · West Alternative · 2021-07-19
 - [Evidence review · R2-14](../../data/reviews.csv) · A194 — Coldwater Indian Band · The Commission expressly weighed Coldwater’s preference and groundwater evidence alongside other support, risks and mitigation. Trans Mountain applied for the variance. The order removed condition 39, retained the other conditions and required compliance with commitments. Detailed route approval remained separate.
-
-## A180 · Certificate of Public Convenience and Necessity OC-065 and amending orders, C00061-1
-
-[National Energy Board](<https://apps.cer-rec.gc.ca/REGDOCS/File/Download/3797390>) · 2019-06-21
-
-The Board issued the new certificate and amended related orders for the expansion.
-
-**A180** · Issuance letter, certificate, amendments and pending route and condition processes (PDF p. 1)
-
-> a copy of Certificate OC-065, and Amending Orders AO-005-OC-2 and
-
-**Use in the analysis**
-
-- [Project outcome · TMX](../../data/outcomes.csv) · A180 — Entered service after renewed approval. The 2018 judgment set aside an earlier approval.
-- [Request · R2-10](../../data/participants.csv) · A180 — Tsleil-Waututh Nation · Federal expansion approval · 2018-08-30
-- [Evidence review · R2-10](../../data/reviews.csv) · A180 — Tsleil-Waututh Nation · A-78-17 was expressly granted. Shipping assessment defects and deficient Crown consultation supported the shared quashing. The certificate lost legal effect. Reconsideration and consultation were required before a new approval, which followed in 2019.
 
 ## A184 · Coldwater First Nation v. Canada (Attorney General), 2020 FCA 34, [2020] 3 F.C.R. 3
 

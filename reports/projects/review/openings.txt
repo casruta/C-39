@@ -2,55 +2,66 @@
 7. It was my initial assumption that most roadblocks were installed by unions and environmental groups, but this wasn't exactly the case.
 9. The main theme explored in this text relates to finding out which groups, people, government bodies, and stakeholders more broadly are responsible for stalling or out right cancelling projects of national interest - the key projects that enable us to remain independent and sovereign whilst being able to fund the groups that very often create said roadblocks in the first place.
 11. If there is one takeaway to think about after reading the article its this: should Canadians be more concerned with centralizing power in our elected federal government, when on the flip side, as it currently stands, this power remains in stakeholders we have no power to elect?
-15. I examined 17 Canadian development projects that drew objections and traced their outcomes from November 2015 to December 2026.
-27. The distinction between a proposal and a whole project matters at Mary River.
-29. Northern Affairs Minister Dan Vandal and his fellow ministers rejected that expansion in 2022.
-31. Developers also walked away at different stages.
-33. I counted each project once, even when opponents delayed work along the way.
-37. At Mary River I found two very different answers in the same community.
-39. How often did Indigenous participants express both support and objections on the same project?
-43. All eight projects with recorded Indigenous support also drew at least one Indigenous objection.
-45. Indigenous participants raised objections to 15 projects and expressed support on eight.
-47. Environmental organizations also raised objections to 15 projects.
-49. In British Columbia, the Stk’emlúpsemc te Secwépemc Nation withheld consent for the Ajax copper and gold mine at Pípsell.
-51. In 2015, before the period I studied, the Baker Lake Hunters and Trappers Organization warned that the studies for the Kiggavik uranium mine could lose much of their value if construction began 10 or 20 years later.
-53. In Quebec, Équiterre and the Innu councils of Essipit, Mashteuiatsh and Pessamit opposed the Énergie Saguenay gas terminal.
-55. Some objections concerned where to build.
-59. For the five proposals developers abandoned, I compared what opponents asked for with what each company said when it withdrew.
-61. Kincardine.
-63. On January 31, 2020, the Nation’s members voted against the site by 1,058 votes to 170.
-65. Ontario Power Generation explained in its annual report that it had honoured its promise.
-70. Other opponents had sought the same outcome.
-74. Energy East.
-76. Nipissing First Nation asked the board to consider how the pipeline might change emissions from producing and consuming oil.
-78. When Energy East Pipeline Ltd.
-80. Frontier.
-82. Teck withdrew its application before Cabinet could decide.
-84. Pacific NorthWest LNG.
-86. Ottawa approved the terminal with conditions in 2016.
-88. Keystone XL.
-90. By the end of 2020, crews had laid about 150 km of pipe in Canada.
-92. The distinction between a delay and a cancellation also matters at Coastal GasLink.
-94. Wet’suwet’en hereditary chiefs ordered workers off the territory in 2020.
-96. At Northern Pulp, Pictou Landing First Nation asked Nova Scotia for a fuller assessment of the mill’s proposed wastewater treatment plant.
-98. At Grassy Mountain, the Alberta Wilderness Association and the Grassy Mountain Group challenged the coal developer’s estimate of the combined risks to westslope cutthroat trout.
-100. At Ostrander Point in Ontario, opponents challenged a permit the developer already held.
-102. Would gates on those roads protect the turtles?
-104. The Prince Edward County South Shore Conservancy joined the naturalists in seeking revocation.
-106. The appeal at Clyde River in Nunavut turned on a different question.
-108. Writing for a unanimous Supreme Court of Canada, Justices Andromache Karakatsanis and Russell Brown explained that Inuit participants had received no meaningful answers about the effects on marine life.
-112. A failure to consult also cost two pipeline projects their federal approvals.
-114. For Northern Gateway, Enbridge planned to move 525,000 barrels of oil a day west to a tanker terminal near Kitimat, British Columbia.
-116. Gitxaala Nation, Haisla Nation and Gitga’at First Nation were among those who challenged Northern Gateway’s approval.
-118. Cabinet could have reopened consultations.
-120. In 2018, the Federal Court of Appeal ruled on a challenge to the Trans Mountain expansion by Tsleil-Waututh Nation, Raincoast Conservation Foundation, Living Oceans Society and others.
-122. This time Ottawa resumed consultations and the National Energy Board reconsidered marine shipping.
-124. In both cases the court overturned Cabinet’s approval.
-128. Bill C-39 addresses one of the uncertainties the Energy East developers identified.
-130. Bill C-39 received royal assent on December 16, 2026.
-132. For less than 300 km of new right of way, the Canada Energy Regulator’s Commission normally has up to 300 days from a complete application to report its decision.
-134. A deadline for a report cannot guarantee adequate consultation.
-136. Would I worry less about concentrating power in Ottawa because I can vote in a federal election?
-140. I found the clearest evidence that opponents stopped a proposal at Kincardine, Ostrander Point and Clyde River.
-142. What concerns me most is whether Canadians can tell whom to hold responsible.
-144. Artificial intelligence tools helped collect records, check calculations, and draft, translate and review this article.
+15. Ontario Power Generation promised the Saugeen Ojibway Nation it would build a nuclear waste repository at Kincardine only with the Nation’s support.
+17. Across the 17 Canadian projects I examined, 14 proposals ended, two pipelines entered commercial service and one operating mill closed.
+19. These cases can’t tell me how often objections stop projects across Canada.
+31. Federal ministers refused the Mary River expansion in Nunavut while the existing iron ore mine kept operating.
+33. In 2022, Northern Affairs Minister Dan Vandal and his colleagues accepted the Nunavut Impact Review Board’s recommendation against Phase 2.
+35. Developers abandoned five proposals, three of them during review.
+37. The Trans Mountain expansion and Coastal GasLink both entered commercial service in 2024.
+41. At Mary River I found two very different answers in the same community.
+43. How often did the same project draw both support and objections?
+47. All eight projects with recorded Indigenous support also drew at least one Indigenous objection.
+49. Mary River counts once among the 15 projects with Indigenous objections and once among the eight with support.
+51. Labour organizations expressed support on seven projects and raised objections on four.
+53. Environmental organizations raised objections on 15 projects.
+55. The Coldwater Indian Band, for example, favoured a western route for Trans Mountain to protect its drinking water.
+57. At the proposed Ajax copper and gold mine in British Columbia, the Stk’emlúpsemc te Secwépemc Nation withheld consent for development at Pípsell.
+59. At Morrison, Lake Babine Nation asked the province to end its review.
+61. In 2015, before the period I studied, the Baker Lake Hunters and Trappers Organization warned that the studies for the Kiggavik uranium mine could lose much of their value if construction began 10 or 20 years later.
+63. In Quebec, Équiterre and the Innu councils of Essipit, Mashteuiatsh and Pessamit opposed the Énergie Saguenay gas terminal.
+67. The three Energy East panel members stepped aside after opponents challenged their impartiality.
+69. The wider study examined 68 actions across 19 projects in detail, covering 16 of the 17 projects here.
+71. I could trace 16 objections to 12 decisions across 10 of the 17 projects.
+73. Indigenous participants met those criteria in nine decisions and environmental organizations in five.
+75. The developers themselves decided to walk away from five proposals.
+77. At Kincardine, Ontario Power Generation wanted to bury 200,000 cubic metres of low- and intermediate-level radioactive waste at the Bruce nuclear site in Ontario.
+79. On January 31, 2020, the Nation’s members voted against the site by 1,058 votes to 170.
+81. In its annual report, Ontario Power Generation tied its decision directly to the vote.
+86. Other opponents had sought the same outcome.
+90. On Energy East, all three National Energy Board panel members stepped aside in September 2016.
+92. The new panel set aside its predecessors’ decisions and kept the application open.
+94. The developers withdrew their applications in October 2017.
+96. Teck withdrew its application for the Frontier oil sands mine before Cabinet could decide.
+98. Teck’s chief executive, Don Lindsay, told Environment Minister Jonathan Wilkinson that investors wanted governments to reconcile resource development with climate policy.
+100. The Gitanyow Hereditary Chiefs wanted Ottawa to consult more communities about the effects of Pacific NorthWest LNG on salmon and fishing rights.
+102. Ottawa approved the terminal with conditions in 2016.
+104. U.S. District Judge Brian Morris halted work on Keystone XL in 2018 after the Indigenous Environmental Network, North Coast Rivers Alliance and others challenged the environmental review.
+106. TC Energy suspended work in January 2021 when U.S. President Joe Biden revoked the border permit.
+108. On Coastal GasLink, the court record puts the delay at about two months on one section of the route.
+110. Wet’suwet’en hereditary chiefs ordered workers off the territory in 2020.
+112. At Northern Pulp, the mill’s own schedule put the start of replacement wastewater treatment months past the legal deadline.
+114. Pictou Landing First Nation asked the province for a fuller assessment of the new plant.
+116. At Grassy Mountain, the review panel explained which evidence persuaded it.
+118. At Ostrander Point, the Prince Edward County Field Naturalists challenged an approval the wind farm developer already held.
+120. Would gates on those roads protect the turtles?
+122. In June 2016, tribunal vice-chairs Heather Gibbs and Robert Wright revoked the approval, just as the naturalists and the Prince Edward County South Shore Conservancy had requested.
+124. At Clyde River in Nunavut, the Hamlet of Clyde River, the Nammautaq Hunters & Trappers Organization and Jerry Natanine challenged an offshore seismic survey.
+126. The Supreme Court of Canada unanimously cancelled the survey authorization in 2017.
+130. The Federal Court of Appeal overturned both pipeline approvals after finding gaps in consultation.
+132. For Northern Gateway, Enbridge planned to move 525,000 barrels of oil a day west to a tanker terminal near Kitimat, British Columbia.
+134. Gitxaala Nation, Haisla Nation and Gitga’at First Nation were among those who challenged Northern Gateway’s approval.
+136. Cabinet directed the National Energy Board to dismiss Northern Gateway’s application.
+138. The court overturned the Trans Mountain expansion’s first approval in 2018.
+140. Ottawa resumed consultations and the board reconsidered marine shipping.
+142. Trans Mountain opened the expanded system in May 2024, increasing capacity between Edmonton and Burnaby from 300,000 to 890,000 barrels a day.
+146. Who decides whether a pipeline gets a federal certificate?
+148. Bill C-39 received royal assent on December 16, 2026.
+150. The Canada Energy Regulator’s Commission has 60 days after receiving an application to check whether it’s complete.
+152. For less than 300 km of new right of way, the Commission decides.
+154. For 300 km or more of new right of way, Cabinet decides.
+156. The lead commissioner can exclude certain periods when calculating either reporting deadline.
+158. These certificate rules don’t cover the mines, wind farm or waste repository in this study.
+162. The clearest evidence I found that opponents stopped a proposal came from one vote and two appeals.
+164. Giving Ottawa more power would still leave me asking who made the call.
+166. Artificial intelligence tools helped collect records, check calculations, and draft, translate and review this article.

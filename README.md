@@ -4,7 +4,11 @@
 
 [Read the published article](https://casruta.github.io/posts/canadian-development-projects/) · [Lire en français](https://casruta.github.io/fr/posts/canadian-development-projects/) · [Browse the data](https://casruta.github.io/posts/canadian-development-projects/data/) · [Search the sources](https://casruta.github.io/posts/canadian-development-projects/sources/)
 
-I examined 17 Canadian projects that drew objections. Fourteen proposals ended, two pipelines entered service and one operating mill closed. To find out who influenced each outcome, I compared what opponents asked for with the reasons judges, ministers, regulators and developers gave. These selected cases cannot establish a national cancellation rate.
+When members of the Saugeen Ojibway Nation voted against a nuclear waste repository at Kincardine, Ontario Power Generation honoured its promise and dropped the site. Opponents of Energy East won a new hearing panel. The pipeline application stayed open.
+
+I traced [16 objections](reports/projects/data/participants.csv) to [12 Canadian decisions on 10 projects](reports/projects/data/rulings-reviewed.csv). Four decisions changed how a review ran. To find out who ultimately stopped a proposal, I followed each case through the decisions that came next.
+
+Of the 17 Canadian projects I examined, 14 proposals ended, two pipelines entered service and one operating mill closed. I selected projects that drew objections, so these cases cannot establish a national cancellation rate.
 
 ## Where to start
 
@@ -42,7 +46,7 @@ Save the HTML file and open it locally in a browser. The reader includes 68 docu
 
 ## Editing the published article
 
-This repository preserves the [reviewed article draft](https://github.com/casruta/casruta.github.io/tree/84b0815af497d4bdc96165b513ad8243b38befb9/reports/projects) and the wider study. Changes here do not deploy to GitHub Pages.
+This repository contains the wider study and a revision of the [original blog draft](https://github.com/casruta/casruta.github.io/tree/84b0815af497d4bdc96165b513ad8243b38befb9/reports/projects). Changes here do not deploy to GitHub Pages.
 
 **For a change to the live article, edit the drafts in the blog repository.**
 

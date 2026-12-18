@@ -162,6 +162,8 @@ Ministers accepted the recommendation against Phase 2 and retained the existing 
 
 [Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [Dan Vandal, 2022, p. 1](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=342156&applicationid=124701#page=1>)
 
+[Article section](https://casruta.github.io/posts/canadian-development-projects/#what-happened-to-the-17-projects) · [Dan Vandal, 2022, p. 2](<https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=342156&applicationid=124701#page=2>)
+
 **B186** · PDF p. 1, Jurisdiction under the agreement and legislation
 
 > section 12.8.3 of the Nunavut Agreement and set out under subsection 112(6) of the Nunavut Planning and Project Assessment Act

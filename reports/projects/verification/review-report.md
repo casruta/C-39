@@ -34,3 +34,9 @@ A separate reader checked both page titles against the English and French articl
 ## Narrative review on 18 December 2026
 
 The [article](../README.md) now accompanies the [full report](../report.md). The [independent reading](../review/reading.md) covers the chart, decisions, French edition and interpretation of the bill. The reviewer compared the 17 outcomes, recalculated the chart, checked the cited editions and examined the [additional passages](../narrative/extra.csv). The two 2022 filings concerning Mary River address different requests. The vote in Kincardine concerned a particular site. Both bilingual source libraries link back to the corresponding article sections.
+
+## Follow-up on objections and decisions
+
+On 18 December 2026 a separate AI verifier checked the revised English and French article against the records. The detailed review covers 68 actions on 19 projects, including 16 of the article’s 17. Applying the [date and evidence criteria](../methods.md#participation-and-decisions) yielded 16 objections linked to 12 distinct Canadian decisions on 10 projects. Two decisions counted for both Indigenous participants and environmental groups. Unifor filed its Northern Gateway challenge before the start date. The count excludes that filing even though the judgment falls within the period.
+
+The verifier traced 106 cited case references to 79 URLs and checked four parliamentary pages in the two languages. Downloads from 69 URLs matched archived checksums. Ten case pages and all four parliamentary pages differed at the byte level. The verifier checked the relevant passages and legislative provisions against the archived evidence. This check covers the citations in the article. It does not repeat the original coding of all submissions or change the archive’s receipts.
