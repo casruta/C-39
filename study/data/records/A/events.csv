@@ -1,0 +1,109 @@
+project_id,date,axis,event,sources
+CHP,2012-11-29,regulatory,"Enbridge’s application dated November 29 sought to reverse Line 9B between North Westover and Montréal, raise Line 9 capacity and permit heavy crude.",A222|A273|A274
+CHP,2013-09-10,design,"Enbridge filed a change of scope. The Board differentiated original, consultant and updated capital figures.",A283|A284|A285
+CHP,2014-03-06,regulatory,"The Board approved the modification under section 58 of the National Energy Board Act with conditions, including continuing engagement.",A222|A224|A225|A277|A278|A279
+CHP,2014-08-01,judicial,The First Nation appealed the Board decision to the Federal Court of Appeal.,A225|A226
+CHP,2015-10-20,judicial,The Federal Court of Appeal dismissed the appeal over a dissent.,A227|A230
+CHP,2015-12,commercial,Enbridge reported that the reversed line entered service before the Supreme Court granted leave. A subsequent filing confirmed Q4 2015 completion.,A261|A262|A228
+CHP,2016-03-10,judicial,The Supreme Court granted leave for a hearing with the Clyde River appeal.,A228
+CHP,2016-11-30,judicial,The Supreme Court heard the appeal.,A221|A235
+CHP,2017-07-26,judicial,The Supreme Court found consultation adequate and dismissed the appeal with costs to Enbridge.,A232|A233|A234|A235
+CLY,2011-01-08,design,The preliminary filing sought offshore exploration data in the 2011 season.,A240|A241
+CLY,2011-01-19,regulatory,"The Nunavut Planning Commission found the project outside the North Baffin planning boundary, so no conformity review was required. The affected communities and offshore location must be distinguished.",A287|A288
+CLY,2011-05-17,regulatory,The application dated May 17 sought permission for a two-dimensional offshore seismic survey in Baffin Bay and Davis Strait over as many as five open-water seasons.,A202|A205|A260
+CLY,2011-07,commercial,MKI deferred until the 2012 season to spend more time consulting and learning about Inuit traditional knowledge. Its target changed again.,A243
+CLY,2012-01-09,regulatory,The Board said it could not process the application until MKI answered an outstanding information request.,A244
+CLY,2012-07,policy,The Board identified a change in environmental assessment law. Its Canada Oil and Gas Operations Act mandate remained. MKI partly waived privilege to permit continued public participation.,A257
+CLY,2013-05,regulatory,The National Energy Board suspended assessment after proponents could not answer community questions. The assessment resumed after the August filing.,A203|A216
+CLY,2014-06-26,regulatory,The Board issued a geophysical operations authorization subject to conditions under the Canada Oil and Gas Operations Act.,A202|A205|A245|A246|A256|A258
+CLY,2014-07-16,commercial,"Before the review filing, the proponents said the remaining ice-free season was too short to meet benefits commitments and regulatory conditions. They prepared for 2015.",A247|A248|A207
+CLY,2014-07-28,judicial,The appellants sought judicial review in A-354-14.,A206|A207
+CLY,2014-12-18,regulatory,"The Board granted MKI’s October 1 date-change request and shifted the authorization period to July 1, 2015 through November 30, 2019.",A249
+CLY,2015-05-25,commercial,"With judgment reserved, the proponents notified the Board they intended to delay the start to the 2016 open-water season. They cited legal uncertainty, a requested undertaking, a possible injunction and deployment planning.",A250|A251|A252
+CLY,2015-08-17,judicial,The Federal Court of Appeal found consultation adequate and dismissed the application. The court filed its judgment the next day.,A204|A208
+CLY,2016-03-10,judicial,The Supreme Court granted leave and directed a joint hearing with the Line 9 appeal.,A209
+CLY,2016-11-30,judicial,The Supreme Court heard the appeal.,A201|A215
+CLY,2017-07-26,judicial,The Supreme Court allowed the appeal with costs and quashed the authorization for breach of the Crown’s duty to consult.,A212|A213|A214|A215|A217
+CLY,2017-10-30,judicial,The Supreme Court amended both language versions by adding footnotes to paragraphs 31 and 47. The reported judgment retains the quashing remedy.,A201|A213|A214
+NG,2005-02-02,design,Enbridge described development of the Gateway export line from Edmonton to the BC coast. Its later account traces feasibility work to 1998 and 2002.,A001|A007
+NG,2005-04-14,commercial,"Enbridge announced a cooperation memorandum for crude supply. The export proposal still had two possible BC ports, Kitimat and Prince Rupert.",A002
+NG,2005-07-07,design,The sponsor announced an open season for a potential return condensate line. Either line remained conditional on shipping commitments and other work.,A003
+NG,2005-07-28,commercial,"Enbridge disclosed separate standalone costs for the two possible lines, with potential joint savings. Their sum would overstate its joint scenario.",A004|A005|A006
+NG,2005-11-09,regulatory,Regulator lists the October preliminary package under the November 1 project heading. It describes two lines and a marine terminal near Kitimat.,A007|A008|A009
+NG,2010-05-27,regulatory,The partnership applied under section 52 of the National Energy Board Act for two lines between Bruderheim and Kitimat and a terminal. Its earliest Q4 2016 service case assumed a Q2 2012 Cabinet decision.,A010|A011|A012|A013|A017
+NG,2013-12-19,regulatory,"The Joint Review Panel recommended certificates subject to 209 conditions. It recorded the sponsor’s later completion target of late 2018, the longer Prince Rupert option and the possibility of the oil line proceeding alone.",A014|A015|A016|A018
+NG,2014-01-17,judicial,Four judicial review applications against the report were filed. Gitga’at filed a fifth on January 20.,A028|A051|A052|A053|A054|A055
+NG,2014-06-17,regulatory,By P.C. 2014-809 the Governor in Council directed issuance of the certificates.,A018|A019|A079
+NG,2014-06-18,regulatory,The Board issued OC-060 and OC-061. Firm transportation agreements covering at least 60% of each line’s stated nominal capacity had to be filed at least six months before construction.,A019|A020|A021
+NG,2014-07,judicial,The sponsor reported nine requests for leave to seek review of Cabinet’s order. The substantive notices followed in October.,A270|A029|A042|A043
+NG,2014-10-02,judicial,Gitxaala filed for review of the Cabinet order. The eight other applications followed on October 3.,A029|A042|A043|A044|A045|A046|A047|A048|A049|A050
+NG,2014-11-24,judicial,Four certificate appeals were filed on November 24 and 25. These joined the Cabinet and report challenges.,A025|A030|A056|A057|A058|A059
+NG,2015-12-21,commercial,"The sponsor reported funding support and outstanding appeals, with no firm shipping agreements or execution date.",A022
+NG,2016-01-13,judicial,In Coastal First Nations the BC Supreme Court set aside part of the equivalency agreement. Ministers had to exercise provincial certificate powers and consult Gitga’at. The court rejected a provincial veto.,A093|A094|A095
+NG,2016-02-19,commercial,"Enbridge reported that its criteria for commercial security had not been met. It anticipated higher costs for terrain, excavation, labour, conditions and other reasons. Potential shippers were funding about half of spending to date.",A265|A266|A267|A268|A269
+NG,2016-05-06,regulatory,"Northern Gateway and Aboriginal Equity Partners requested three more years to start construction, to December 31, 2019. They cited the BC certificate process, litigation and uncertainty over north coast tanker policy.",A062|A063|A064|A072|A078|A096
+NG,2016-05-25,regulatory,The Board treated the extension as a section 21 variance requiring Cabinet approval and invited public comment.,A072|A073
+NG,2016-06-20,commercial,The sponsor said final shipper obligations depended on regulatory approvals and the end of appeals. No firm agreements had been signed. British Columbia approval remained outstanding and participants continued funding.,A020|A021|A023|A024|A078
+NG,2016-06-23,judicial,The Federal Court of Appeal majority quashed P.C. 2014-809 and both certificates for inadequate Phase IV consultation. Cabinet could decide afresh. The court dismissed all five challenges to the panel report. One judge dissented.,A025|A031|A036|A037|A038|A039|A040|A041|A060|A091|A092
+NG,2016-06-30,judicial,The court released the June 23 judgment. The Board expressly used June 30 as the release date.,A060|A077
+NG,2016-07-08,regulatory,The Board suspended the extension and condition reviews indefinitely as a result of the quashing.,A077
+NG,2016-09-23,regulatory,P.C. 2016-836 extended Cabinet’s redetermination deadline to November 25.,A079
+NG,2016-11-25,regulatory,"P.C. 2016-1047 directed dismissal under section 54. Cabinet cited wildlife effects and tanker spill risks in Douglas Channel, rejected the public interest recommendation and found significant adverse effects unjustified under the Canadian Environmental Assessment Act, 2012.",A079|A080|A081|A082
+NG,2016-12-06,regulatory,"The Board issued rescission orders RO-OC-060 and RO-OC-061, confirmed dismissal, superseded the earlier environmental decision and ended the extension and compliance proceedings.",A083|A084|A097|A098
+NG,2017-02-17,commercial,"Enbridge disclosed that the proposal could not proceed as envisioned, that activity was confined to winding down and exploring value preservation, and that it had taken a 2016 impairment after recoveries.",A085|A086|A087|A088
+NG,2019-02-15,commercial,Enbridge’s 2018 annual filing retrospectively linked the 2016 impairment to the federal direction to dismiss. This is a later confirmation of the same charge.,A089
+NG,2019-06-21,policy,"Parliament’s Oil Tanker Moratorium Act received royal assent. It restricted specified north coast loading, unloading and mooring above a cargo threshold, with exceptions. This subsequent policy is context for possible alternatives.",A090
+TMX,2008-11-01,construction,"Trans Mountain described the earlier Anchor Loop as in service by November 1, bringing nominal system capacity to 300,000 barrels per day. It reported other unsuccessful solicitations in 2006 and 2008.",A100|A106
+TMX,2011-10-19,commercial,The partnership announced the forthcoming public open season to gauge interest in expansion. It gave existing capacity without specifying the new facilities.,A101
+TMX,2011-10-20,design,"The public procedure specified completion of looping in Alberta and BC, pumps, tanks and Westridge expansion. Its toll case assumed a 600,000 b/d expanded system. The advertisement targeted early 2017 service.",A102|A103|A104|A105
+TMX,2012-06-29,regulatory,"The company applied for a toll methodology, subject to subsequent development of the facilities.",A104|A106|A107|A326
+TMX,2013-05-17,regulatory,The Board approved the toll application. The sponsor reported long-term contracts from 13 shippers.,A107|A326|A354
+TMX,2013-05-23,design,"The project description proposed 890,000 b/d system capacity. Its conceptual December 2017 start depended on a certificate by late 2015, field data, review and engagement.",A108|A109|A327
+TMX,2013-12-16,regulatory,Trans Mountain submitted its facilities application. The Canadian capital estimate separated allowance for funds used during construction from the project subtotal.,A110|A111|A112
+TMX,2016-05-19,regulatory,"The Board recommended approval with 157 conditions. It attached weight to shipper commitments, rejected a greater probability of domestic refining on refusal and left a detailed comparison with rail unresolved.",A113|A114|A328|A337|A338
+TMX,2016-06-16,judicial,Squamish filed the first of six direct report challenges. Others followed on June 17 and 20.,A122|A123|A124|A125|A126|A127|A143
+TMX,2016-11-29,regulatory,P.C. 2016-1069 directed issuance of a certificate and authorized amendments.,A165
+TMX,2016-12-01,regulatory,The Board issued OC-064 and two amending orders.,A166
+TMX,2017-02-27,judicial,The Stk’emlupsemc te Secwepemc representatives filed for review of Cabinet’s order. Seven related applications followed in March.,A128|A129|A130|A131|A132|A133|A134|A135|A144|A164
+TMX,2017-09-29,construction,The sponsor later reported the start of work at Westridge Marine Terminal.,A171
+TMX,2018-01-17,commercial,"Kinder Morgan Canada identified potential unmitigated slippage to December 2020, citing permitting and approvals. This was a risk scenario.",A167
+TMX,2018-04-08,commercial,"Kinder Morgan Canada suspended non-essential activity and spending, specifically citing BC government opposition. This step preceded the judgment.",A168
+TMX,2018-05-29,commercial,The parties announced a federal purchase agreement and a temporary funding guarantee for planning and construction. The purchase included existing assets and the US Puget Sound system.,A169|A172
+TMX,2018-08-30,judicial,"The court quashed P.C. 2016-1069, nullifying OC-064, and remitted the matter. It required reconsideration of marine shipping and renewed consultation before any reapproval. All six report challenges failed.",A142|A158|A159|A160|A161|A162|A163|A344
+TMX,2018-08-31,commercial,The previously agreed purchase closed. Trans Mountain Corporation acquired four entities. The purchase price covered much more than this expansion.,A169|A172|A335
+TMX,2018-09-05,construction,Trans Mountain confirmed a safe wind-down of field construction. Its September 10 follow-up described remaining work to secure the terminal.,A170|A171|A344
+TMX,2018-09-20,regulatory,"P.C. 2018-1177 required reconsideration within 155 days, specifically covering marine shipping effects and species at risk.",A174
+TMX,2018-10-05,regulatory,"After announcing its intention on October 3, Canada reinitiated Phase III consultation and wrote to potentially affected groups.",A175|A333
+TMX,2018-10-12,regulatory,The Board included project-related shipping from Westridge to the 12-nautical-mile territorial sea limit in the designated project.,A176
+TMX,2018-12-31,construction,The owner reported both shutdown work and ongoing planning and design from the purchase through year-end. Shipper agreements remained a commercial consideration.,A173|A329
+TMX,2019-02-22,regulatory,"The Board again recommended approval, now with 156 conditions and 16 recommendations. It found likely significant adverse effects on Southern Resident killer whales and associated Indigenous cultural use. A profile gives February 2, in conflict with the order and project archive.",A176|A179|A181|A316|A330|A331|A349|A355
+TMX,2019-04-17,regulatory,P.C. 2019-0378 extended Cabinet’s decision deadline to June 18 for consultation. The explanatory note attributes the extension to requests from Indigenous groups without naming them.,A325|A353
+TMX,2019-05-02,judicial,"The Supreme Court dismissed Burnaby’s request for leave to appeal the August 2018 decision, with costs to Trans Mountain Pipeline ULC.",A374|A375
+TMX,2019-06-18,regulatory,"P.C. 2019-820 directed issuance of a new certificate. Cabinet found the likely significant adverse effects justified and amended conditions on consultation, tracking commitments, monitoring and emergency planning.",A177|A178|A323|A345|A346
+TMX,2019-06-21,regulatory,"The Board issued OC-065 and amending orders, with further process required on route and compliance.",A180|A324
+TMX,2019-07-08,judicial,The first motions for leave to challenge renewed approval were filed. Twelve in all were consolidated. The last filing date was July 17.,A376|A386|A387|A388|A390|A392|A397|A385|A389|A391|A394|A395|A396
+TMX,2019-07-19,regulatory,The Board set out resumption of regulatory processes. Earlier decisions and orders would stand unless relevant circumstances had materially changed.,A181|A332
+TMX,2019-08-22,construction,"The owner reported construction restarting, including at Burnaby, Westridge and in Alberta. Materials had continued to arrive earlier in the year.",A182
+TMX,2019-09-04,judicial,"In Raincoast the court granted six of twelve leave motions. Only the adequacy of consultation after the 2018 judgment could proceed. Other grounds, including federal ownership and environmental allegations, failed the leave test.",A376|A377|A378|A379|A380|A381|A386|A387|A388|A390|A392|A397|A385|A389|A391|A394|A395|A396
+TMX,2019-09-11,judicial,Six applicants initiated review of the renewed approval with leave limited to consultation. Environmental challenges did not clear the leave threshold.,A136|A137|A138|A139|A140|A141|A184|A190
+TMX,2019-11-04,judicial,"Two applicants discontinued. Four remained, with Coldwater as the new lead file under the November 5 amendment.",A184|A190|A191|A334
+TMX,2020-02-04,judicial,In Coldwater the Federal Court of Appeal found the renewed decision reasonable and dismissed the four remaining applications with costs.,A184|A185|A186|A187|A188|A189|A340
+TMX,2020-02-07,commercial,Trans Mountain Corporation announced a revised capital estimate and expected service by the end of 2022.,A183
+TMX,2020-03-05,judicial,The Supreme Court refused leave applications concerning the September 2019 leave ruling. This preceded further leave decisions on the February 2020 merits ruling.,A405|A407|A409|A410|A416
+TMX,2020-07-02,judicial,The Supreme Court refused leave to appeal Coldwater. The official report names the four court files. No new merits ruling followed.,A192|A382
+TMX,2020-10-09,design,Trans Mountain applied to vary the corridor in the Coldwater Valley in favour of the West Alternative.,A192|A194
+TMX,2020-12-18,construction,The company temporarily suspended construction across the project for safety reasons. Work resumed in the first quarter of 2021.,A199
+TMX,2021-07-19,regulatory,"The Commission communicated its approval of the West Alternative. AO-008-OC-065, considered July 9, varied the certificate, removed condition 39 and bound the company to its commitments.",A193|A194|A195
+TMX,2021-08,design,Published reasons gave weight to Coldwater’s drinking water and route preference. The longer West Alternative entailed two river crossings and more disturbance.,A196|A197|A198|A342
+TMX,2021-11,construction,Flooding constrained work across parts of BC in November and December. Crews redirected effort to response and cleanup. Heat and wildfire precautions had constrained some August work.,A301
+TMX,2022-03-28,commercial,"The 2021 report documented a revised estimate including financing, design changes, pandemic and flood effects. Completion was forecast for Q4 2023.",A300|A352
+TMX,2023-09-25,design,The owner reported approval of a routing deviation within the established right of way near Jacko Lake.,A302
+TMX,2024-01-12,construction,The owner reported a conditional tunnel crossing variance to mitigate construction risk and protect the schedule.,A302
+TMX,2024-04-11,construction,The owner dates the final weld to April 11. Commercial commencement followed in May.,A305|A306
+TMX,2024-05-01,commercial,The expanded system entered commercial service after operating authorization. Revenue recognition began under preliminary tolls. The owner reported first ship loading from the expanded line in the second half of May.,A303|A306|A315|A336
+TMX,2024-12-31,construction,"At year-end the owner separated cumulative construction capital from financing costs and expected further reclamation, road and civil work.",A304|A305
+TMX,2025-12-31,construction,"Contractor settlements partly offset ongoing cleanup, reclamation and related expenditures during 2025.",A307
+TMX,2026-08-27,design,The company applied for a further mainline optimization increase. A drag-reducing agent project had separate approval. These are distinct from the 2024 expansion.,A310
+TMX,2026-09-28,regulatory,"The company reported approval of a toll and service settlement, with implementation expected in January 2027.",A309
+TMX,2026-10,commercial,The owner reported initial information sessions about potential Indigenous equity participation. No ownership transfer inferred.,A313
+TMX,2026-11-05,commercial,The Q3 report confirmed mainline deliveries and separate follow-on investment. It distinguished the Pacific Link agreement and subsequent listing from expansion of this system.,A308|A310|A311|A312|A314

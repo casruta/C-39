@@ -1,0 +1,10 @@
+check,last_stage,count
+active,Proposed,53
+active,Under Construction,40
+entry conflict,Under Construction,1
+next month,Cancelled,14
+next month,Completed,62
+same month,Cancelled,6
+same month,Completed,7
+timing conflict,Cancelled,1
+unlinked,Unlinked,2

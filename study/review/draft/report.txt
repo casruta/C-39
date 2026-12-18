@@ -1,0 +1,108 @@
+# How did organized opposition change Canadian development projects?
+
+## Abstract
+
+**Organized interventions changed permits, routes and one sponsor’s choice of site. The evidence cannot establish a national loss of income.** At Kincardine, Ontario Power Generation dropped a waste repository after the Saugeen Ojibway Nation voted against it. At Trans Mountain, opponents won a court order that removed the authority to build. The expanded pipeline entered service in May 2024.
+
+This study follows 27 Canadian project files from 4 November 2015 through 16 December 2026, including earlier proposals with later decisions. A separate comparison covers 51 Alberta wind and solar rulings. We separate decisions before and after the [14 March 2025 change of government](research/inventories.md#periods-in-office). Neither sample represents all Canadian proposals. The evidence is strongest on what decision-makers changed and weakest on what Canada would otherwise have produced.
+
+## Key findings
+
+- **The same project could draw support and opposition.** Four of the 17 original files across the study period had clear backing for the development from at least one Indigenous body. Five had labour backing. The [scope check](results/review/support-summary.csv) includes conditional support and separates it from a preference about one route.
+- **Consultation failures mattered in three of five selected rulings** on federal approvals from 2016 to 2020. In each of the three, the court set aside the authorization. The expanded Trans Mountain pipeline subsequently opened. [Court records](research/cases/legal.md)
+- **Alberta refused four of 24 applications with an organized objection in the ruling and three of 26 without one.** The 2023–25 comparison includes municipalities and local groups. One file was unclear. [Ruling counts](results/auc/outcomes.csv)
+- **The assumed oil price gain changed the sign of Northern Gateway’s forecast.** At an 8% discount rate, the sponsor’s model put Canadian net benefits at C$23.533 billion with the gain and negative C$209 million without it, both in 2012 dollars. [Model check](research/cases/gateway.md)
+
+## Introduction
+
+The economic question turns on whether the project could have opened sooner, or at all, without a particular action. A successful challenge can expose a flaw in government consultation. Even after a court sets aside a permit, the government may correct the flaw, reject the application or approve a different route. The sponsor still needs customers and financing.
+
+We followed objections, support and negotiated changes through those decisions. We treated the exercise of Indigenous rights separately from political advocacy. The [case index](research/cases/README.md) covers the original 17 leads and ten further files. The [answers to all 15 research questions](research/questions.md) distinguish findings for those cases from questions about Canada as a whole.
+
+## Data sources
+
+The public inventories cover different stages of development. Natural Resources Canada lists active resource investments. The federal assessment registry tracks reviews. Alberta records project stages over time. British Columbia reports some forms of Indigenous involvement. The [inventory audit](research/inventories.md) shows why adding these lists would count some investments more than once and miss others.
+
+The [evidence index](research/evidence/README.md) links the case histories to court reasons, public submissions, government decisions, Indigenous records, union statements, financial reports and technical studies. The [source register](sources/README.md) identifies the editions, including English and French texts. Each file stops at its last verified event. Coverage ends earlier than December 2026 in several series.
+
+## Statistical methods
+
+We separated the original leads from [registry selections](results/registry/pilot-draw.csv) and other comparisons. The main cost test requires a first public estimate above C$100 million for the Canadian investment. Most early budgets were missing or covered a different design. We retained those files for studying how decisions changed and tested [later cost estimates](results/cases/cost-sensitivity.csv) separately.
+
+We counted each ruling once even when several parties won relief. Two readers independently rated 68 selected actions on 19 files. They agreed on 55 of 68 ratings before reconciliation. The [coding audit](research/review.md) explains the 13 differences. The readers saw the same factual prompts. Several actions concerned the same decision.
+
+A fair cancellation comparison requires the same follow-up and a credible search for opposition on both sides. We could not verify enough files with no organized action to estimate that difference. We report observed counts, timing and alternative assumptions. The [statistical assessment](research/methods.md) explains why a regression would leave the main sources of bias unresolved.
+
+## Results
+
+### National coverage
+
+**Canada’s 2025 resource inventory contained 359 active entries above C$100 million.** Their reported budgets totalled C$630.2 billion. Twelve other entries equalled the cut-off. The 25 entries above C$5 billion accounted for 54.3% of the value of all 474 entries.
+
+![Of 474 entries, 359 cleared C$100 million and 25 cleared C$5 billion.](figures/01-inventory.png)
+
+**Figure 1. Raising the cut-off from C$100 million to C$5 billion takes the count from 359 to 25.** Each bar counts entries in Canada’s 2025 active resource inventory with reported capital costs strictly above the amount shown. The same project can clear several cut-offs. The 474 entries cover planned projects and those under construction. The inventory excludes projects without a cost estimate. Costs are in Canadian dollars as reported, without an inflation adjustment. [Data](data/charts/01-inventory.csv) · [Source and checks](review/verification/registry.md)
+
+The number of proposals since November 2015 remains unknown. Of 111 additions to the 2025 inventory, 74 were new entries, 21 returned and 16 entered because of cost. The previous year’s 98 removals split evenly between interruptions and removals during verification. Interruptions included projects on hold. [Annual reconciliation](results/national/balance.csv) · [Changes in coverage](results/national/changes.csv)
+
+### Positions and outcomes
+
+**All 17 original leads had an objection from at least one of the three groups studied.** Fifteen had outright opposition. In this comparison, objections include outright opposition and requests for changes. The search includes cross-border actions on Canadian projects. The project brief identified these cases for investigation.
+
+![In 17 files, Indigenous bodies had objections in 15 and support in eight. Environmental groups had 15 and zero, and labour had four and five.](figures/02-positions.png)
+
+**Figure 2. Eight of the 17 selected Canadian project files show both Indigenous support and an Indigenous objection.** The study began with these 17 cases because they drew scrutiny. Each bar counts files with at least one dated position from 4 November 2015 through 16 December 2026. Support includes conditional backing for a specific step. Objections include requests for changes. Positions can differ across bodies and over time. The overlap comes from matching files. Zero means the search found no such record. [Data](data/charts/02-positions.csv) · [Underlying actions](results/cases/actions.csv)
+
+The distinction between a project and a specific step halves the Indigenous support count from eight to four. The stricter reading requires support for the development from a body speaking in its own name. It counts Frontier, Grassy Mountain, Keystone XL and Northern Gateway. Two involved equity partners. Excluding those partners leaves two files. Coldwater supported a western route to protect drinking water and expressly withheld support for the overall expansion. [Independent reading](review/support/review.md) · [Coldwater’s filing](research/evidence/L-00.md#l020)
+
+Labour bodies supported developments in five files, including the proposed treatment facility for Northern Pulp. At Energy East a trade union spoke in favour of the pipeline. At Mary River a union urged approval of the expansion. At Hydro One, a separate ownership case, CUPE challenged the share sale and lost on appeal. [Labour and other positions](results/review/support-scope.csv) · [Ownership case](research/cases/ownership.md)
+
+Of the 17 leads, two entered service, sponsors stopped five, public decisions stopped nine submitted versions and one operating mill closed. Some proposals later returned in a different form. The [outcome counts](results/decisions/selected-outcomes.csv) cannot estimate a Canadian cancellation rate. At [East Windsor](research/cases/comparisons.md) the expansion opened despite opposition. At Mackenzie Gas opponents lost the extension dispute and the partners later stopped work for commercial reasons.
+
+### Decisions that changed
+
+**Twenty decisions across 13 files involved formal relief or express reliance on a participant’s evidence or request.** This count includes two US rulings on Keystone XL, supportive interventions and one court result with limited information on the remedy. Requiring an adverse action during the study period leaves 15 decisions in 11 files. Of the original 20 decisions, just two meet the strict initial cost test. Both concern Trans Mountain. [Decision list](results/decisions/decisions.csv) · [Alternative counts](results/decisions/sensitivity.csv)
+
+Several different outcomes can follow the same court remedy. Among the [five selected federal approval rulings](research/consultation.md), inadequate consultation contributed to every ruling that set an authorization aside. Those three concerned Northern Gateway, Trans Mountain in 2018 and Clyde River. The other two upheld Line 9B and the renewed Trans Mountain approval. The court also found a marine assessment defect in the 2018 case.
+
+Trans Mountain regained its certificate 295 days after the 2018 judgment and reported restarting construction after 357 days. The two intervals overlap. The regulator later approved a route 2.85 km longer after weighing Coldwater’s preference. The expanded system opened on 1 May 2024. We could not isolate how many days the court action added to the opening date. [Timeline and route](research/cases/legal.md#trans-mountain-expansion)
+
+At Northern Gateway the court reopened the decision and Cabinet then directed dismissal. Enbridge had yet to secure firm transportation agreements. Unifor and environmental applicants shared the remedy with First Nations. The record does not show that each applicant’s own argument determined the result. [Judgment and commercial evidence](research/cases/legal.md#northern-gateway)
+
+At Kincardine the link reached a business decision. Ontario Power Generation had committed to respect the Nation’s decision. The January 2020 vote was 1,058 against and 170 in favour, with four spoiled ballots. The sponsor gave notice the following month. Its later accounts raised projected storage costs and lowered projected disposal costs across a broader programme. OPG still had to manage the waste. [Vote and accounts](research/cases/industry.md#kincardine-nuclear-waste-repository)
+
+### Alberta comparisons
+
+**The estimated share of Alberta registry entries marked cancelled depends on how missing records are treated.** We screened proposals recorded above C$100 million at entry and followed them for 36 months after their first year. Of 122 qualifying entries, 11 had a cancellation label, 32 had a completion label and 76 had neither. Assigning none or all of three unresolved records to cancellation gives 9.0% to 11.5%. These are bounds on recorded labels under two assumptions. [Follow-up and alternatives](results/alberta/bounds.csv)
+
+The refusal rate in Alberta’s power rulings was 5.1 percentage points higher with a recorded objection. The rates were 16.7% and 11.5%, rounded separately. Only six rulings matched the same project in the registry above C$100 million at entry. In those six, the only refusal was among the three without a recorded organized objection. Only three of the full 51 rulings clearly involved an adverse request from the Indigenous, environmental or labour groups of interest, including coalition participation. [Screen and later rulings](research/alberta-decisions.md)
+
+![Median days with and without a recorded organized objection were 322 and 134 across 44 files, then 322.5 and 312 in the 25 with both notices.](figures/03-time.png)
+
+**Figure 3. The difference in median time falls from 188 to 10.5 days among files with both notices.** The bars show calendar days from public application notice to the initial Alberta wind or solar ruling in 2023–25. The first pair covers 44 selected files with a dated notice and a clear classification. The second keeps the 25 that also had a hearing notice. The numbers inside the bars count files. We counted requests for refusal or material changes by organizations, municipalities and people acting jointly. We excluded unclear cases. The difference cannot tell us how much time an objection added. [Data](data/charts/03-time.csv) · [Notices](results/auc/notice-sequence.csv)
+
+Hearing notices were much more common in files with organized objections. The commission issued them in 23 of 24 such files and five of 26 comparison files. A regulator can call a hearing because of objections or because of other concerns. Selecting hearing files changes the comparison and may remove part of the process under study. [Notice checks](results/auc/notice-splits.csv)
+
+### Economic consequences
+
+**The accounts reveal real financial exposure, but they do not isolate lost Canadian output.** Enbridge reported a C$373 million pre-tax impairment after recoveries on Northern Gateway. Alberta’s public investor had a net outflow of C$1.320 billion on selected Keystone XL transactions through March 2026. The two amounts measure different things. [Gateway accounts](research/cases/legal.md#northern-gateway) · [Keystone cash flows](research/cases/pipelines.md)
+
+The cost of a year’s delay depends on what else changes. In six comparisons from the Parliamentary Budget Officer’s 2020 Trans Mountain model, moving service back one year reduced financial net present value by C$700 million to C$1.1 billion. Each assumed C$12.6 billion in construction costs. None measures the cost of the court ruling. [Six schedule comparisons](analysis/economics/timing.csv)
+
+For Northern Gateway, the sponsor’s forecast implied average annual pipeline revenue of C$831.1 million over 2019–48 in 2012 dollars. The larger claim about Canadian benefits depended on how much more producers could earn on oil sold throughout the market. [The underlying model](research/cases/gateway.md) assumed the same oil production with and without the project in its social valuation.
+
+Mine forecasts show why sales, taxes and Canadian income need separate estimates. At Grassy Mountain the original filing distinguishes annual receipts from discounted totals. At the reference coal price, annual federal tax was C$28 million, Alberta tax C$19 million and Alberta royalties C$30 million. The combined present value at 8% was C$503 million in 2019 dollars.
+
+![The sponsor projected annual taxes and royalties of C$19 million, C$77 million and C$160 million at coal prices of US$100, US$140 and US$200 per tonne.](figures/04-coal.png)
+
+**Figure 4. At US$140 a tonne, Benga projected C$77 million a year in taxes and royalties.** Each bar combines federal and Alberta taxes with Alberta royalties for one price scenario over the proposed 23 years of Grassy Mountain operations. Amounts are annual averages in millions of 2019 Canadian dollars. All three assume the mine opens. The US prices come from Benga’s scenarios. The review panel questioned the forecasts. [Data](data/charts/04-coal.csv) · [Original filing and review](research/cases/mineral-forecasts.md)
+
+At Mary River the rejected northern expansion accounted for C$1.253 billion in forecast construction spending in Canada. The much larger [economic forecast](research/cases/mary-river.md) included the existing mine and a separate southern route. The mine kept operating. Treating the entire forecast as lost would count output that continued.
+
+### Policy and timing
+
+**A shorter review could leave the opening date unchanged.** At Northern Pulp, the sponsor’s own timetable for replacement treatment already ran beyond the statutory deadline before the minister required more assessment. At Keystone XL, a Canadian permit could not restore the US authorization. The [Bill C-39 review](research/policy.md) identifies which steps might change under the House-passed text and which conditions remain unresolved.
+
+## Disclosures
+
+This is a research pilot prepared by AI agents. Separate agents checked original records, calculations and reader comprehension. No human legal, economic or peer review is claimed. The [review record](review/reading.md) describes the checks and outstanding limits. The [project record](progress/STATUS.md) distinguishes completed work from the wider national study.

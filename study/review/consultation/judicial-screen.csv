@@ -1,0 +1,103 @@
+record_id,project_id,event_date,screening,reason,linked_citations,sources
+E-e850818a795d,CGL,2018-11-26,injunction,Application for or ruling on access injunction,,D017
+E-1c2557d630dc,CGL,2018-12-14,injunction,Application for or ruling on access injunction,,D017
+E-a4f1e8494196,CGL,2018-12-21,injunction,Application for or ruling on access injunction,,D017|D018
+E-fea0dc516ae9,CGL,2019-12-31,injunction,Application for or ruling on access injunction,,D024
+E-98d8eaa448c5,CGL,2021-04-20,non_consultation,Dismissed extension challenge on other grounds,2021 BCSC 717,D028|D030|D053
+E-8f3400d76f7b,CHP,2014-08-01,pre_window,Earlier proceeding or decision,,A225|A226
+E-464e7b0ba6c9,CHP,2015-10-20,pre_window,Earlier proceeding or decision,2015 FCA 222,A227|A230
+E-6526b5ecb948,CHP,2016-03-10,leave,Leave granted,,A228
+E-c41574a9e6ba,CHP,2016-11-30,hearing,Appeal heard,,A221|A235
+E-ab6ddaaf93b5,CHP,2017-07-26,core,Separate Supreme Court disposition,2017 SCC 41,A232|A233|A234|A235
+E-71605e9a773f,CLY,2014-07-28,pre_window,Earlier proceeding or decision,,A206|A207
+E-0b1a9ed96826,CLY,2015-08-17,pre_window,Earlier proceeding or decision,2015 FCA 179,A204|A208
+E-3681168515f9,CLY,2016-03-10,leave,Leave granted,,A209
+E-91fd71086c27,CLY,2016-11-30,hearing,Appeal heard,,A201|A215
+E-e6d62290e06e,CLY,2017-07-26,core,Separate Supreme Court disposition,2017 SCC 40,A212|A213|A214|A215|A217
+E-e4126fa7e64d,CLY,2017-10-30,correction,Footnotes added without a new disposition,,A201|A213|A214
+E-c842ca204571,EAS,2014-09-01,pre_window,Earlier proceeding or decision,,D211
+E-8eca49e47c1d,EAS,2014-09-23,pre_window,Earlier proceeding or decision,,D212|D213|D284
+E-a2e1bc39205e,EAS,2016-05-06,suspension,Agreed suspension of civil proceedings,,D287|D288|D289
+E-5c5e9e7086ff,GRM,2021-08-13,filing,Application or appeal filed,,B047
+E-d65271a14935,GRM,2021-09-03,filing,Application or appeal filed,,B049|B050
+E-8e51132c811e,GRM,2022,leave,Provincial procedural track and refusal of leave,,B053
+E-fdbd337253d2,GRM,2024-02-12,refusal,"Review of federal refusals, dockets verify outcome only",2024 FC 231,B046|B049|B050|B055
+E-ad2aeac5d783,GRM,2024-03-12,filing,Application or appeal filed,,B051
+E-86ca9200af2a,GRM,2025-10-02,leave,Provincial procedural track and refusal of leave,,B054|B096
+E-2fd03c3cd815,GRM,2026-01-08,discontinuance,Sponsor appeal discontinued,,B052
+E-9b40d83844c3,GRM,2026-11-30,correction,Correction entry or receipt,,B048
+E-cdaebfafb94c,GRM,2026-12-02,correction,Correction entry or receipt,,B117
+E-45031ebc67a9,HYO,2016-09,civil,Misfeasance action over a share sale,,I023
+E-2e9ad35a8af6,HYO,2016-12-07,civil,Misfeasance action over a share sale,,I022|I023|I024|I025
+E-d3be41b29c3d,HYO,2017-08-14,civil,Misfeasance action over a share sale,,I030|I031|I032
+E-16b5f8f54619,HYO,2018-03-19,civil,Misfeasance action over a share sale,,I030|I044
+E-4f0affd97897,HYO,2018-03-27,civil,Misfeasance action over a share sale,,I045|I046|I047|I059
+E-36787c8acb58,KXL,2018-08-15,foreign,United States litigation,,D120
+E-53e55697a7a0,KXL,2018-11-08,foreign,United States litigation,,D121|D122|D123
+E-c20066b11c11,KXL,2018-11-15,foreign,United States litigation,,D124
+E-ce67edf8d5be,KXL,2019-02-15,foreign,United States litigation,,D125
+E-1debe6c659a6,KXL,2019-06-06,foreign,United States litigation,,D127
+E-92c7de859fab,KXL,2020-04-15,foreign,United States litigation,,D132|D133
+E-23043c1f94dd,KXL,2020-05-11,foreign,United States litigation,,D134|D135
+E-77f477be32dd,KXL,2020-07-06,foreign,United States litigation,,D137|D175
+E-2b6cd2e26452,KXL,2020-10-16,foreign,United States litigation,,D130
+E-8c3d2c8fe1d2,KXL,2021-05-17,foreign,United States litigation,,D131
+E-ed09a3cd6dd4,KXL,2021-08-11,foreign,United States litigation,,D138
+E-aed49c545620,KXL,2022-07-15,foreign,United States litigation,,D139
+E-be6e210b858b,KXL,2022-09-27,foreign,United States litigation,,D128
+E-b7d398ca3427,MMT,2020-05-21,directive,"Commission invitation about a directive on proposed agreement terms, separate from project authorization",2021 MBCA 47,J305|J226
+E-d21709e94211,MOR,2009-10-22,pre_window,Earlier proceeding or decision,,B420|B740|B810
+E-8aa31b2e847d,MOR,2013-04-03,pre_window,Earlier proceeding or decision,,B652
+E-2dbd77bd9c5a,MOR,2013-12-09,pre_window,Earlier proceeding or decision,,B438|B439|B440|B441
+E-14fd6e842da4,MR2,2026-05-15,creditor,Creditor proceedings,,B456|B476|B501
+E-5ebeb359eb3c,MR2,2026-10-14,creditor,Creditor proceedings,,B479
+E-74dbbc26bf8c,MR2,2026-10-26,creditor,Creditor proceedings,,B478
+E-d9675ce68d1e,MR2,2026-10-29,creditor,Creditor proceedings,,B477|B480
+E-c55edcaac75f,MR2,2026-12-04,creditor,Creditor proceedings,,B459|B460
+E-0a84254c1837,NG,2014-01-17,pre_window,Earlier proceeding or decision,,A028|A051|A052|A053|A054|A055
+E-2f76f6ef4f06,NG,2014-07,pre_window,Earlier proceeding or decision,,A270|A029|A042|A043
+E-2de714ff8794,NG,2014-10-02,pre_window,Earlier proceeding or decision,,A029|A042|A043|A044|A045|A046|A047|A048|A049|A050
+E-b18d0313a73d,NG,2014-11-24,pre_window,Earlier proceeding or decision,,A025|A030|A056|A057|A058|A059
+E-ab2d85b04aae,NG,2016-01-13,agreement,Provincial equivalency agreement,2016 BCSC 34,A093|A094|A095
+E-6fe2fd9abee2,NG,2016-06-23,core,Federal direction and certificates,2016 FCA 187,A025|A031|A036|A037|A038|A039|A040|A041|A060|A091|A092
+E-9e3f5a7cbeed,NG,2016-06-30,release,Publication of June 23 judgment,,A060|A077
+E-40c9c74588ed,NPU,2020-01-23,filing,Review sought without a recorded merits judgment,,C130
+E-7ac98a4f7a21,NPU,2020-06-19,creditor,Creditor proceedings or mediation,,C131|C132|C166
+E-7451293944be,NPU,2022-04-22,filing,Review sought without a recorded merits judgment,,C146
+E-65a15ada7052,NPU,2022-05-09,creditor,Creditor proceedings or mediation,,C139
+E-b02ffb5af30e,NPU,2024-05-31,settlement,Court approval of settlement terms,,C143|C144|C145
+E-d2a082868374,NPU,2026-04-28,creditor,Creditor proceedings or mediation,,C153
+E-eb9ab39cbf5d,OST,2014-02-20,pre_window,Earlier proceeding or decision,,C322|C323|C324|C361
+E-b61c2bb8dcb3,OST,2014-03-12,pre_window,Earlier proceeding or decision,,C326|C328
+E-99eb61567c71,OST,2014-03-25,pre_window,Earlier proceeding or decision,,C327|C328|C380
+E-433c28a71f69,OST,2014-12-08,pre_window,Earlier proceeding or decision,,C329|C330|C372
+E-792da90ae1ba,OST,2015-04-20,pre_window,Earlier proceeding or decision,,C332|C333|C334|C335|C356|C368
+E-12410bcb32ea,OST,2016-07-06,status,Report about appeal period after a tribunal remedy,,C346|C347
+E-208ca99396b4,SAG,2024-07-15,arbitration,Investment arbitration submissions,,C042
+E-8ffa3d0b21de,SAG,2025-04-18,arbitration,Investment arbitration submissions,,C032
+E-fae462d396d6,SAG,2025-07-21,arbitration,Investment arbitration submissions,,C033
+E-84b52be9ca0a,SAG,2026-03-24,arbitration,Investment arbitration submissions,,C034|C035|C044|C045|C046|C054
+E-9204d42dd49b,SAG,2026-08-07,arbitration,Investment arbitration submissions,,C036
+E-14ad439a749f,STC,2014,pre_window,Earlier proceeding or decision,,J103
+E-097a47e5b726,STC,2015,pre_window,The First Nations’ federal trial ruling preceded November 4. J031 also refers to a landowner dismissal. See Q077.,2015 FC 1030,J031
+E-a45a8dda5cc6,STC,2015-07-02,pre_window,Earlier proceeding or decision,,J028|J029
+E-bad0f8696abb,STC,2015-09-18,pre_window,Earlier proceeding or decision,2015 BCSC 1682,J030|J092
+E-665bc190ca3c,STC,2016-02-29,injunction,Interim relief or access injunction,,J033|J034|J035|J036
+E-d60891d700b4,STC,2017-02-02,expanded,Provincial appeal decides adequacy. Federal appeal on January 23 leaves adequacy unchallenged.,2017 BCCA 58|2017 FCA 15,J038|J039
+E-4e36a644528c,STC,2017-06-29,leave,Two refusals of leave,,J040
+E-48084ad3a723,STC,2018-10-24,injunction,Interim relief or access injunction,,J051|J052|J053|J054|J055|J094|J105|J106|J107|J108|J109|J110|J112
+E-40d6ad0fed19,STC,2019-02-26,settlement,"Civil discussions, settlement or releases",,J056
+E-0420f1fbf496,STC,2020-08-05,settlement,"Civil discussions, settlement or releases",,J057|J058
+E-108a506120be,STC,2022-06-24,settlement,"Civil discussions, settlement or releases",,J063|J064|J065
+E-d551ab48d7cc,STC,2022-06-27,settlement,"Civil discussions, settlement or releases",,J066|J067|J099
+E-40a4bc12750a,TMX,2016-06-16,filing,Application filed,,A122|A123|A124|A125|A126|A127|A143
+E-8f1168e44e13,TMX,2017-02-27,filing,Application filed,,A128|A129|A130|A131|A132|A133|A134|A135|A144|A164
+E-a37c0fff0546,TMX,2018-08-30,core,Distinct Cabinet authorization under review,2018 FCA 153,A142|A158|A159|A160|A161|A162|A163|A344
+E-02eb7428cebe,TMX,2019-05-02,leave,"Leave motion, grant or refusal",,A374|A375
+E-07b63759a37d,TMX,2019-07-08,leave,"Leave motion, grant or refusal",,A376|A386|A387|A388|A390|A392|A397|A385|A389|A391|A394|A395|A396
+E-65ecd1da6608,TMX,2019-09-04,leave,"Leave motion, grant or refusal",,A376|A377|A378|A379|A380|A381|A386|A387|A388|A390|A392|A397|A385|A389|A391|A394|A395|A396
+E-14f46f3239d0,TMX,2019-09-11,filing,Application filed,,A136|A137|A138|A139|A140|A141|A184|A190
+E-04fcd6650dee,TMX,2019-11-04,discontinuance,Two applications discontinued,,A184|A190|A191|A334
+E-839518891c70,TMX,2020-02-04,core,Distinct Cabinet authorization under review,2020 FCA 34,A184|A185|A186|A187|A188|A189|A340
+E-a97e1515e6af,TMX,2020-03-05,leave,"Leave motion, grant or refusal",,A405|A407|A409|A410|A416
+E-7210beb5afdd,TMX,2020-07-02,leave,"Leave motion, grant or refusal",,A192|A382

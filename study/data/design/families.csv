@@ -1,0 +1,28 @@
+project_id,short_name,selection,pilot_slot,sector,case_status,chapter,summary
+NG,Northern Gateway,lead,2,Pipeline,regulator stopped,legal,Successful legal challenge reopened the decision. Cabinet chose dismissal and Enbridge recorded a charge.
+EAS,Energy East,lead,,Pipeline,sponsor stopped,energy,Recusal led to a restart of the review. Applicants withdrew amid regulatory and commercial uncertainty.
+KXL,Keystone XL,lead,4,Pipeline,sponsor stopped,energy,The earlier injunction ended. The US presidential permit revocation was a separate obstacle to service.
+TMX,Trans Mountain Expansion,lead,1,Pipeline,operating,legal,Approvals were restored after reconsideration. Coldwater’s route preference received explicit weight.
+CGL,Coastal GasLink,lead,7,Pipeline,operating,energy,Access issues and bridge work affected a section. The evidence does not isolate the effect on opening day.
+PNW,Pacific NorthWest LNG,lead,,LNG,sponsor stopped,energy,Approvals and conditional agreements preceded a market-based decision against proceeding.
+SAG,Énergie Saguenay,lead,3,LNG,regulator stopped,industry,Provincial and federal obstacles survived. A later arbitration concerns disputed expectations and expenses.
+FRO,Frontier,lead,,Oil sands,sponsor stopped,energy,Teck withdrew before a federal decision. No adverse federal ruling is inferred.
+GRM,Grassy Mountain,lead,6,Mining,regulator stopped,mines,Coal applications were denied. Exploration and a new assessment concern different permissions.
+AJX,Ajax,lead,,Mining,regulator stopped,mines,Community evidence carried weight. The province and Canada each declined the submitted project.
+MOR,Morrison,lead,,Mining,regulator stopped,mines,The proponent won reconsideration. Ministers refused again and planning continued despite an impairment.
+KIG,Kiggavik,lead,,Mining,regulator stopped,mines,An open start date and the risk of outdated information affected review. Commercial timing was already uncertain.
+MR2,Mary River Phase 2,lead,5,Mining,regulator stopped,mines,The northern expansion failed. The original mine kept shipping and a separate southern option remained.
+NPU,Northern Pulp,lead,8,Pulp,facility closure,industry,The mill stopped producing. Later site and replacement proposals had separate economics.
+OST,Ostrander Point,lead,,Renewables,regulator stopped,industry,The tribunal revoked approval again after considering a revised remedy. A corporate cancellation date is unverified.
+KIN,Kincardine repository,lead,,Nuclear waste,sponsor stopped,industry,The sponsor withdrew this site after a negative Nation vote under a pre-existing commitment.
+CLY,Clyde River,lead,,Exploration,regulator stopped,legal,The Supreme Court set aside the survey authorization. Initial deferrals and the court remedy require separate explanations.
+CHP,Chippewas of the Thames,companion,,Pipeline,operating,legal,Line 9B entered service before the Supreme Court found adequate consultation.
+ACE,Alberta Corridor Export,draw,9,Rail and terminals,construction,comparisons,Keyera sanctioned the rail investment. Service timing is still prospective.
+EWC,East Windsor expansion,draw,10,Gas generation,operating,comparisons,Local objections lost the vote. The sponsor later announced service after the original target.
+TRV,Travers Solar,draw,11,Renewables,operating,comparisons,The system operator verifies launch. The historical search is insufficient for a comparison without opposition.
+MGP,Mackenzie Gas Project,draw,12,Pipeline,sponsor stopped,comparisons,The extension was granted over opposition. Imperial then stopped pursuing the project.
+GEN,Genesee 4 and 5,reserve,12,Gas generation,sponsor stopped,comparisons,The partners dropped the approved units. A settlement reflected expected asset reuse.
+SUN,Aurora Sun,additional,,Manufacturing and processing,construction halted,comparisons,A demand-linked stop was followed by an asset transfer inside a controlled group.
+HYO,Hydro One,additional,,Ownership,ownership transaction,ownership,An ownership sale drew labour opposition and support. Keep proceeds outside construction spending.
+STC,Site C,additional,,Hydroelectricity,operating,electricity,The dam entered service after a contested development and construction process.
+MMT,Manitoba–Minnesota transmission,additional,,Transmission,operating,electricity,The Board changed hearing dates after a request from Shoal Lake #40 First Nation. Full service began in November 2020.

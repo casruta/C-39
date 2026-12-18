@@ -1,0 +1,7 @@
+movement,records,paired,higher,lower,crossed_up,crossed_down,current_bn,paired_revision_bn
+ADDITION COST,16,0,0,0,0,0,34.239,
+ADDITION NEW,74,0,0,0,0,0,153.773,
+ADDITION OLD,21,21,4,2,0,0,9.871,0.772
+NO CHANGE,289,289,50,29,4,0,330.908,12.063
+PROGRESSION,61,61,12,6,1,0,83.430,2.009
+REGRESSION,13,13,3,0,1,0,24.369,1.240

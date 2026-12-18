@@ -1,0 +1,47 @@
+frame,case_status,adverse_record,files,ids
+original leads,facility closure,located,1,NPU
+original leads,facility closure,incomplete,0,
+original leads,operating,located,2,CGL|TMX
+original leads,operating,incomplete,0,
+original leads,regulator stopped,located,9,AJX|CLY|GRM|KIG|MOR|MR2|NG|OST|SAG
+original leads,regulator stopped,incomplete,0,
+original leads,sponsor stopped,located,5,EAS|FRO|KIN|KXL|PNW
+original leads,sponsor stopped,incomplete,0,
+pilot selection,construction,located,0,
+pilot selection,construction,incomplete,1,ACE
+pilot selection,facility closure,located,1,NPU
+pilot selection,facility closure,incomplete,0,
+pilot selection,operating,located,3,CGL|EWC|TMX
+pilot selection,operating,incomplete,1,TRV
+pilot selection,regulator stopped,located,4,GRM|MR2|NG|SAG
+pilot selection,regulator stopped,incomplete,0,
+pilot selection,sponsor stopped,located,2,KXL|MGP
+pilot selection,sponsor stopped,incomplete,0,
+main collection,construction,located,0,
+main collection,construction,incomplete,1,ACE
+main collection,construction halted,located,0,
+main collection,construction halted,incomplete,1,SUN
+main collection,facility closure,located,1,NPU
+main collection,facility closure,incomplete,0,
+main collection,operating,located,4,CGL|CHP|EWC|TMX
+main collection,operating,incomplete,1,TRV
+main collection,regulator stopped,located,9,AJX|CLY|GRM|KIG|MOR|MR2|NG|OST|SAG
+main collection,regulator stopped,incomplete,0,
+main collection,sponsor stopped,located,6,EAS|FRO|KIN|KXL|MGP|PNW
+main collection,sponsor stopped,incomplete,1,GEN
+all files,construction,located,0,
+all files,construction,incomplete,1,ACE
+all files,construction halted,located,0,
+all files,construction halted,incomplete,1,SUN
+all files,facility closure,located,1,NPU
+all files,facility closure,incomplete,0,
+all files,operating,located,6,CGL|CHP|EWC|MMT|STC|TMX
+all files,operating,incomplete,1,TRV
+all files,ownership transaction,located,1,HYO
+all files,ownership transaction,incomplete,0,
+all files,regulator stopped,located,9,AJX|CLY|GRM|KIG|MOR|MR2|NG|OST|SAG
+all files,regulator stopped,incomplete,0,
+all files,sponsor stopped,located,6,EAS|FRO|KIN|KXL|MGP|PNW
+all files,sponsor stopped,incomplete,1,GEN
+strict inception screen,operating,located,2,CGL|TMX
+strict inception screen,operating,incomplete,0,

@@ -1,0 +1,70 @@
+period,series,category,m3,bbl,period_basis,source_id
+2023,Oil Type,Heavy,498650.021129,3137933.276013,daily average,E111
+2023,Oil Type,Light,122409.777074,770307.222533,daily average,E111
+2023,Oil Type,Medium,14015.780289,88199.301103,daily average,E111
+2023,Oil Type,Total,635075.578493,3996439.799649,daily average,E111
+2023,PADD,Other,20103.9,126511.1,daily average,E110
+2023,PADD,PADD I,17650.7,111073.1,daily average,E110
+2023,PADD,PADD II,388768.5,2446464.6,daily average,E110
+2023,PADD,PADD III,120297.0,757011.5,daily average,E110
+2023,PADD,PADD IV,42892.7,269917.4,daily average,E110
+2023,PADD,PADD V,45362.9,285462.1,daily average,E110
+2023,PADD,Total,635075.6,3996439.8,daily average,E110
+2023-01,Rail,Total,591518,3722336,monthly total,E114
+2023-02,Rail,Total,442221,2782835,monthly total,E114
+2023-03,Rail,Total,481868,3032328,monthly total,E114
+2023-04,Rail,Total,381508,2400774,monthly total,E114
+2023-05,Rail,Total,387924,2441149,monthly total,E114
+2023-06,Rail,Total,357120,2247305,monthly total,E114
+2023-07,Rail,Total,393172,2474176,monthly total,E114
+2023-08,Rail,Total,431996,2718491,monthly total,E114
+2023-09,Rail,Total,491228,3091227,monthly total,E114
+2023-10,Rail,Total,542533,3414084,monthly total,E114
+2023-11,Rail,Total,608884,3831623,monthly total,E114
+2023-12,Rail,Total,591010,3719144,monthly total,E114
+2024,Oil Type,Heavy,519592.177556,3269719.271682,daily average,E111
+2024,Oil Type,Light,139280.221951,876470.519672,daily average,E111
+2024,Oil Type,Medium,14941.485623,94024.632397,daily average,E111
+2024,Oil Type,Total,673813.885132,4240214.423751,daily average,E111
+2024,PADD,Other,28360.6,178468.9,daily average,E110
+2024,PADD,PADD I,22557.0,141948.0,daily average,E110
+2024,PADD,PADD II,406030.7,2555093.0,daily average,E110
+2024,PADD,PADD III,113556.4,714594.3,daily average,E110
+2024,PADD,PADD IV,41475.1,260997.1,daily average,E110
+2024,PADD,PADD V,61834.1,389113.0,daily average,E110
+2024,PADD,Total,673813.9,4240214.4,daily average,E110
+2024-01,Rail,Total,540413,3400739,monthly total,E114
+2024-02,Rail,Total,415386,2613966,monthly total,E114
+2024-03,Rail,Total,427426,2689734,monthly total,E114
+2024-04,Rail,Total,459201,2889687,monthly total,E114
+2024-05,Rail,Total,439130,2763384,monthly total,E114
+2024-06,Rail,Total,425265,2676130,monthly total,E114
+2024-07,Rail,Total,409867,2579237,monthly total,E114
+2024-08,Rail,Total,390158,2455206,monthly total,E114
+2024-09,Rail,Total,409356,2576022,monthly total,E114
+2024-10,Rail,Total,420105,2643658,monthly total,E114
+2024-11,Rail,Total,449022,2825633,monthly total,E114
+2024-12,Rail,Total,371498,2337781,monthly total,E114
+2025,Oil Type,Heavy,546504.019576,3439071.645120,daily average,E111
+2025,Oil Type,Light,137650.302793,866213.671483,daily average,E111
+2025,Oil Type,Medium,14180.899589,89238.373245,daily average,E111
+2025,Oil Type,Total,698335.221958,4394523.689849,daily average,E111
+2025,PADD,Other,70825.9,445697.1,daily average,E110
+2025,PADD,PADD I,14829.5,93320.1,daily average,E110
+2025,PADD,PADD II,420750.3,2647721.3,daily average,E110
+2025,PADD,PADD III,89684.3,564370.3,daily average,E110
+2025,PADD,PADD IV,41549.8,261467.1,daily average,E110
+2025,PADD,PADD V,60695.4,381947.8,daily average,E110
+2025,PADD,Total,698335.2,4394523.7,daily average,E110
+2025-01,Rail,Total,410494,2583180,monthly total,E114
+2025-02,Rail,Total,290992,1831173,monthly total,E114
+2025-03,Rail,Total,381879,2403107,monthly total,E114
+2025-04,Rail,Total,366443,2305975,monthly total,E114
+2025-05,Rail,Total,333434,2098253,monthly total,E114
+2025-06,Rail,Total,299612,1885414,monthly total,E114
+2025-07,Rail,Total,364694,2294966,monthly total,E114
+2025-08,Rail,Total,429275,2701363,monthly total,E114
+2025-09,Rail,Total,413380,2601340,monthly total,E114
+2025-10,Rail,Total,384821,2421622,monthly total,E114
+2025-11,Rail,Total,405482,2551639,monthly total,E114
+2025-12,Rail,Total,399957,2516872,monthly total,E114

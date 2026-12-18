@@ -1,0 +1,51 @@
+{
+  "reviewed_files": {
+    "README.md": "e6a2473eb06dca4028d757924b5ff26d39e498f8ad76b4981ac6c83a147086b7",
+    "brief.pdf": "a78ca085e9ff27de89da709ac636f9f43c898381cd074276a437b309372864a8",
+    "data/actions.csv": "460cd6bf620b65ff5b36d481dfdc732399f76af7297999fa1def72ffc473d54c",
+    "data/costs.csv": "8d7f50bf3bc23abd11ee43cfdad6cfa1cad3e52036ec2253a695c74f5b67b61d",
+    "data/decisions.csv": "5037d4d4f6d21f27922a703cddbf8bcf11e3e6dd37734bc2ed4da780921f0c92",
+    "data/documents.csv": "8a9680a7d6948f4c74af774d12d241ca9c60c2a380dcf76ae46f94ed682cb833",
+    "data/gateway.csv": "23cb368a738fc0c2200e732f11c5ed6ddd231ef6ca6f0d3fb06f7f43931fd2fc",
+    "data/notices.csv": "f3e00db1da96f18262968274330fabb347291749708448aab09061ef72a974c7",
+    "data/outcomes.csv": "54be78133aceb6a2056d847a03ca1e657d8f1defb4374fa264ccf3d394cf7c35",
+    "data/participants.csv": "2cdd1f2e6e2e3574ef0b099df81499d7978e631087fc13d88cf67d9eb037d741",
+    "data/positions.csv": "5e7449e19fbfad4ed1883cf68684689be046b79f20aa89b03e74ed589c970e6c",
+    "data/projects.csv": "d3e7f4b38e0bdb9b4317fd7eea84e19ad52c383243fe0f64a5d23e325db090f8",
+    "data/reviews.csv": "d7a2051f105358f2038c1bc5ae578d7291ed39b327faf231d7a4314c89b89500",
+    "data/rulings-reviewed.csv": "7d204ba20b00a732707d9aa716875d3444db277805841472237c085477568911",
+    "data/rulings.csv": "6024f1c8eaf14d5c48c776453eef40fd57cc83a028fe8c9ebd6ffdd448fef5a4",
+    "data/sources.csv": "b8c79154f714f151a1398870605b1386fc2708d0b66be2ae312065957a0b24fb",
+    "data/support.csv": "f9f6b680ffc73ecb00bc4fd057e478fb63bfe07ef832e7b7667fe4bc4058fae0",
+    "data/time.csv": "f3daa1f6e87084ac4f2c960b38427b17bd945c0550ef163c71335e0fc0f19df8",
+    "figures/positions.png": "c58de70d22271640fe9944213935b64456ec00faae3bfc32a716c4a4324d4f00",
+    "figures/time.png": "f9eea66df87fd8294cfd9f8e21d1f4a77c6df7bc36b2d57ffd7aebbb85c61665",
+    "guide.md": "04a1936d493227bfc1f5db43c6c7df6cf1dc2ddf1b142fecca8148d157cea06b",
+    "methods.md": "0695afc2169e31f1db15c894ed9b4cb05ab7faabf5217defba4c29b2d8c75e68",
+    "review/draft-reading.txt": "f1c383ed70f995bf94708a35340023b867036c563d9f8225d582248bb166bc30",
+    "review/openings.txt": "08716b06b93bf9f760af0c7385f45fd469ac7b35f9e8516ebb8f7a55a8e792f9",
+    "review/reading.md": "2fc8faad63a91f956eef5348b95a12b5bf3c90dd821178ad8b226b757a44fb1a",
+    "review/lexicon.json": "40b7f07d32944f2dcca5fc4b50bde8766d16b66f5d176e9e8d1dfaa86336b52b",
+    "review/semantic-review.json": "805865be3c7add63895696f304957fafd9806d2339b624f0a9f102076f7f8661",
+    "review/semantic-changes.md": "b86590ffc779291d588664bcad278d3537901d44ef3ad51e077610e8c47ecb1b"
+  },
+  "editorial": {
+    "report_sha256": "e6a2473eb06dca4028d757924b5ff26d39e498f8ad76b4981ac6c83a147086b7",
+    "record": "review/reading.md",
+    "decision": "pass",
+    "point_first": {
+      "outline": "review/openings.txt",
+      "reading": "One vote and two appeals give the clearest evidence of opponents stopping proposals. Two pipeline rulings led to different decisions afterwards.",
+      "decision": "pass"
+    },
+    "figures": {
+      "figures/positions.png": {
+        "data": "data/positions.csv",
+        "unit": "project",
+        "subject": "Indigenous support",
+        "comparison": "Indigenous objection",
+        "reading": "All eight projects with recorded Indigenous support also drew an Indigenous objection. Positions can concern separate applications."
+      }
+    }
+  }
+}

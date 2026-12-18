@@ -1,0 +1,22 @@
+scope,actor_class,actions,files,lead_files,dated_or_documented_by_pct,ids
+initial candidates,Indigenous,24,8,17,47.1,CGL|FRO|GRM|KXL|MR2|NG|PNW|TMX
+initial candidates,labour,17,5,17,29.4,EAS|FRO|KXL|MR2|NPU
+initial candidates,both classes,41,10,17,58.8,CGL|EAS|FRO|GRM|KXL|MR2|NG|NPU|PNW|TMX
+all candidates with supplements,Indigenous,24,8,17,47.1,CGL|FRO|GRM|KXL|MR2|NG|PNW|TMX
+all candidates with supplements,labour,23,7,17,41.2,EAS|FRO|GRM|KXL|MR2|NPU|SAG
+all candidates with supplements,both classes,47,11,17,64.7,CGL|EAS|FRO|GRM|KXL|MR2|NG|NPU|PNW|SAG|TMX
+project including attributed and individual accounts,Indigenous,13,5,17,29.4,CGL|FRO|GRM|KXL|NG
+project including attributed and individual accounts,labour,15,7,17,41.2,EAS|FRO|GRM|KXL|MR2|NPU|SAG
+project including attributed and individual accounts,both classes,28,9,17,52.9,CGL|EAS|FRO|GRM|KXL|MR2|NG|NPU|SAG
+project excluding conflicting accounts,Indigenous,9,5,17,29.4,CGL|FRO|GRM|KXL|NG
+project excluding conflicting accounts,labour,15,7,17,41.2,EAS|FRO|GRM|KXL|MR2|NPU|SAG
+project excluding conflicting accounts,both classes,24,9,17,52.9,CGL|EAS|FRO|GRM|KXL|MR2|NG|NPU|SAG
+institutional project,Indigenous,7,4,17,23.5,FRO|GRM|KXL|NG
+institutional project,labour,15,7,17,41.2,EAS|FRO|GRM|KXL|MR2|NPU|SAG
+institutional project,both classes,22,8,17,47.1,EAS|FRO|GRM|KXL|MR2|NG|NPU|SAG
+institutional excluding explicit conditions,Indigenous,4,3,17,17.6,FRO|GRM|KXL
+institutional excluding explicit conditions,labour,13,7,17,41.2,EAS|FRO|GRM|KXL|MR2|NPU|SAG
+institutional excluding explicit conditions,both classes,17,7,17,41.2,EAS|FRO|GRM|KXL|MR2|NPU|SAG
+institutional excluding equity partners,Indigenous,5,2,17,11.8,FRO|GRM
+institutional excluding equity partners,labour,15,7,17,41.2,EAS|FRO|GRM|KXL|MR2|NPU|SAG
+institutional excluding equity partners,both classes,20,7,17,41.2,EAS|FRO|GRM|KXL|MR2|NPU|SAG

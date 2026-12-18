@@ -1,0 +1,61 @@
+clock,request,subset,original_arm,any_date,n,minimum,median_days,maximum
+notice,yes,all dated,24,21,21,244,322.0,844
+notice,yes,no pause overlap,24,21,10,245,294.0,348
+notice,yes,overlaps pause,24,21,11,244,462.0,844
+notice,yes,approval,24,21,16,244,388.0,844
+notice,yes,below 100 MW,24,21,7,245,286.0,541
+notice,yes,100 MW or more,24,21,14,244,322.5,844
+notice,yes,revision recorded,24,21,15,244,322.0,844
+notice,yes,no revision identified,24,21,6,245,286.5,541
+notice,yes,confirmed document,24,21,19,244,323.0,844
+notice,no,all dated,26,23,23,56,134.0,436
+notice,no,no pause overlap,26,23,18,56,113.5,329
+notice,no,overlaps pause,26,23,5,163,312.0,436
+notice,no,approval,26,23,20,56,123.5,436
+notice,no,below 100 MW,26,23,15,56,121.0,408
+notice,no,100 MW or more,26,23,8,85,151.5,436
+notice,no,revision recorded,26,23,11,77,151.0,436
+notice,no,no revision identified,26,23,12,56,98.0,295
+notice,no,confirmed document,26,23,23,56,134.0,436
+notice,unclear,all dated,1,1,1,91,91.0,91
+notice,unclear,no pause overlap,1,1,1,91,91.0,91
+notice,unclear,overlaps pause,1,1,0,,,
+notice,unclear,approval,1,1,1,91,91.0,91
+notice,unclear,below 100 MW,1,1,1,91,91.0,91
+notice,unclear,100 MW or more,1,1,0,,,
+notice,unclear,revision recorded,1,1,0,,,
+notice,unclear,no revision identified,1,1,1,91,91.0,91
+notice,unclear,confirmed document,1,1,1,91,91.0,91
+application,yes,all dated,24,6,6,331,568.0,873
+application,yes,no pause overlap,24,6,3,331,377.0,574
+application,yes,overlaps pause,24,6,3,562,602.0,873
+application,yes,approval,24,6,6,331,568.0,873
+application,yes,below 100 MW,24,6,1,562,562.0,562
+application,yes,100 MW or more,24,6,5,331,574.0,873
+application,yes,revision recorded,24,6,5,331,574.0,873
+application,yes,no revision identified,24,6,1,562,562.0,562
+application,yes,submission,24,6,1,574,574.0,574
+application,yes,filing,24,6,2,377,469.5,562
+application,yes,registration,24,6,3,331,602.0,873
+application,no,all dated,26,8,8,90,132.5,350
+application,no,no pause overlap,26,8,8,90,132.5,350
+application,no,overlaps pause,26,8,0,,,
+application,no,approval,26,8,7,90,132.0,350
+application,no,below 100 MW,26,8,8,90,132.5,350
+application,no,100 MW or more,26,8,0,,,
+application,no,revision recorded,26,8,3,133,173.0,345
+application,no,no revision identified,26,8,5,90,100.0,350
+application,no,submission,26,8,1,345,345.0,345
+application,no,filing,26,8,4,90,98.5,132
+application,no,registration,26,8,3,133,173.0,350
+application,unclear,all dated,1,0,0,,,
+application,unclear,no pause overlap,1,0,0,,,
+application,unclear,overlaps pause,1,0,0,,,
+application,unclear,approval,1,0,0,,,
+application,unclear,below 100 MW,1,0,0,,,
+application,unclear,100 MW or more,1,0,0,,,
+application,unclear,revision recorded,1,0,0,,,
+application,unclear,no revision identified,1,0,0,,,
+application,unclear,submission,1,0,0,,,
+application,unclear,filing,1,0,0,,,
+application,unclear,registration,1,0,0,,,

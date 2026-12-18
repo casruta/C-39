@@ -1,0 +1,32 @@
+[
+  {
+    "key": "AUC-issued",
+    "a": {
+      "metric": "Initial rulings in the wind and solar title screen",
+      "geography": "Alberta",
+      "unit": "rulings",
+      "denominator": "none",
+      "prices": "none",
+      "year": 2023,
+      "coverage": "AUC initial generation rulings, matched English title terms, December 2026 edition",
+      "period_basis": "calendar year issued",
+      "source": "results/auc/rulings.csv, year = 2023",
+      "status": "observed",
+      "value": 12
+    },
+    "b": {
+      "metric": "Initial rulings in the wind and solar title screen",
+      "geography": "Alberta",
+      "unit": "rulings",
+      "denominator": "none",
+      "prices": "none",
+      "year": 2025,
+      "coverage": "AUC initial generation rulings, matched English title terms, December 2026 edition",
+      "period_basis": "calendar year issued",
+      "source": "results/auc/rulings.csv, year = 2025",
+      "status": "observed",
+      "value": 16
+    },
+    "small_base": 20
+  }
+]

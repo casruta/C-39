@@ -1,0 +1,29 @@
+16 evidence keys, 5 court rulings, 7 events, 12 count scenarios checked.
+four_files issued_only controlling 3 6 3 3 5 4
+four_files issued_only court_decision 3 7 3 3 5 4
+four_files with_agreement controlling 4 7 3 3 5 4
+four_files with_agreement court_decision 4 8 3 3 5 4
+captured_27 issued_only controlling 3 7 3 3 5 4
+captured_27 issued_only court_decision 3 8 3 3 5 4
+captured_27 with_agreement controlling 4 8 3 3 5 4
+captured_27 with_agreement court_decision 4 9 3 3 5 4
+captured_27_plus_permits issued_only controlling 3 8 3 3 5 4
+captured_27_plus_permits issued_only court_decision 3 9 3 3 5 4
+captured_27_plus_permits with_agreement controlling 4 9 3 3 5 4
+captured_27_plus_permits with_agreement court_decision 4 10 3 3 5 4
+Search audit QC017 2026-12-17T01:53:30.052846+00:00 e15f1655e0226eea8aff2eeb9a249cc1ca499f56b4de4a678b11f57b9bf8cb66
+Search audit QC018 2026-12-17T01:53:30.759207+00:00 5a9a9de70cbcafd4b9c05898ac301cd9c2fd4ca7219977cb85ba57f569622ad4
+Search audit QC019 2026-12-17T01:53:31.592809+00:00 2e152addc0fd309e6bd7d6c2e7ab3f14a06b930e74f9230c90dd926d9aa9cfae
+Search audit QC020 2026-12-17T01:53:32.438383+00:00 dea3895d3a46004e0fc85251dff0cfc03b3a56e2b679a3966aa4b33dce1d349c
+Search audit QSQ01 2026-12-17T01:53:37.532199+00:00 aab909b51bb7ab07c15085c34292233da13d3c51f84ad7e96aa7220dcc02d509
+Search audit QSQ02 2026-12-17T01:53:38.143118+00:00 51b26991a7b4fa40e05d908d2786206a286137782d365803bc365a08efecf459
+Search audit QSQ03 2026-12-17T01:53:38.516041+00:00 0cd0b1663b7715d174fabced6c9c8a9360b3e37aa63a0166217913d484231276
+Source key hashes checked 36
+Links checked 10
+Procedural ruling https://www.bccourts.ca/jdb-txt/ca/19/00/2019BCCA0065.htm 2026-12-17T01:54:31.221318+00:00 cf3305fd88bf7facba91ef13244ff14f00166ff3e132e21ca0be511e6d50516c
+SHA-256 rulings.csv 2501975cc4df35170179530ad0efb4f8a427e9b110b80fece2f0baa8c24a8cd6
+SHA-256 supplementary.csv 87a1fc2d26a4d8eae07eb130eee0a78b297d160e51e7e8df8cc733cb710a563f
+SHA-256 supplementary-counts.csv f8669b016b547c0ab8775a48718dbfe9c3818d2ff3a81a4b070e0f71df7b4f38
+SHA-256 supplementary-rulings.csv e728030105f29008bb16cc1056d4a383c90786ab2a99069a631c82060f0624d7
+SHA-256 supplementary-events.csv 7be861bcb917e4a21a442eb3c5e00e47d26e15635fb3b0ef258611984db2d6cd
+SHA-256 supplementary.md 0deac97954756c4f52c992d5223574886fb20ee2c433f1ff410fd93ad49ca50c

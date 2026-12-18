@@ -1,0 +1,15 @@
+![Of 474 entries, 359 cleared C$100 million and 25 cleared C$5 billion.](figures/01-inventory.png)
+
+**Figure 1. Raising the cut-off from C$100 million to C$5 billion takes the count from 359 to 25.** Each bar counts entries in Canada’s 2025 active resource inventory with reported capital costs strictly above the amount shown. The same project can clear several cut-offs. The 474 entries cover planned projects and those under construction. The inventory excludes projects without a cost estimate. Costs are in Canadian dollars as reported, without an inflation adjustment. [Data](data/charts/01-inventory.csv) · [Source and checks](review/verification/registry.md)
+
+![In 17 files, Indigenous participants had objections in 15 and support in eight. Environmental groups had 15 and zero, and labour had four and seven.](figures/02-positions.png)
+
+**Figure 2. Eight of 17 selected Canadian files record Indigenous support for at least one step as well as an Indigenous objection.** The 17 files came from a list of disputed projects. Each bar counts files with at least one position recorded from 4 November 2015 through 16 December 2026. Support includes conditional backing for a specific step. Objections include requests for changes. Positions can differ across bodies and over time. The overlap comes from matching files. Zero means the search found no such record. [Data](data/charts/02-positions.csv) · [Underlying actions](results/cases/actions.csv)
+
+![Median days with and without a recorded organized objection were 322 and 134 across 44 files, then 322.5 and 312 in the 25 with both notices.](figures/03-time.png)
+
+**Figure 3. The median gap between rulings with and without organized objections shrinks from 188 to 10.5 days when we require a hearing notice.** The bars show calendar days from public application notice to the initial Alberta wind or solar ruling in 2023–25. The first pair covers 44 selected files with a dated notice and a clear classification. The second keeps the 25 that also had a hearing notice. The numbers inside the bars count files. We counted requests for refusal or material changes by organizations, municipalities and people acting jointly. We excluded unclear cases. The difference cannot tell us how much time an objection added. [Data](data/charts/03-time.csv) · [Notices](results/auc/notice-sequence.csv)
+
+![The sponsor projected annual taxes and royalties of C$19 million, C$77 million and C$160 million at coal prices of US$100, US$140 and US$200 per tonne.](figures/04-coal.png)
+
+**Figure 4. At a coal price of US$140 a tonne, Benga projected C$77 million a year in taxes and royalties.** Each bar combines federal and Alberta taxes with Alberta royalties for one price scenario over the proposed 23 years of Grassy Mountain operations. Amounts are annual averages in millions of 2019 Canadian dollars. All three assume the mine opens. The US prices come from Benga’s scenarios. The review panel questioned the forecasts. [Data](data/charts/04-coal.csv) · [Original filing and review](research/cases/mineral-forecasts.md)

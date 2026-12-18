@@ -1,0 +1,52 @@
+initial_file,registry_ids,link,grounds
+29712,,unresolved,No reliable Stettler match identified
+29377,11591,ambiguous,Name candidate at 250 MW rather than 466 MW. No cost inference
+29916,12191,aligned,112 MW and Neyaskweyahk. Match accents after review
+29372,12048,ambiguous,Neoen solar title but registry description says wind and 315 MW vs 396 MW solar in application
+29312,,unresolved,No reliable Rising Sun match identified
+29226,12045,family,Name but 200 MW with storage differs from 165 MW application
+29274,10897,family,PACE at Hanna airport. 30 MW in listing and 15 MW in reasons
+27837,12047,family,SPWC and location. 196 MW in listing and 189 MW in corrected reasons
+28828,4279,rejected,Elemental 25.4 MW near Innisfail is distinct from the town proposal for 2 MW
+29711,12046,aligned,PACE solar with storage and same 59 MW
+29668,,unresolved,No reliable Sunnyacre match identified
+28295,4361,family,PACE Bang 14.6 MW listing and 14.67 MW application
+28643,11743,aligned,PACE at Killam 21.6 MW also called Old Bear
+28847,10706,aligned,300 MW and battery near Provost. Later proposal cannot establish completion of the first
+29044,11590,aligned,Blue Bridge and Arenosum name plus 150 MW
+28866,11740|11745,component,157 MW under Nighthawk and a separate 12.6 MW Lethbridge Two entry. Overlap unverified
+29082,,unresolved,No reliable Peter Lougheed match identified
+29142,11733,aligned,Obton and same 19.6 MW
+29156,11267,aligned,Winnifred solar 60 MW. Exclude completed wind ID 10842
+29141,11014,aligned,Obton solar at Vilna 31.1 MW
+28587,10869,aligned,Acestes 24 MW Westlock
+29099,,unresolved,Do not reuse the separate Camrose match
+28723,10925,family,Edgerton area with 100 MW storage. Registry solar 250 MW and decision 300 MW
+28961,,unresolved,No reliable CastorWest match identified
+28641,,unresolved,No reliable Valhalla match identified
+27788,5533,family,Medicine Hat. Listing describes asset sale and 75 MW scope vs 325 MW in ruling
+29048,,unresolved,No reliable DER 1 match identified
+28325,11015,family,Three Proteus plants. Later combined size differs after redesign
+28086,11742,aligned,Three Hills Solar 18 MW in Kneehill. Exclude battery 11738
+27906,11736,aligned,Kiwetinohk and Granum 350 MW
+27769,11130,aligned,PR Development and same 80 MW
+27838,11119,aligned,hep and 100 MW in Cypress County. Distinguish 124 MW peak
+27988,,unresolved,No reliable High River match identified
+28302,11735,aligned,23.3 MW plus battery east of Camrose. Entry appears later
+28439,10969,aligned,450 MW near Brooks with substation. Alberta also references denial
+27842,11104,aligned,450 MW in Forty Mile. Registry refers to original Aira Wind Power developer
+27885,4155,family,Directly west of Edmonton International Airport. 120 MW on 627 acres vs 112 MW on 595 acres
+28259,10910,aligned,Aura at Peace Butte 230 MW. Exclude wind listing 649
+27488,4173,rejected,Completed BluEarth 20 MW plant distinct from Aura application for 17.5 MW
+27652,7523,aligned,18.4 MW near Calmar
+27918,11724,aligned,Aura 22.5 MW. Exclude transmission route ID 4467
+27971,10924,family,Special Area No. 2 with battery. Listing 280 MW and application 270 MW
+27862,11542,aligned,Greencells at Estuary 200 MW
+27767,4446,ambiguous,Tempest and related sponsor but entry location Flagstaff conflicts with Warner in para 3
+27486,10888,aligned,Frank Lake and 150 MW. Registry describes AUC refusal
+27843,10712|10713,component,Luna phase amounts are incomplete. Do not assign one component to a 930 MW application
+27903,11653,aligned,Duchess 19.8 MW near same town. Earlier registry spelling Dutchess
+27240,11122|11744,component,North and South phase labels. Scope and combined capital unresolved for 400 MW decision
+29985,11861,aligned,Revolve and same 15.7 MW
+27589,11126,aligned,150 MW near Carseland in Wheatland County
+27582,10874,aligned,General Land and Power and 75 MW near Airdrie

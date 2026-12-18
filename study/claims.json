@@ -1,0 +1,56 @@
+[
+  {
+    "id": "AUC-issued",
+    "metric": "Initial rulings in the wind and solar title screen",
+    "geography": "Alberta",
+    "unit": "rulings",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "AUC initial generation rulings, matched English title terms, December 2026 edition",
+    "period_basis": "calendar year issued",
+    "years": [
+      2023,
+      2025
+    ],
+    "sources": [
+      "results/auc/rulings.csv, year = 2023",
+      "results/auc/rulings.csv, year = 2025"
+    ],
+    "observations": [
+      {
+        "metric": "Initial rulings in the wind and solar title screen",
+        "geography": "Alberta",
+        "unit": "rulings",
+        "denominator": "none",
+        "prices": "none",
+        "year": 2023,
+        "coverage": "AUC initial generation rulings, matched English title terms, December 2026 edition",
+        "period_basis": "calendar year issued",
+        "source": "results/auc/rulings.csv, year = 2023",
+        "status": "observed",
+        "value": 12
+      },
+      {
+        "metric": "Initial rulings in the wind and solar title screen",
+        "geography": "Alberta",
+        "unit": "rulings",
+        "denominator": "none",
+        "prices": "none",
+        "year": 2025,
+        "coverage": "AUC initial generation rulings, matched English title terms, December 2026 edition",
+        "period_basis": "calendar year issued",
+        "source": "results/auc/rulings.csv, year = 2025",
+        "status": "observed",
+        "value": 16
+      }
+    ],
+    "start": 12.0,
+    "end": 16.0,
+    "difference": 4.0,
+    "percent": 33.33333333333333,
+    "flags": [
+      "small baseline"
+    ],
+    "headline": "Alberta, 2023–2025 | Initial rulings in the wind and solar title screen (rulings) +33.3%"
+  }
+]

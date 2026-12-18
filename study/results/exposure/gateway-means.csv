@@ -1,0 +1,12 @@
+component,first_year,last_year,years,historical_unit,undiscounted_sum,simple_mean,mean_2025_cpi_million_cad,qualification,sources
+Pipeline revenues,2019,2048,30,million 2012 CAD,24932,831.067,1121.291,Operations block in Table 3.4. Gross transport receipts in the model. No oil product revenue assigned to the carrier.,G043|G003|G048
+Canadian GDP,2015,2048,34,million 2012 CAD,311514,9162.176,12361.786,"Direct, indirect and induced total. Includes price, reinvestment and subsequent production effects.",G043|G044|G057|G079
+GDP from operations,2019,2048,30,million 2012 CAD,27470,915.667,1235.435,"Direct, indirect and induced. Part of national GDP projection.",G043|G048
+GDP from higher prices,2019,2048,30,million 2012 CAD,114804,3826.800,5163.193,Study treats net price gain as value added. Direct only. No immediate additional employment. Separate from a real output measure.,G043|G049|G050|G054|G055
+GDP from reinvestment,2019,2048,30,million 2012 CAD,53112,1770.400,2388.658,"Direct, indirect and induced effect of reinvesting price gains. Included in total.",G043|G051|G053
+GDP from production after reinvestment,2019,2048,30,million 2012 CAD,109589,3652.967,4928.653,"Direct, indirect and induced. Panel did not rely on a specific upstream estimate.",G043|G052|G079
+Labour income,2015,2048,34,million 2012 CAD,69948,2057.294,2775.741,"Included in GDP. Direct, indirect and induced.",G043|G044
+Government revenue,2015,2048,34,million 2012 CAD,98319,2891.735,3901.585,"Direct, indirect and induced federal and provincial revenue combined. Gross receipts. No estimate of a net fiscal balance.",G043|G045|G046
+Federal government revenue,2015,2048,34,million 2012 CAD,44314,1303.353,1758.509,"Direct, indirect and induced. Included in government total.",G043|G045
+Provincial government revenue,2015,2048,34,million 2012 CAD,54005,1588.382,2143.076,"All provinces, direct, indirect and induced. Included in government total.",G043|G045
+Cumulative employment,2015,2048,34,person-years,907067,26678.441,,"Direct, indirect and induced across Canada. Person-years including reinvestment and subsequent production.",G043|G046|G057

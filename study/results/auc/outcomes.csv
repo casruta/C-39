@@ -1,0 +1,73 @@
+analysis,request,base,rulings,approval,partial,refusal,approval_pct,refusal_pct,partial_or_refusal_pct
+organized,yes,51,24,17,3,4,70.8,16.7,29.2
+organized,no,51,26,23,0,3,88.5,11.5,11.5
+organized,unclear,51,1,1,0,0,100.0,0.0,0.0
+target,yes,51,3,1,1,1,33.3,33.3,66.7
+target,no,51,46,38,2,6,82.6,13.0,17.4
+target,unclear,51,2,2,0,0,100.0,0.0,0.0
+any concern,yes,51,31,22,3,6,71.0,19.4,29.0
+any concern,no,51,16,16,0,0,100.0,0.0,0.0
+any concern,unclear,51,4,3,0,1,75.0,25.0,25.0
+edge cases removed,yes,47,20,14,3,3,70.0,15.0,30.0
+edge cases removed,no,47,26,23,0,3,88.5,11.5,11.5
+edge cases removed,unclear,47,1,1,0,0,100.0,0.0,0.0
+target direct only,yes,51,1,1,0,0,100.0,0.0,0.0
+target direct only,no,51,48,38,3,7,79.2,14.6,20.8
+target direct only,unclear,51,2,2,0,0,100.0,0.0,0.0
+year 2023,yes,12,5,4,0,1,80.0,20.0,20.0
+year 2023,no,12,7,6,0,1,85.7,14.3,14.3
+year 2023,unclear,12,0,0,0,0,,,
+year 2024,yes,23,10,9,1,0,90.0,0.0,10.0
+year 2024,no,23,12,10,0,2,83.3,16.7,16.7
+year 2024,unclear,23,1,1,0,0,100.0,0.0,0.0
+year 2025,yes,16,9,4,2,3,44.4,33.3,55.6
+year 2025,no,16,7,7,0,0,100.0,0.0,0.0
+year 2025,unclear,16,0,0,0,0,,,
+administration Carney,yes,12,7,3,2,2,42.9,28.6,57.1
+administration Carney,no,12,5,5,0,0,100.0,0.0,0.0
+administration Carney,unclear,12,0,0,0,0,,,
+administration Trudeau,yes,39,17,14,1,2,82.4,11.8,17.6
+administration Trudeau,no,39,21,18,0,3,85.7,14.3,14.3
+administration Trudeau,unclear,39,1,1,0,0,100.0,0.0,0.0
+below 100 MW,yes,27,8,7,0,1,87.5,12.5,12.5
+below 100 MW,no,27,18,16,0,2,88.9,11.1,11.1
+below 100 MW,unclear,27,1,1,0,0,100.0,0.0,0.0
+100 MW or more,yes,24,16,10,3,3,62.5,18.8,37.5
+100 MW or more,no,24,8,7,0,1,87.5,12.5,12.5
+100 MW or more,unclear,24,0,0,0,0,,,
+aligned above 100m,yes,6,3,3,0,0,100.0,0.0,0.0
+aligned above 100m,no,6,3,2,0,1,66.7,33.3,33.3
+aligned above 100m,unclear,6,0,0,0,0,,,
+aligned above 250m,yes,3,1,1,0,0,100.0,0.0,0.0
+aligned above 250m,no,3,2,1,0,1,50.0,50.0,50.0
+aligned above 250m,unclear,3,0,0,0,0,,,
+aligned above 500m,yes,2,1,1,0,0,100.0,0.0,0.0
+aligned above 500m,no,2,1,0,0,1,0.0,100.0,100.0
+aligned above 500m,unclear,2,0,0,0,0,,,
+aligned above 1000m,yes,0,0,0,0,0,,,
+aligned above 1000m,no,0,0,0,0,0,,,
+aligned above 1000m,unclear,0,0,0,0,0,,,
+aligned above 5000m,yes,0,0,0,0,0,,,
+aligned above 5000m,no,0,0,0,0,0,,,
+aligned above 5000m,unclear,0,0,0,0,0,,,
+including related versions above 100m,yes,10,6,6,0,0,100.0,0.0,0.0
+including related versions above 100m,no,10,4,3,0,1,75.0,25.0,25.0
+including related versions above 100m,unclear,10,0,0,0,0,,,
+including related versions above 250m,yes,6,3,3,0,0,100.0,0.0,0.0
+including related versions above 250m,no,6,3,2,0,1,66.7,33.3,33.3
+including related versions above 250m,unclear,6,0,0,0,0,,,
+including related versions above 500m,yes,2,1,1,0,0,100.0,0.0,0.0
+including related versions above 500m,no,2,1,0,0,1,0.0,100.0,100.0
+including related versions above 500m,unclear,2,0,0,0,0,,,
+including related versions above 1000m,yes,0,0,0,0,0,,,
+including related versions above 1000m,no,0,0,0,0,0,,,
+including related versions above 1000m,unclear,0,0,0,0,0,,,
+including related versions above 5000m,yes,0,0,0,0,0,,,
+including related versions above 5000m,no,0,0,0,0,0,,,
+including related versions above 5000m,unclear,0,0,0,0,0,,,
+assign unclear to yes,yes,51,25,18,3,4,72.0,16.0,28.0
+assign unclear to yes,no,51,26,23,0,3,88.5,11.5,11.5
+assign unclear to yes,unclear,51,0,0,0,0,,,
+assign unclear to no,yes,51,24,17,3,4,70.8,16.7,29.2
+assign unclear to no,no,51,27,24,0,3,88.9,11.1,11.1
+assign unclear to no,unclear,51,0,0,0,0,,,

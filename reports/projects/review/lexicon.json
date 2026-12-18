@@ -1,0 +1,195 @@
+{
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "terms": {
+    "project": {
+      "forms": [
+        "project",
+        "projects",
+        "projet",
+        "projets",
+        "dispute",
+        "disputes"
+      ],
+      "evidence": {
+        "D517": "Frontier oil sands project",
+        "C008": "Équiterre s’oppose avec vigueur au projet proposé par GNL Québec."
+      },
+      "en": {
+        "meaning": "Count each development once, even if several people object or courts issue several orders.",
+        "example": "Équiterre opposed GNL Québec’s project."
+      },
+      "fr": {
+        "meaning": "Compter chaque projet une fois, quel que soit le nombre de recours.",
+        "example": "Équiterre s’est opposé au projet de GNL Québec."
+      }
+    },
+    "proposal": {
+      "forms": [
+        "proposal",
+        "proposals",
+        "proposition"
+      ],
+      "evidence": {
+        "B212": "QIA requests that NIRB recommend against approval of the current Phase 2 proposal",
+        "D508": "AWA urges the federal government to reject Teck’s Frontier mine proposal."
+      },
+      "en": {
+        "meaning": "Identify the specific work under review. A request for a refusal records a position.",
+        "example": "The Qikiqtani Inuit Association asked the review board to recommend against the proposed expansion."
+      },
+      "fr": {
+        "meaning": "Préciser les travaux proposés et distinguer la demande de la décision.",
+        "example": "La Qikiqtani Inuit Association a demandé à la commission de recommander le rejet du projet d’agrandissement."
+      }
+    },
+    "withdrawal": {
+      "forms": [
+        "withdraw",
+        "withdrew",
+        "application",
+        "applications",
+        "objection",
+        "objections"
+      ],
+      "evidence": {
+        "D517": "formally withdraw our regulatory application",
+        "B064": "while they did not withdraw their objection to the applications, they withdrew from participating in the hearing.",
+        "D485": "withdrew their statement of concern and their objection to the proposed project"
+      },
+      "en": {
+        "meaning": "Name the party and specify whether it withdrew an application, withdrew an objection or left a hearing.",
+        "example": "Teck withdrew its application for the Frontier mine."
+      },
+      "fr": {
+        "meaning": "Distinguer le retrait d’une demande, celui d’une objection et la fin de la participation à une audience.",
+        "example": "Teck a retiré sa demande pour la mine Frontier."
+      }
+    },
+    "approval": {
+      "forms": [
+        "approval",
+        "approvals",
+        "quashed",
+        "revoke",
+        "autorisation"
+      ],
+      "evidence": {
+        "A060": "Order in Council P.C. 2014-809 is quashed",
+        "C345": "revoke the Director’s decision to issue the REA",
+        "C025": "soit refusée la délivrance d’une autorisation à GNL Québec inc."
+      },
+      "en": {
+        "meaning": "Distinguish refusal from revocation. Identify the order and verify any later decision separately.",
+        "example": "The Federal Court of Appeal quashed the order approving Northern Gateway."
+      },
+      "fr": {
+        "meaning": "Distinguer le refus de la révocation. Vérifier la suite des événements.",
+        "example": "La Cour d’appel fédérale a annulé le décret autorisant Northern Gateway."
+      }
+    },
+    "stage": {
+      "forms": [
+        "installed",
+        "commercial operations",
+        "discontinued"
+      ],
+      "evidence": {
+        "D158": "about 150 km of pipe installed",
+        "E002": "Trans Mountain began commercial operations of the Trans Mountain Expansion Project",
+        "C125": "kraft pulp production was discontinued"
+      },
+      "en": {
+        "meaning": "Use physical milestones such as pipe installed, first operation or production ending. Distinguish them from permission to build.",
+        "example": "Crews installed about 150 km of pipe for Keystone XL in Canada."
+      },
+      "fr": {
+        "meaning": "Distinguer l’autorisation, les travaux, la mise en service et la fermeture.",
+        "example": "Les équipes ont posé environ 150 km de conduites au Canada pour Keystone XL."
+      }
+    }
+  },
+  "terminology": {
+    "unit": {
+      "term": "project",
+      "en": [
+        "\\b(?:\\d+|seventeen)\\s+(?:(?:selected|Canadian|development|original)\\s+)*(?:disputes?|files?)\\b|\\b(?:per|for each) (?:original )?dispute\\b",
+        "What does one row represent? If you counted projects, describe what drew objections."
+      ],
+      "fr": [
+        "\\b(?:\\d+|dix-sept)\\s+(?:dossiers?|litiges?|différends?)\\b|\\bpar (?:dossier|litige)\\b",
+        "Que représente chaque ligne? Avez-vous compté les projets qui ont suscité des objections?"
+      ]
+    },
+    "progress": {
+      "term": "stage",
+      "en": [
+        "\\bhow far\\b[^.!?]{0,65}\\b(?:projects?|plans?|work|proposals?)\\s+(?:had )?got(?:ten)?\\b|\\b(?:project|proposal|plan) got (?:approved|through|stopped|rejected)\\b",
+        "Did the developer secure approval, start construction or begin operations?"
+      ],
+      "fr": [
+        "\\bjusqu[’\\x27]où\\b[^.!?]{0,50}\\b(?:projet|projets|travaux)\\b[^.!?]{0,20}\\b(?:avancé|rendu|allé)s?\\b",
+        "Vérifiez-vous l’autorisation, le début des travaux ou la mise en service?"
+      ]
+    },
+    "withdrawal-object": {
+      "term": "withdrawal",
+      "en": [
+        "\\b(?:developers?|opponents?|company|Teck|they) withdrew(?=\\s*(?:[.!?,]|$|before\\b|after\\b))",
+        "What did the party withdraw? Did it leave a hearing?"
+      ],
+      "fr": [
+        "\\b(?:promoteurs?|opposants?|entreprise|Teck) (?:s[’']est retirée?|se sont retiré[es]+|a retiré)(?=\\s*(?:[.!?,]|$|avant\\b|après\\b))",
+        "Qui a retiré quoi? S’agit-il d’un départ de l’audience?"
+      ]
+    }
+  },
+  "reasoning": {
+    "appeal-effect": {
+      "term": "approval",
+      "en": [
+        "\\b(?:won (?:the|their) appeal|(?:quashed|overturned|revoked) (?:the |its )?(?:approval|permit))\\b.{0,100}\\b(?:therefore|so|thus|permanently|for good)\\b.{0,60}\\b(?:dead|stopped|cancelled|ended|abandoned)\\b",
+        "Which later decision ended the proposal? Could the developer seek approval again?"
+      ],
+      "fr": [
+        "\\b(?:annulé|révoqué) (?:l’autorisation|le permis)\\b.{0,100}\\b(?:donc|ainsi|définitivement)\\b.{0,55}\\b(?:abandonné|annulé|arrêté)\\b",
+        "Quelle décision a mis fin au projet après l’annulation du permis?"
+      ]
+    },
+    "causality": {
+      "term": "proposal",
+      "en": [
+        "\\b(?:objected|protested|opposed)\\b.{0,95}\\b(?:therefore|so|thus|as a result)\\b.{0,65}\\b(?:cancelled|rejected|stopped|withdrew|ended)\\b",
+        "What evidence connects the objection to the decision? Who had the power to act?"
+      ],
+      "fr": [
+        "\\b(?:opposé|opposés|manifesté|protesté)\\b.{0,95}\\b(?:donc|ainsi|par conséquent)\\b.{0,65}\\b(?:refusé|retiré|abandonné|annulé)\\b",
+        "Quelle preuve relie l’objection à la décision? Qui a tranché?"
+      ]
+    },
+    "national-rate": {
+      "term": "project",
+      "en": [
+        "\\b(?:these|the) (?:\\d+ )?(?:projects|cases|results) (?:prove|show|establish) how often\\b.{0,100}\\b(?:Canada|nationwide)\\b",
+        "How could a sample selected for objections establish a national rate?"
+      ],
+      "fr": [
+        "\\bces (?:\\d+ )?(?:projets|cas|résultats) (?:montrent|prouvent|établissent) à quelle fréquence\\b.{0,100}\\bCanada\\b",
+        "Comment cette sélection permettrait-elle d’établir une fréquence nationale?"
+      ]
+    },
+    "developer-outcomes": {
+      "term": "withdrawal",
+      "en": [
+        "\\b(?:five|5) (?:developer )?withdrawals\\b",
+        "Which developers withdrew during review? Which cancelled later? Compare the stage table."
+      ],
+      "fr": [
+        "\\b(?:cinq|5) (?:retraits|projets retirés)\\b",
+        "Combien de propositions les promoteurs ont-ils retirées durant l’examen et combien en ont-ils abandonné ensuite?"
+      ]
+    }
+  }
+}

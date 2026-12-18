@@ -1,0 +1,5 @@
+test,n,exact,observed_pct,expected_pct,kappa
+six grades,68,55,80.9,22.3,0.754
+documented change,68,64,94.1,50.0,0.882
+in-period actions,56,48,85.7,23.1,0.814
+eligibility,24,23,95.8,62.0,0.890

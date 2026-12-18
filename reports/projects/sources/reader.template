@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en-CA">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{SOURCE_TITLE}}</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1000px;padding:0 5% 4rem;font:17px/1.52 Georgia,serif;color:#182523;background:#fdfdfb}
+a{color:#075951;text-underline-offset:3px}a:hover{color:#872e0b}nav,form,.meta,button,summary,footer,#total,.tools{font:15px/1.45 system-ui,sans-serif}
+nav,.tools,footer{display:flex;justify-content:space-between;align-items:center;gap:1em;flex-wrap:wrap}
+nav{border-bottom:1px solid #bccac7;padding:20px 0}nav strong{letter-spacing:.1em}h1{font-size:clamp(2.2rem,6vw,3.6rem);letter-spacing:-.042em;line-height:1.1;margin:.65em 0 .25em}
+h2{font-size:1.26em;line-height:1.25;margin:.4em 0}p{margin:.45em 0 .8em}header p{max-width:76ch}
+form{margin:1.55rem 0 .8rem;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:12px}
+label{font-weight:600;min-width:0}input,select,button{padding:10px 8px;color:inherit;background:white;border:1px solid #899994;border-radius:4px;font:inherit}
+input,select{width:100%;display:block;font-weight:400;margin-top:5px}button,summary{cursor:pointer;color:#075951}button:hover{background:#e4f0ec}
+#clear{background:none;border:none;text-decoration:underline;padding:4px 0}#total{font-weight:bold}
+article{border-top:1px solid #becac6;padding:1.2em 0;overflow-wrap:anywhere}
+main{margin-top:.65em;border-top:2px solid #244640}.meta{color:#475d58;font-size:14px}
+.meta b{color:#075951}summary{font-weight:600;padding:.3em 0}details[open]{padding:1em;background:#eff4f1;border-left:3px solid #588a7b;margin-top:.6em}
+blockquote{margin:.45em 0 .85em;padding:0 1em;border-left:2px solid #98b8b2}section{padding:12px 0;border-bottom:1px solid #c3d3ce}
+section.hit{background:#fff3d1}section:last-child{border:0}h3{margin:1.3em 0 .3em}#example{font-size:15px}#context{margin:1rem 0}
+footer{padding-top:1rem;border-top:1px solid #bbc7c3}#more{margin:1em 0}
+@media(max-width:720px){form{grid-template-columns:1fr 1fr}label:first-child{grid-column:1/-1}details[open]{padding:.7em}nav,.tools{gap:.6em}h2{font-size:1.14em}}
+</style>
+<nav><strong>casruta</strong><a href="https://casruta.github.io/posts/canadian-development-projects/">Read the article</a></nav>
+<header>
+<h1>{{SOURCE_TITLE}}</h1>
+<p>Look up a project, an organization or a reference code. Open an entry to see the original passage and how I used it. A group’s request shows what it wanted. The decision and the later outcome show what changed.</p>
+<p id="example">Try <a href="#C345">Ostrander Point’s final order</a> or <a href="#A214">the Clyde River judgment</a>.</p>
+<details><summary>What does this library cover?</summary>
+<p>The 17 disputes and three comparison cases account for 803 references to 333 document editions. Two Supreme Court judgments share one volume. The wider study adds 134 Alberta documents, two costs orders and four links to Parliament. “Cited in article” counts entries with a link in the article. Other records support the tables and methods.</p>
+<p>Some excerpts start or end in mid-sentence. Use them to find the passage in context. For a registry link, look up the document number. A row can rely on several records. The full row may cover more than the passage alone establishes. The checksum identifies the copy used in the study.</p>
+<a href="https://github.com/casruta/casruta.github.io/blob/main/reports/projects/methods.md">Read the methods</a> · <a href="https://github.com/casruta/casruta.github.io/tree/main/reports/projects/data">Browse the tables</a>
+</details>
+</header>
+<noscript>Use the project guides in the by-project folder to read the entries without JavaScript.</noscript>
+<form id="filters">
+<label>Search<input type="search" id="query" placeholder="Name, keyword or code"></label>
+<label>Project or collection<select id="project"><option value="">All projects</option></select></label>
+<label>Use in the study<select id="role"><option value="">All records</option><option>Cited in article</option></select></label>
+</form>
+<div class="tools"><span id="total" role="status"></span><button id="clear" type="button">Clear filters</button></div>
+<p id="context"></p>
+<main id="results"></main>
+<button id="more" hidden>Show more</button>
+<footer><a href="#filters">Back to search</a><span>Canadian development disputes · December 2026</span></footer>
+<script type="application/json" id="library">/*DATA*/</script>
+<script>
+const el = id => document.getElementById(id);
+const {records,projects,outcomes}=JSON.parse(el('library').textContent);
+const query=el('query'), project=el('project'), role=el('role'), main=el('results');
+const normalize=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[’']/g,'');
+const list=records.map(r=>({r,text:normalize([projects[r.pid],r.pid,r.title,r.originalTitle,r.publisher,r.intro,r.date,...r.parts.flat(),...r.uses.flat(2),...r.citations.flat()].join(' '))}));
+for(const id of Object.keys(projects).sort((a,b)=>projects[a].localeCompare(projects[b])))project.add(new Option(projects[id],id));
+for(const label of [...new Set(records.flatMap(r=>r.uses.map(u=>u[0])))].sort())role.add(new Option(label,label));
+function add(parent,tag,text='',cls=''){
+ const node=document.createElement(tag);node.textContent=text;node.className=cls;parent.append(node);return node;
+}
+function link(parent,label,url){
+ const a=add(parent,'a',label);a.href=url;
+ if(!url.startsWith('#')){a.target='_blank';a.rel='noopener noreferrer'}
+ return a;
+}
+const report='https://github.com/casruta/casruta.github.io/blob/main/reports/projects/';
+function expand(box,r,match){
+ if(box.childElementCount>1)return;
+ for(const [label,url,section] of r.citations){
+  const line=add(box,'p','','meta');
+  link(line,'Article section','https://casruta.github.io/posts/canadian-development-projects/#'+section);
+  line.append(' · '); link(line,label,url);
+ }
+ add(box,'h3','Where to check');
+ const parts=r.parts.slice().sort((a,b)=>Number(b[0]===match)-Number(a[0]===match));
+ for(const [id,loc,quote] of parts){
+  const part=add(box,'section','',id===match?'hit':'');
+  const line=add(part,'div','','meta');link(line,id,'#'+id);line.append(' · '+loc);
+  if(quote)add(part,'blockquote',quote);
+  const page=loc.match(/PDF pp?\.\s*(\d+)/i);
+  if(page&&!r.url.includes('#'))link(add(part,'div','','meta'),'Open PDF page '+page[1],r.url+'#page='+page[1]);
+ }
+ add(box,'h3','How I used this source');
+ for(const [label,name,n,key,text,ids] of r.uses){
+  const part=add(box,'section');const line=add(part,'div','','meta');
+  link(line,label+' · '+key,report+(n?'data/'+name+'.csv':'methods.md#bill-c-39'));
+  if(n)line.append(' · Row '+n+' including the header');
+  add(part,'div',text);
+  add(part,'div','References: '+ids.join(', '),'meta');
+ }
+ if(r.sha)add(box,'p','Retrieved '+r.retrieved+' · SHA-256 '+r.sha,'meta');
+}
+function card(r){
+ const node=add(main,'article'),meta=add(node,'div','','meta');
+ add(meta,'b',projects[r.pid]);meta.append('  ·  '+r.date+(r.citations.length?'  ·  Cited in article':''));
+ add(node,'h2',r.title);add(node,'div',r.publisher,'meta');add(node,'p',r.intro);
+ const line=add(node,'div','','tools');link(line,'Open original',r.url);
+ const details=add(node,'details');
+ const match=r.parts.find(p=>p[0].toLowerCase()===query.value.trim().toLowerCase());
+ const id=(match||r.parts[0])[0];
+ link(line,'#'+id,'#'+id);
+ add(details,'summary','Evidence and use in the study ('+r.parts.length+' reference'+(r.parts.length===1?'':'s')+')');
+ details.ontoggle=()=>{if(details.open)expand(details,r,match ? id : '')};
+ if(match){expand(details,r,id);details.open=true}
+}
+let filtered=[],shown=0;
+function nextPage(){
+ for(const {r} of filtered.slice(shown,shown+15))card(r);
+ shown=main.childElementCount;el('more').hidden=shown>=filtered.length;
+ el('more').textContent='Show '+Math.min(15,filtered.length-shown)+' more';
+}
+function render(){
+ const terms=normalize(query.value.trim()).split(/\s+/);
+ filtered=list.filter(({r,text})=>(!project.value||project.value===r.pid)&&
+  (!role.value||(role.value==='Cited in article'?r.citations.length:r.uses.some(u=>u[0]===role.value)))&&terms.every(t=>text.includes(t)));
+ el('total').textContent=filtered.length===0?'No matches. Try a shorter search.':filtered.length+' of '+records.length+' entries';
+ el('context').textContent=outcomes[project.value]||'';
+ main.replaceChildren();shown=0;nextPage();
+}
+function fromLink(){
+ el('filters').reset();
+ const code=location.hash.slice(1);
+ if(records.some(r=>r.parts.some(p=>p[0]===code)))query.value=code;
+ render();if(query.value)main.scrollIntoView();
+}
+el('filters').onsubmit=e=>e.preventDefault();
+el('filters').oninput=()=>{if(location.hash)history.replaceState(null,'',location.pathname+location.search);render()};
+el('clear').onclick=()=>{el('filters').reset();el('filters').oninput();query.focus()};
+el('more').onclick=nextPage;
+window.onhashchange=fromLink;fromLink();
+</script>
+</html>

@@ -1,0 +1,4 @@
+file,proposition,average_annual_million,basis,horizon,calculation,limit,sources
+NG,Pipeline transport,831.067,CAD 2012,2019–48,"Table 3.4, 24932 / 30","Full modelled network operations, before expenses",G043|G003|G048
+AJX,Mine sales,544.794,"USD, technical study",18 years,"Life of mine model, 9806.3 / 18","All mine production, before costs, model has varying production",K038|K042|K043|K044|K045|K046|K048|K051|K053|K057|K063|K065
+KXL,Contracted transport,866.875,"USD, early terms",Hypothetical 2013 at original filing terms,early_volume × early_toll × 365 / 1000000,Reproduction of PGI 2013 conditional toll expense. No 2020 or Canada-only interpretation.,E139|E141|E149|E154|E155

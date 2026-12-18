@@ -1,0 +1,944 @@
+source_id,sha256,check,locator
+27240-D01-2023,4b0b627ed875b8844c8244b111369d42cf88c4768b2c989595d34a38e19ade03,Paragraph markers matched,¶11 (PDF p. 8) and ¶219 (PDF p. 52)
+27240-F0004,a0f2964ca7fcd6533812783f7729663264bb3e7e2683d14c8832da4dee619f26,PDF hash matched,Document 27240-F0004
+27240-F0055,9f5dd3ab59571cbbaa7a39b894878d7098678ebed10d81e2f27c06bb75dc9909,PDF hash matched,Document 27240-F0055
+27486-D01-2023,a6b142156e419d2afde8e9b38ddab11fdc3411f14d7a1f628e64f5bcf8ae10b3,Paragraph markers matched,¶9 (PDF p. 7) and ¶86 (PDF p. 23)
+27486-F0024,696a466c307905c0d4a809f3a44de5e96eb2057acc976e343cd84450bbf0fbf0,PDF hash matched,Document 27486-F0024
+27488-D01-2023,3a07f8314163d5f0992bafe1b377cd1059b3c49fdf109f0ae48c80004c50c871,Paragraph markers matched,¶7 (PDF p. 7) and ¶46 (PDF p. 14)
+27488-F0003,3c51c13a46f75172c4a7afaba8c7ba122083b579f6009598282cec7c2809bd27,PDF hash matched,Document 27488-F0003
+27488-F0016,c8b2269de1d347e7933eb557b081398c6ffbbcd2e764b7ad83df2be849f9ec7a,PDF hash matched,Document 27488-F0016
+27488-F0023,a72f930cf8ba55f70ec3314c2b2d18de2f2a242802cca0d22589cc8c7d8f0de1,PDF hash matched,Document 27488-F0023
+27582-D01-2023,08865f9c6d41266f69b34a60bd78bdd5f36123b0d82b90ad3521c73f87f894d0,Paragraph markers matched,¶106 (PDF p. 26) and ¶113 (PDF p. 27)
+27582-F0004,9e70e752da0f6a634d8b2e972a62bf2a2e2687e256d69b9614e0159d3ad8654a,PDF hash matched,Document 27582-F0004
+27582-F0052,630617245980116a9bb356a1bb0c274e1ec5a49064c941dc63d434d40888f332,PDF hash matched,Document 27582-F0052
+27582-F0065,5a14a0b7ed05cd0dceb8cf69c18317d8decb38aabfe5c66d2fad10814b9866ae,PDF hash matched,Document 27582-F0065
+27589-D01-2023,057cc8867c2b94d5fb2938a633ffaf40c8c79c947f7b57f0e7b5af7c60825dfe,Paragraph markers matched,¶104 (PDF pp. 25–26) and ¶2 (PDF p. 4)
+27589-F0003,0af004d47944cd48c7d685a40ecfb9dcda42e531d8e4e2b5bf52c442a206a149,PDF hash matched,Document 27589-F0003
+27589-F0025,c6a7ff5469a6b189a319f60abb0e445a7943c8eeca2257aab5d4e5ecceea6fc1,PDF hash matched,Document 27589-F0025
+27589-F0040,2d77d531bf04dd1aa49b8cc4a3b54a2d1d65db5ea10ba6e41abd4994bb81f294,PDF hash matched,Document 27589-F0040
+27652-D01-2023,b6bcb0c8af7ee8690d1c3b34616d5875737b6a0f14f218e1c0e242e5e246b3e6,Paragraph markers matched,¶127 (PDF p. 32) and ¶151 (PDF p. 37)
+27652-F0006,d44da6adfd881ad914162ff2630c323fabf9a94736244fba3a4b8197cdfdb30d,PDF hash matched,Document 27652-F0006
+27767-D01-2023,e89d746e728c99ea9a0ff33b6e56c5cfd670973bb55977412feb163ef74e7ae0,Paragraph markers matched,¶9 (PDF p. 7) and ¶30 (PDF p. 10)
+27767-F0005,b5cd3b9304cc07eee019aea68d3ed9bed4c0e716cd8cabebbc9891d6b984fd3b,PDF hash matched,Document 27767-F0005
+27769-D01-2024,238229775117b8a7957bfd2b212aaf748632c844c6079ac609c02156e83687b2,Paragraph markers matched,¶82 (PDF pp. 19–20) and ¶87 (PDF p. 21)
+27769-F0003,6dba9f24ea545e4b3394a09c893afb5a0a47883e9c471897ec0725ca8302d8de,PDF hash matched,Document 27769-F0003
+27769-F0064,bfa75b8df0447fda07268fa50f7aa2af43b089d1f8dd786467838f8c6adee850,PDF hash matched,Document 27769-F0064
+27788-D01-2024,67028729dc3d7094310f946111247afac0f3111da87ab564aa2d098eb90e6b91,Paragraph markers matched,¶68 (PDF p. 20) and ¶124 (PDF p. 31)
+27788-F0005,24915b731bbaeaa45e32cba60ccb442b1a48dd5448990968105f40482aa811a1,PDF hash matched,Document 27788-F0005
+27788-F0032,d12c037a074e1a1b9856f10ec5d216170bb680ac0aec8ff1755cc45be507ea58,PDF hash matched,Document 27788-F0032
+27788-F0081,ffd5516ad81b35ed3925fa102ab7b5b486a0da5d2dc197403f91b1df3ebc556f,PDF hash matched,Document 27788-F0081
+27837-D01-2025,c80a3bfeab2e1b5353041a720f9a33ade3853b54761d2070845b83b9f3d07410,Paragraph markers matched,¶28 (PDF pp. 14–15) and ¶203 (PDF p. 50)
+27837-F0004,e333016836d954eea84ee4467802c1dd0ba7a3e78b03e28d9e6e0e1ea3a1bb82,PDF hash matched,Document 27837-F0004
+27837-F0042,2d1cb70d41de0fa06a295a6f7cd5e2b5edea9eb3ccb7729413e322281ee60165,PDF hash matched,Document 27837-F0042
+27837-F0115,170523fb95309e0b550be97ccd750545a881fe5694a215e9830b82d88363ea1f,PDF hash matched,Document 27837-F0115
+27838-D01-2024,80770e02e4fb907f8809c090aff2d58026f6677cce464d3aa000b51d4628b16c,Paragraph markers matched,¶6 (PDF p. 5) and ¶64 (PDF p. 18)
+27838-F0003,7807b8e9fe383f99ea899cdeb62c51e44afefee523a8ac32d6289ab1e3d4c46c,PDF hash matched,Document 27838-F0003
+27842-D01-2024,52cabcdefc3d381f94e220e789bfe1211168ac5023503bf70c28c4fecca3d4a9,Paragraph markers matched,¶11 (PDF p. 8) and ¶274 (PDF p. 61)
+27842-F0004,70a8c890feab008d8edfde786fc1a4c202eb2ef25b27df4eec548039c402b628,PDF hash matched,Document 27842-F0004
+27842-F0027,91babe99727d76948c8e757bb067068589cb559ce81e05317adac67629ebc2e6,PDF hash matched,Document 27842-F0027
+27843-D01-2023,eddac49c16b0da937026a16b316e0a7b746cf5c8b28717de91da8e9a128c4b30,Paragraph markers matched,¶13 (PDF p. 7) and ¶51 (PDF p. 14)
+27843-F0003,550ae55c178d8d912631c3231a8db99c69480a80fcc7839b42d252fdb6bbc0c3,PDF hash matched,Document 27843-F0003
+27862-D01-2023,f7937a1c0c6a0ed23d5b8518d07de1c84064ee84293d9077749771706d96465c,Paragraph markers matched,¶12 (PDF p. 5) and ¶29 (PDF p. 8)
+27862-F0004,77adc84985ba9f59915b85f3165925b4b43578e85af347cca2ae72a391a12c9e,PDF hash matched,Document 27862-F0004
+27885-D01-2024,c162867f364df3f6b84ebe2efea1b8d61e1ed87f5fa38396b90f678124315552,Paragraph markers matched,¶189 (PDF p. 41) and ¶208 (PDF p. 45)
+27885-F0005,66216d88a9ec63b2c993148e3521823c4439d91aa6588c9cd8b8e25159aea294,PDF hash matched,Document 27885-F0005
+27885-F0025,ccd5a0862f139bcdf633798c5b304c20b65d0564d442c46486ffed61408fcdb0,PDF hash matched,Document 27885-F0025
+27903-D01-2023,800d0114215a5deaf71d3cd9c57402a7ae9c6824436830e44f2a9229bb65c111,Paragraph markers matched,¶30 (PDF p. 9) and ¶32 (PDF p. 9)
+27903-F0003,6eaad6a9d44b27dfffe09e5ee025ff0babd6551980069861c18a13865beb815c,PDF hash matched,Document 27903-F0003
+27906-D01-2024,bf79b6a62f5acc69720f09e43c1756e840dc84cc5c311a3675b94a34e4843315,Paragraph markers matched,¶20 (PDF p. 8) and ¶46 (PDF p. 12)
+27906-F0004,13ea093b3d790d91cd4dc26bf05e8b93a5f4b943fcc2b8f0c9a0a206fc5f27ab,PDF hash matched,Document 27906-F0004
+27906-F0039,2885ef65aa7c764c0658a10c2abc5805185c7cba591e747a43bc88e0fa3c58f4,PDF hash matched,Document 27906-F0039
+27918-D01-2023,7d14ff0ae0bb25cacb90ec3c7c93dd770776aa35d4efc58935993f82c60259c2,Paragraph markers matched,¶7 (PDF p. 6) and ¶26 (PDF p. 9)
+27918-F0004,c20f21d784ee0e4dc819ebdf718eff61b7f8b1e8cbcdfc3d2c964148ce454a55,PDF hash matched,Document 27918-F0004
+27971-D01-2023,66f9d5d63088dae2cd463644eb5186e92f393bc0ba6b5157aa80f04d38f7c544,Paragraph markers matched,¶28 (PDF p. 10) and ¶39 (PDF p. 13)
+27971-F0003,d6e14adff71f2ff5a3200b8a14808d0cc253323b280a6c2ba62ebe2a0c4322d1,PDF hash matched,Document 27971-F0003
+27988-D01-2024,10e4e8f8af47a624443e9b8d3c97dcf35ed02ade425f135314e311b31b7ec42a,Paragraph markers matched,¶54 (PDF p. 17) and ¶77 (PDF p. 21)
+27988-F0006,6bc4d701e0e279cf1e873df3a4a487b99bdb67f858fa343bfdf7b3a927089563,PDF hash matched,Document 27988-F0006
+27988-F0016,f4504742e60e8c15db233939b93878029baf417aec14cf3750ae770ff99403eb,PDF hash matched,Document 27988-F0016
+28086-D01-2024,0bdece1e573987f147e5d0ce68ae694b67c9c6bbb6cfdff9bfd491c128f0504c,Paragraph markers matched,¶32 (PDF p. 11) and ¶100 (PDF p. 23)
+28086-F0008,929fb0cfc6218b802ec7c0ecb8676311ca446431d1fef6e7d779542f6484c3c7,PDF hash matched,Document 28086-F0008
+28086-F0024,9af7ca9890f4d9f557676b6f905f4e5f7abeb883615e1977aef5a4bd8b75ceee,PDF hash matched,Document 28086-F0024
+28259-D01-2024,021cf41664896bfda92d063d6787e3d61a43c74f4b89972e4806f14567365aeb,Paragraph markers matched,¶36 (PDF p. 10) and ¶38 (PDF p. 11)
+28259-F0003,4ee2df0b430b32afab6c03800e16003a8346d1b8ef1f3947fca94ba155d651b1,PDF hash matched,Document 28259-F0003
+28259-F0012,3713b33393a5b7e06672019c9db72f8a1d97ff39b5216ab604a5e323553198ef,PDF hash matched,Document 28259-F0012
+28295-D01-2025,c1ca0c76f8538b1b56b43b32c3da465571833cca5b5104b41bc4b29f15ea1541,Paragraph markers matched,¶49 (PDF p. 14) and ¶96 (PDF p. 23)
+28295-D02-2026,81920d7ba587857e94b824ff511ec8d7967e5c9730cb27cdb72d71bdb807fb73,PDF hash matched,Document 28295-D02-2026
+28295-F0007,659514ee353afa94e3933164de40d95354174ebd6412365604ef8cddf12cc868,PDF hash matched,Document 28295-F0007
+28295-F0038,31bc44744bf4d5882797512fee138cdcbc8dfa525f6efa8b3eed8ed2aaa084b5,PDF hash matched,Document 28295-F0038
+28295-F0075,b663a3172865697eb1a55b71253f0471884b43d3d475a4a8d34f4edfc1796e4b,PDF hash matched,Document 28295-F0075
+28295-F0178,382e9c0671cd3409784bb86f68aa89765ddf96e8f9ea043ff80c7a2f5c32c8d6,PDF hash matched,Document 28295-F0178
+28302-D01-2024,01b2d596c8c517f6d5bb4fa913e493e69164315b8f299b205c60e5342cd04cb0,Paragraph markers matched,¶19 (PDF p. 7) and ¶45 (PDF p. 12)
+28302-F0003,8f1198c6ce3dee1f013f0c2b7d56d0234919ffa17cc6e59c6ec68fdb0344567e,PDF hash matched,Document 28302-F0003
+28325-D01-2024,d5840cf9e3272f204e8d679998cd9d1dd39b2f9f7cdd6c10187172dd946625aa,Paragraph markers matched,¶9 (PDF p. 6) and ¶2 (PDF p. 4)
+28325-F0003,67f67754ae8a01d4f3f43c290db9dc9faf99ef95be07e4d37db798c77d7f4094,PDF hash matched,Document 28325-F0003
+28325-F0029,5c4bfdeacde5b735004bcfa5d5f1e8aed09b6a747458c91743d627d9f91e406c,PDF hash matched,Document 28325-F0029
+28366-D01-2023,f4061f635dad080f7cc590058c0ff582eb430e1bc3ff21febd7a4e6e0539c525,Award amounts matched,¶17(1) and ¶17(2)
+28366-D02-2024,9e904ccbbd8054f84afc94d6d58a31278e2865a5c002d3dd0fd506f004385d5b,Award amounts matched,¶46(1) and ¶46(2)
+28439-D01-2024,c4d708391c758c138b5e48a98dfcfbfc5cc0fbad3e07a16398b8d0588c72de79,Paragraph markers matched,¶7 (PDF p. 6) and ¶43 (PDF p. 13)
+28439-F0004,d8c222242ae5bb15bca7a47e652d17c3b9c39e8c9439f7543b881005d98eb996,PDF hash matched,Document 28439-F0004
+28587-D01-2024,1c0424904da84d657523b115e6d716c45d05833b445f83913cf0027a0a96956d,Paragraph markers matched,¶17 (PDF p. 8) and ¶43 (PDF p. 14)
+28587-F0003,34478cc168f1063310cd6147a62dd6d50231ba939331dce961cb6d76b36bd5c5,PDF hash matched,Document 28587-F0003
+28587-F0011,a26dc21244baf0e7e96d4eda020c097387f2cf37b28483ea4ad88a9c026876f6,PDF hash matched,Document 28587-F0011
+28641-D01-2024,2a4f0a0f78f9d2a3ed321a4e92a561d4e7a83f5df647248d0e0b7662750e0bd7,Paragraph markers matched,¶5 (PDF p. 6) and ¶43 (PDF p. 12)
+28641-F0011,46514b6a53e259efb2d5490deaaafde745f6855bc4b1cfdce25f460a053c5348,PDF hash matched,Document 28641-F0011
+28643-D01-2025,63c8984f799260a336e75fd6fb624749742c4f26c8fd173d44174a57aeea8eba,Paragraph markers matched,¶4 (PDF p. 6) and ¶48 (PDF p. 14)
+28643-F0006,5521a230eb7afada1563fe9d672c8a982f684705d2e95d70052e2a585ece6a56,PDF hash matched,Document 28643-F0006
+28643-F0039,e35c3ff30f920601e4307d7416cde9f55d014455650f2c87e41991a0aeea81e6,PDF hash matched,Document 28643-F0039
+28723-D01-2024,7c1c12c58f6a6bab2c226dd4ef2be91f388e3c6c1e2c54b21b8ce7fe8335172c,Paragraph markers matched,¶8 (PDF p. 8) and ¶166 (PDF p. 40)
+28723-F0004,5c1bb260acc325241cae1243651c8d2218f382b614047b3b59ad991fefb3a7de,PDF hash matched,Document 28723-F0004
+28723-F0040,55eb47e8d6cc5953891d6480df2ec1685a2f7acc0759900a3cde645a13cddef3,PDF hash matched,Document 28723-F0040
+28828-D01-2025,a52df327157017adf78f351f4a27d807c177935fef52f8c8cb94fae0e75f20fd,Paragraph markers matched,¶23 (PDF p. 8) and ¶34 (PDF p. 10)
+28847-D01-2025,c23487cf2d05267b0c4d1bbfabe855fac6a21749702548fa1beae2c28a5e193a,Paragraph markers matched,¶12 (PDF p. 8) and ¶86 (PDF p. 22)
+28847-F0022,e4683fc8a209aca1975d4fecfa61ed6706fa82e6775c6ba709dda38266f1911a,PDF hash matched,Document 28847-F0022
+28847-F0059,1293eabcda0304695d8df6a756b6d57ca4f55cf7f8f09ef797060b1ecfc2aa79,PDF hash matched,Document 28847-F0059
+28866-D01-2024,93ea3b7e0c5c35fd2aa5938ccc48828b69452bcedbb10033e67fa3360aada9af,Paragraph markers matched,¶8 (PDF p. 5) and ¶89 (PDF p. 20)
+28866-F0004,cf534f8083a5ece6dac9cb366ad5df18f237d215cd1924a8f64744b0c2666af6,PDF hash matched,Document 28866-F0004
+28866-F0035,d5322a689e4d03d0fd7aba9a9269f182ddce07ed19964c9efda06c1af3f97960,PDF hash matched,Document 28866-F0035
+28961-D01-2024,6f459cc8f4a50189644c2c85cd70694104a21ec0a78579c432a80d3f73617295,Paragraph markers matched,¶5 (PDF p. 6) and ¶39 (PDF p. 12)
+28961-F0003,44231343ec8d3a5be33cbd4abfeac6aa648186d630b5b182035fc8a287c047f1,PDF hash matched,Document 28961-F0003
+29044-D01-2025,f0a228634405e5f68440d46bad793e5745c29b1f4a689a974f2fdc8ad924412a,Paragraph markers matched,¶7 (PDF p. 6) and ¶42 (PDF p. 12)
+29044-F0003,9e6b3cba32e47f3139c0486ef87c02c7de1af2c7efff8f4e2133bf33069086b8,PDF hash matched,Document 29044-F0003
+29048-D01-2024,7c3433adc801c35de60e4742316ea50bda0a20ca280775cdf227d174d92ed385,Paragraph markers matched,¶12 (PDF p. 5) and ¶16 (PDF p. 6)
+29082-D01-2024,498c1b6d9920ff330cb16dbab25032fe8f52b921e118f331eaed1ec631ec66ed,Paragraph markers matched,¶5 (PDF p. 6) and ¶48 (PDF p. 14)
+29082-F0003,aa52ee3cf66c7d001b402347d834ed31d0b3333b9e31bed1e1c8ea40befaf117,PDF hash matched,Document 29082-F0003
+29099-D01-2024,c8900d845c6b25c14dd67da25d87089c630ec0eaef18406a08cee811540f2bf6,Paragraph markers matched,¶6 (PDF p. 6) and ¶46 (PDF p. 14)
+29099-F0003,7db3f40a02c4833b7a7bc183048e21f6082dd647346a5a53801b4aebd5e385d1,PDF hash matched,Document 29099-F0003
+29141-D01-2024,c059b60033b51c19711eaad912bc0cc0d9d8c91d7d467e2be551f84ab5bb690c,Paragraph markers matched,¶5 (PDF p. 4) and ¶32 (PDF p. 10)
+29141-F0004,407ffaf9dd283e41a907c16896ba072dbf5af18edc62edb0d0fd948adb678efb,PDF hash matched,Document 29141-F0004
+29142-D01-2024,cd5b49746868e5a0860fb5a88fe8a46e4684ecddf17cc2da37ec66f43fecf70d,Paragraph markers matched,¶5 (PDF p. 6) and ¶36 (PDF p. 12)
+29142-F0003,edf6b918f401c056f0747d87f2fbd622fa8529987472542c246048cfc5dc3d3d,PDF hash matched,Document 29142-F0003
+29156-D01-2024,a15894e12bded9f910e286cfe91831da188734b0cf011f111f13b8e6bc196fd6,Paragraph markers matched,¶6 (PDF p. 6) and ¶31 (PDF p. 10)
+29156-F0002,1ecd6b9c18b81386e135bd013382f841fc8fdc822de36fd57cd72707d0f5f580,PDF hash matched,Document 29156-F0002
+29226-D01-2025,4f7f26419a88c5e622bdd21603ac1af287805b6527039e9b50419bba52b2de9d,Paragraph markers matched,¶2 (PDF p. 5) and ¶184 (PDF p. 42)
+29226-F0003,3ea3f9d44d0a07f791657cef209ce1be6cbb0e0491b47b240d5166c56b83ea20,PDF hash matched,Document 29226-F0003
+29226-F0034,21c48eab2acbda120c5a8b76700e1790297417605c141c78bc4b16fc9ecdeb91,PDF hash matched,Document 29226-F0034
+29274-D01-2025,654c6580f66ef098a548ee152c994a148abc0b82b4a479fd0a982f820d8ced31,Paragraph markers matched,¶24 (PDF p. 9) and ¶73 (PDF p. 19)
+29274-F0010,cf70ace162d62ec5836a83da29e9c887554037ff41897007abde299eecfd8e5d,PDF hash matched,Document 29274-F0010
+29274-F0096,12ecc57746f322030b571170cd53c7d31f0c29c189b64c12ae932f8717a0ef79,PDF hash matched,Document 29274-F0096
+29312-D01-2025,a98c4e9307292b7e25454dcfaaa8e3b2c9d44d051eefa674157aace38da5ea28,Paragraph markers matched,¶3 (PDF p. 3)
+29312-D02-2025,1192e0c8f10445be08b40e201d9b1ce2710842c3d5e0e1799ae75c0a269fc6ad,Paragraph markers matched,¶68 (PDF p. 21)
+29312-F0008,e875d6994f556e8bf7a244a97a6a63a90d19ecb4a8ebd110a27c8e13dd2380cd,PDF hash matched,Document 29312-F0008
+29312-F0045,feec2dae845428a49415696baf601ee9cec0c600aaf7aab8ecc27db5b77656f2,PDF hash matched,Document 29312-F0045
+29372-D01-2025,90dd82ab953281da7aa7ec866aff95498e616087442bf95aea1bd24124a59ef8,Paragraph markers matched,¶2 (PDF p. 5) and ¶158 (PDF p. 39)
+29372-F0003,35137e4a14dc9df3cb85e9759a389f28c9240eb24c3a3d2cef8922ec084fd541,PDF hash matched,Document 29372-F0003
+29372-F0047,f244be70b302c270617c2d85b538cab8c7cf8ad83b32f0b4c7114b20c7bcd686,PDF hash matched,Document 29372-F0047
+29377-D01-2025,b676f4fc0832a77dce8ac5b6704142254c9c3c24e35542b34f26de47c1ab7890,Paragraph markers matched,¶2 (PDF p. 4) and ¶160 (PDF p. 33)
+29377-F0006,2ce265056435149736b2992f22762187ef67e4762765a04f866c279ec4df0d46,PDF hash matched,Document 29377-F0006
+29377-F0043,ec2711bb39b136d151af103cd8b7077119408ab78683db6a65298c7092642711,PDF hash matched,Document 29377-F0043
+29668-D01-2025,ee9a3541d647f1301f2d4a29a897d23912b942edd91bca31ccabb3ceaa3b60df,Paragraph markers matched,¶17 (PDF p. 6) and ¶31 (PDF p. 8)
+29711-D01-2025,41b4b68be3839019e59e6872c7ff2121c71a25279183d6dfff14e885eb2893b5,Paragraph markers matched,¶7 (PDF p. 4) and ¶52 (PDF p. 15)
+29711-F0005,39bf55202e0eb33c3edf56a5883db8813767c6e350be24e80d50009686c33d22,PDF hash matched,Document 29711-F0005
+29712-D01-2025,8ec2dea627263c5e8f2dddf2129751e89cea706c81c3c2b2629f764d815dcab8,Paragraph markers matched,¶2 (PDF p. 5) and ¶144 (PDF p. 33)
+29712-F0005,a6434c10973445b0c468a4d549941a781787d928f7c5d5f10241baecd2f3ab11,PDF hash matched,Document 29712-F0005
+29712-F0018,aec29decfbd3806e5368c9de850fa761a4b22ddcc1f7d0c4b2d4582a35396c4c,PDF hash matched,Document 29712-F0018
+29916-D01-2025,142eef5d58bb30c0a70734b691bc0fbe39e8dcd0894be9bb0f8c73eb0d5d58d6,Paragraph markers matched,¶30 (PDF p. 10) and ¶65 (PDF p. 16)
+29916-F0003,e647145136a97c3f2d7b303fc61fc6e9e42c23f6eb004bce5e0ea84a0e6fe723,PDF hash matched,Document 29916-F0003
+29985-D01-2025,6b8662f1e1b52faa7887ac59c57479d8b6e9aea2ef7fb7b7726d1b77182f07e0,Paragraph markers matched,¶7 (PDF p. 6) and ¶52 (PDF p. 15)
+29985-F0007,99768945dca891735e9c703792ef44e8269348f4f3959cc0391b38840427c076,PDF hash matched,Document 29985-F0007
+A010,f432a63956b95cae2dde1a29135826226466c59e4ddddda8a749227bdfd6120c,Normalized excerpt matched,PDF p. 13
+A011,f432a63956b95cae2dde1a29135826226466c59e4ddddda8a749227bdfd6120c,Normalized excerpt matched,PDF p. 13
+A017,b9aa5d5237b585fb9aed070f4f6c54c09c537313fe482f55745379c10b2a25c7,Normalized excerpt matched,"Canada Gazette, Part I, vol. 150, December 10, first recital and explanatory note, Background"
+A024,17e671b29543e021c23720765d6fde0c5f6f76bd3e376d1e02c3e2472c525f95,Normalized excerpt matched,PDF p. 1
+A025,0314233735276258b61d3f7ea77665395f533016c6227f6974e4619cf05267be,Normalized excerpt matched,PDF p. 73
+A026,0314233735276258b61d3f7ea77665395f533016c6227f6974e4619cf05267be,Normalized excerpt matched,PDF p. 81
+A027,0314233735276258b61d3f7ea77665395f533016c6227f6974e4619cf05267be,Normalized excerpt matched,PDF p. 104
+A028,0314233735276258b61d3f7ea77665395f533016c6227f6974e4619cf05267be,Normalized excerpt matched,PDF p. 99
+A029,0314233735276258b61d3f7ea77665395f533016c6227f6974e4619cf05267be,Normalized excerpt matched,PDF p. 99
+A031,0314233735276258b61d3f7ea77665395f533016c6227f6974e4619cf05267be,Normalized excerpt matched,PDF p. 112
+A034,0314233735276258b61d3f7ea77665395f533016c6227f6974e4619cf05267be,Normalized excerpt matched,PDF p. 169
+A036,0314233735276258b61d3f7ea77665395f533016c6227f6974e4619cf05267be,Normalized excerpt matched,PDF p. 185
+A037,0314233735276258b61d3f7ea77665395f533016c6227f6974e4619cf05267be,Normalized excerpt matched,PDF p. 187
+A038,0314233735276258b61d3f7ea77665395f533016c6227f6974e4619cf05267be,Normalized excerpt matched,PDF p. 189
+A039,0314233735276258b61d3f7ea77665395f533016c6227f6974e4619cf05267be,Normalized excerpt matched,PDF p. 189
+A040,0314233735276258b61d3f7ea77665395f533016c6227f6974e4619cf05267be,Normalized excerpt matched,PDF p. 190
+A041,0314233735276258b61d3f7ea77665395f533016c6227f6974e4619cf05267be,Normalized excerpt matched,PDF p. 187
+A042,6f1b9fdc2d20dd06fef22367654fd2f5bb553b02bc5fb932a3834e03aaa0c2fb,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A043,31d6830fba4662fe9ab694830f8fe3ab89e828d21db6459cef984d200c595799,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A048,11d869adac9f714c196abdc7143b1f069387c2ba7a8f3bd62a02d1c9630252a3,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A050,2f227bc1adf74199a8c229cd41a298f87285de531ce563b18367a4f32064cb3f,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A052,07fff38ccd11126a2834a299eb0da7ee46f3d06bd6e62ca01209761731b7d504,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A060,6f1b9fdc2d20dd06fef22367654fd2f5bb553b02bc5fb932a3834e03aaa0c2fb,Normalized excerpt matched,"Entries 366–367, judgment dated June 23 and filed June 30, 2016"
+A061,8a9d1fa60da453d80271c2c026edb879b5fb11202b1e48bce957fc1b3920027f,Normalized excerpt matched,PDF p. 1
+A062,556998f183c2956e8cb7a7db1b21a8b44e06b0e58c24a03c448e6c19b60589eb,Normalized excerpt matched,PDF p. 1
+A063,556998f183c2956e8cb7a7db1b21a8b44e06b0e58c24a03c448e6c19b60589eb,Normalized excerpt matched,PDF p. 3
+A064,556998f183c2956e8cb7a7db1b21a8b44e06b0e58c24a03c448e6c19b60589eb,Normalized excerpt matched,PDF p. 6
+A065,7c2408928faec16b7a1678d6c6caa65b4993bae9731ebe3f4e3e8a2efc95e1ac,Normalized excerpt matched,PDF p. 3
+A066,89598deea213b19ddfed25bd23cb431c12bbaf1f486b2a54eb5b682f7178a6ed,Normalized excerpt matched,PDF p. 1
+A067,11f37bf164467501260091b186a385fad17c0b91ceaf0432a9bacadace8a5bf3,Normalized excerpt matched,PDF p. 1
+A068,1b372e0bcdc20be9fcfa24a1872735da73e8a32779b61417cf24175762b07340,Normalized excerpt matched,"A5D4A9, filing date and submitter"
+A069,49466ab1dd21a3875e5e0dc9f3a4bd0435fd01c33edc7b60812af05dce78ba3a,Normalized excerpt matched,PDF p. 1
+A070,28643d43d8a756ed17b78d246de69dc3a8c8b3be6c4e73e8125041d6d802da55,Normalized excerpt matched,"A5C0T9, filing date and submitter"
+A071,ce059670de64fe5b9e88fc453ab27b232a2c145216d1d784ce517ea1d149a861,Normalized excerpt matched,PDF p. 1
+A072,92a5d17527d56a32db3ce2c0059bae6fc16e918823848a1df8e7d18f6e6266ff,Normalized excerpt matched,PDF p. 1
+A073,92a5d17527d56a32db3ce2c0059bae6fc16e918823848a1df8e7d18f6e6266ff,Normalized excerpt matched,PDF p. 2
+A074,daf73ee67df74d32cf163d3d89f09903b9dc31415148ddf5c5d06545b4accef7,Normalized excerpt matched,PDF p. 2
+A075,3874e3f2832c31b19dfc59e4bb2a3c46c04f674e5ce6415581918623cec7bd97,Normalized excerpt matched,PDF p. 1
+A076,02f0981f62b8cb437c4ee051b1335d7d2d3dfb6d7a15fea89f5b3017fd45eb53,Normalized excerpt matched,"A5D4W6, filing date and submitter"
+A077,ab14df8040c8fd088d5af3ff4d3ff3ddeb4aad0c7035986c2c6787be292714a7,Normalized excerpt matched,PDF p. 1
+A080,b9aa5d5237b585fb9aed070f4f6c54c09c537313fe482f55745379c10b2a25c7,Normalized excerpt matched,"P.C. 2016-1047, recitals on wildlife, spill risk and tanker traffic"
+A081,b9aa5d5237b585fb9aed070f4f6c54c09c537313fe482f55745379c10b2a25c7,Normalized excerpt matched,"P.C. 2016-1047, final recitals, findings and direction, paragraphs (a)–(c)"
+A083,b0b6887787244e2e4a1249af7330a0dfc9b1be7db8b25538c75aa1065cea4727,Normalized excerpt matched,PDF p. 1
+A084,b0b6887787244e2e4a1249af7330a0dfc9b1be7db8b25538c75aa1065cea4727,Normalized excerpt matched,PDF p. 1
+A091,0314233735276258b61d3f7ea77665395f533016c6227f6974e4619cf05267be,Normalized excerpt matched,PDF p. 119
+A092,0314233735276258b61d3f7ea77665395f533016c6227f6974e4619cf05267be,Normalized excerpt matched,PDF p. 120
+A093,7a413edf577c8d0961007b7ccf005a1ac8956a617f6846b58cfa5d079344f2c5,Normalized excerpt matched,"S150257, parties and dates of hearing, paras. 1–3, requested declarations"
+A094,7a413edf577c8d0961007b7ccf005a1ac8956a617f6846b58cfa5d079344f2c5,Normalized excerpt matched,"Paras. 12–14, 55–56 and 211, competing positions and constitutional limits"
+A095,7a413edf577c8d0961007b7ccf005a1ac8956a617f6846b58cfa5d079344f2c5,Normalized excerpt matched,"Paras. 213–215 and Remedies, provincial certificate, ministerial discretion and consultation"
+A096,556998f183c2956e8cb7a7db1b21a8b44e06b0e58c24a03c448e6c19b60589eb,Normalized excerpt matched,PDF p. 2
+A099,8a9d1fa60da453d80271c2c026edb879b5fb11202b1e48bce957fc1b3920027f,Normalized excerpt matched,PDF p. 1
+A113,7b8e78b278f3ab6f0f7f642c257b03bef9e90c0fde182376acb65d6ddc28dcb1,Normalized excerpt matched,PDF p. 328
+A114,7b8e78b278f3ab6f0f7f642c257b03bef9e90c0fde182376acb65d6ddc28dcb1,Normalized excerpt matched,PDF p. 328
+A116,7b8e78b278f3ab6f0f7f642c257b03bef9e90c0fde182376acb65d6ddc28dcb1,Normalized excerpt matched,PDF p. 69
+A117,8810a630ce4c0a18c24896ae02c544eb5f5ce39c7a5011593550be7079748bc2,Normalized excerpt matched,PDF p. 2
+A118,67b96770e3df8baaf1cb48ea8a3b41822625a71922d106c8d5da6bb6418de658,Normalized excerpt matched,"C5-4-1, filing record and date, argument summarized by Board at p. 309"
+A122,b628431a4e35b88340a5f5faccb1e69f4d6e85b8b1f155ae36c7fed57668d38a,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A125,4012704064ac130ca4982edf62dcc041b5ed3abe3f37e6ff5c56a3735cdf3ec4,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A126,176eba3d86ccc24960fa5444fba2f3ac9072569823e00b22098b6447116e39b5,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A127,333ecdefe91d84ed5d2cbcba12f5b343cfb8dd792f4dc532a65efe9b7f5c9424,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A128,1ef71d7f85e5ab594b52a50ec78c52c3c63274eb6724c9c188b0c02a091cf4af,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A130,9f3b7e81e5de123ef62e0b8147fd19fdc8a5c6e98ad39f91042793ad9a6a8459,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A131,afcefc84325f6bef8d7d6654ded2513f7a8090142e7bf74b94a6a71194d56066,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A132,54856041c61c54db48d4d65de678f56d81d2b9de5cde71b05bec7f2a62b76a6c,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A133,dc9ae6ce66d16f45b7b1b38860b9cf474bdadff5f894bc7de8d3ea6b1dd0d0b8,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A134,b60048dca4c6d7bc5d868a8eb40ca2c776e0fd025cb0e84cd00220f979d0ca82,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A135,0211aee2f82255f78398172a1fb00539a48d19bf684d3fd7f39642f059ec4c82,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A136,0b09876ab3fa9a6a0bf77bb002a473820cb5830c17ca395e4b6105d4f6da2814,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A137,9eac16af74d7d9e2af7e39ee432dfef8d06b65780dae104f91c50f5cfeffd3df,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A138,70cf0ced522d079d8f264e2e9d0bc702831e72f4635b0770fca45f2c0ffa5f44,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A139,49c86798b4e006299dcee23e3a6657d88b042016090a219121222f060d88000d,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A140,76f21f1635d343b64ed451c16107f0759c202912fdf29c10e88c509900825286,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A141,2fcaf73b481f1c07e7263b51ef17350dab77824a13ca5169b7c6f27605f5f6b2,Normalized excerpt matched,"Additional information, filing date and initial notice in recorded entries"
+A142,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 37
+A143,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 47
+A144,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 48
+A145,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 63
+A147,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 151
+A148,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 174
+A149,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 179
+A150,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 207
+A151,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 226
+A152,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 236
+A153,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 237
+A154,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 238
+A155,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 249
+A156,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 255
+A157,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 259
+A158,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 262
+A159,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 262
+A160,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 263
+A161,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 263
+A162,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 264
+A163,89534351a8873a9d283542015104e0b537fe8bd3fea759d9fd71502a823e92f4,Normalized excerpt matched,PDF p. 264
+A164,0211aee2f82255f78398172a1fb00539a48d19bf684d3fd7f39642f059ec4c82,Normalized excerpt matched,"Additional information, filing date, differs from entry 1 dated March 3"
+A175,7e7a10c0655a46258e13e29e015f30f77a06bfe7ce85a4e872330f307b7a0125,Normalized excerpt matched,"Canada Gazette Part I vol. 153 no. 25, June 18 order, Phase III recitals and accommodation"
+A177,7e7a10c0655a46258e13e29e015f30f77a06bfe7ce85a4e872330f307b7a0125,Normalized excerpt matched,"Public interest recitals and operative paragraphs (a) and (b), significant effects and direction to issue"
+A180,e674575e342c264f649e8b345f73cc23a52420d7a8b50acac55b284f0423ed2a,Normalized excerpt matched,PDF p. 1
+A184,b7df9c9fedf8fe79e24745dad26bf1769ae3f4ffefe5de9cf3d3ccad66c92487,Normalized excerpt matched,PDF p. 27
+A185,b7df9c9fedf8fe79e24745dad26bf1769ae3f4ffefe5de9cf3d3ccad66c92487,Normalized excerpt matched,PDF p. 28
+A186,b7df9c9fedf8fe79e24745dad26bf1769ae3f4ffefe5de9cf3d3ccad66c92487,Normalized excerpt matched,PDF p. 46
+A187,b7df9c9fedf8fe79e24745dad26bf1769ae3f4ffefe5de9cf3d3ccad66c92487,Normalized excerpt matched,PDF p. 52
+A188,b7df9c9fedf8fe79e24745dad26bf1769ae3f4ffefe5de9cf3d3ccad66c92487,Normalized excerpt matched,PDF p. 78
+A189,b7df9c9fedf8fe79e24745dad26bf1769ae3f4ffefe5de9cf3d3ccad66c92487,Normalized excerpt matched,PDF p. 111
+A190,0b09876ab3fa9a6a0bf77bb002a473820cb5830c17ca395e4b6105d4f6da2814,Normalized excerpt matched,"Consolidation order and November 4 discontinuances including Upper Nicola, November 5 amendment"
+A191,0b09876ab3fa9a6a0bf77bb002a473820cb5830c17ca395e4b6105d4f6da2814,Normalized excerpt matched,November 4 discontinuances in consolidated docket and amended lead file
+A192,dea50976fae64a598480cbda84a6bf5cf94e615d499a6034c9c2913a3adb1fa9,Normalized excerpt matched,PDF p. 4
+A193,66aae7af21ef2c4c158f90cf735ddc95cb3876461d1f0b505d78ba544d594954,Normalized excerpt matched,PDF p. 3
+A194,939a2e74f1f59c530727e50bc595437487cbb9fcf13d94816e9502e05ab9b0d8,Normalized excerpt matched,PDF p. 1
+A195,937873f621d959d7af3a41fc0cb9965a877d824666dbee8fea1e7e97ba99f8d0,Normalized excerpt matched,PDF p. 2
+A196,e08481c0a9366f8e1cedf5f765a22e205f7a68de61bde8759b3af5afd9867368,Normalized excerpt matched,PDF p. 7
+A197,e08481c0a9366f8e1cedf5f765a22e205f7a68de61bde8759b3af5afd9867368,Normalized excerpt matched,PDF p. 7
+A198,108ab4b230e1b695d3ed7d3c774deb1468ebbf7dc1d6dcd1b753e174df6192eb,Normalized excerpt matched,PDF p. 15
+A201,6cabf4d044aafcdbf32f6b3991ccbf6580d0f9fb1dd69386006907da5d3f7603,Normalized excerpt matched,PDF p. 286
+A206,182482731488bfb45593096678394fda6ab4b3ca35a246dea8abf32ddff9adc3,Normalized excerpt matched,PDF p. 29
+A209,67a2ee4b730a7439dfa58e50baba9aaa4d3ae75f69148e3b5dfcc37a1ffd5dd7,Normalized excerpt matched,"Docket, March 10 and April 6–11, 2016, leave and notice of appeal"
+A210,67a2ee4b730a7439dfa58e50baba9aaa4d3ae75f69148e3b5dfcc37a1ffd5dd7,Normalized excerpt matched,"Docket, June 28, 2016, appellants’ factum"
+A211,6cabf4d044aafcdbf32f6b3991ccbf6580d0f9fb1dd69386006907da5d3f7603,Normalized excerpt matched,PDF p. 299
+A212,6cabf4d044aafcdbf32f6b3991ccbf6580d0f9fb1dd69386006907da5d3f7603,Normalized excerpt matched,PDF p. 311
+A213,6cabf4d044aafcdbf32f6b3991ccbf6580d0f9fb1dd69386006907da5d3f7603,Normalized excerpt matched,PDF p. 312
+A214,6cabf4d044aafcdbf32f6b3991ccbf6580d0f9fb1dd69386006907da5d3f7603,Normalized excerpt matched,PDF p. 314
+A215,67a2ee4b730a7439dfa58e50baba9aaa4d3ae75f69148e3b5dfcc37a1ffd5dd7,Normalized excerpt matched,"Docket, July 26, 2017, judgment on appeal and November 30, 2016 hearing date"
+A217,6cabf4d044aafcdbf32f6b3991ccbf6580d0f9fb1dd69386006907da5d3f7603,Normalized excerpt matched,PDF p. 311
+A221,6cabf4d044aafcdbf32f6b3991ccbf6580d0f9fb1dd69386006907da5d3f7603,Normalized excerpt matched,PDF p. 316
+A224,6cabf4d044aafcdbf32f6b3991ccbf6580d0f9fb1dd69386006907da5d3f7603,Normalized excerpt matched,PDF p. 328
+A225,47f0dc8d35d9f867bf11fb22faca16a01b7be81c556da4d352e57063f4f6d166,Normalized excerpt matched,PDF p. 122
+A229,7cfb6694fe16f58f9073d834fc67a965e9ed8b35bffa0fc59cbb173221684789,Normalized excerpt matched,"Docket, July 21, 2016, appellant’s factum and August 2 corrections"
+A230,6cabf4d044aafcdbf32f6b3991ccbf6580d0f9fb1dd69386006907da5d3f7603,Normalized excerpt matched,PDF p. 333
+A232,6cabf4d044aafcdbf32f6b3991ccbf6580d0f9fb1dd69386006907da5d3f7603,Normalized excerpt matched,PDF p. 339
+A233,6cabf4d044aafcdbf32f6b3991ccbf6580d0f9fb1dd69386006907da5d3f7603,Normalized excerpt matched,PDF p. 342
+A234,6cabf4d044aafcdbf32f6b3991ccbf6580d0f9fb1dd69386006907da5d3f7603,Normalized excerpt matched,PDF p. 344
+A235,7cfb6694fe16f58f9073d834fc67a965e9ed8b35bffa0fc59cbb173221684789,Normalized excerpt matched,"Docket, July 26, 2017, appeal disposition and November 30, 2016 hearing date"
+A245,12747a7a05a11c4147a7bb06c276aa12fcbc8ae6d50bc1ccbba416c124699627,Normalized excerpt matched,"Opening letter, joint venture, operator, scope and identifier"
+A255,182482731488bfb45593096678394fda6ab4b3ca35a246dea8abf32ddff9adc3,Normalized excerpt matched,PDF p. 32
+A261,d15fb360701384df94278b9b779b428fc7779bb05aa4f748dcea1c7a776dc887,Normalized excerpt matched,"General development of the business, Operational Developments, p. 10, Eastern Access"
+A306,8e398050a87b401b2cfce300e1e99ae2c1c0132ee83a0b79be58135aa270fde5,Normalized excerpt matched,PDF p. 3
+A318,d09621a7e1d548a4a42fd12e6cadbff03c813f8dc2b4e7af294681603f4085b1,Normalized excerpt matched,PDF p. 39
+A319,0300e83482be524b77cb66eb2447449ccb24d969a1c9c913b25ae2f24e10c93d,Normalized excerpt matched,PDF p. 3
+A320,0300e83482be524b77cb66eb2447449ccb24d969a1c9c913b25ae2f24e10c93d,Normalized excerpt matched,PDF p. 15
+A321,1cb40d08e87c1b4dbdbcb1ed2d116d8822d6e366819c256cec5514d708b37407,Normalized excerpt matched,PDF p. 552
+A322,1cb40d08e87c1b4dbdbcb1ed2d116d8822d6e366819c256cec5514d708b37407,Normalized excerpt matched,PDF p. 87
+A323,7e7a10c0655a46258e13e29e015f30f77a06bfe7ce85a4e872330f307b7a0125,Normalized excerpt matched,"Recital on the Indigenous Advisory and Monitoring Committee, Annex A and explanatory note on amended conditions 6, 91, 98, 100 and 124"
+A324,57e39d4031b6a1098086864ab51ec00881f99c0edfd4bc5c3e03a54b20a767d7,Normalized excerpt matched,PDF p. 42
+A328,5775d54f33403785207cf99ca90b05cf334657a8c7215232420be7e67bf7d2c2,Normalized excerpt matched,"Recommendation Report, May 19, 2016 and 157 conditions"
+A334,0b09876ab3fa9a6a0bf77bb002a473820cb5830c17ca395e4b6105d4f6da2814,Normalized excerpt matched,"Discontinuance filed in original lead file A-321-19, document 46"
+A337,7b8e78b278f3ab6f0f7f642c257b03bef9e90c0fde182376acb65d6ddc28dcb1,Normalized excerpt matched,PDF p. 328
+A338,7b8e78b278f3ab6f0f7f642c257b03bef9e90c0fde182376acb65d6ddc28dcb1,Normalized excerpt matched,PDF p. 328
+A339,b7df9c9fedf8fe79e24745dad26bf1769ae3f4ffefe5de9cf3d3ccad66c92487,Normalized excerpt matched,PDF p. 59
+A340,b7df9c9fedf8fe79e24745dad26bf1769ae3f4ffefe5de9cf3d3ccad66c92487,Normalized excerpt matched,PDF p. 111
+A341,66aae7af21ef2c4c158f90cf735ddc95cb3876461d1f0b505d78ba544d594954,Normalized excerpt matched,PDF p. 4
+A342,e08481c0a9366f8e1cedf5f765a22e205f7a68de61bde8759b3af5afd9867368,Normalized excerpt matched,PDF p. 7
+A343,1cb40d08e87c1b4dbdbcb1ed2d116d8822d6e366819c256cec5514d708b37407,Normalized excerpt matched,PDF p. 100
+A344,5775d54f33403785207cf99ca90b05cf334657a8c7215232420be7e67bf7d2c2,Normalized excerpt matched,"Federal Court of Appeal Decision, status and construction notification"
+A345,7e7a10c0655a46258e13e29e015f30f77a06bfe7ce85a4e872330f307b7a0125,Normalized excerpt matched,"Annex A, Condition 91, consultation and submission of the plan"
+A346,7e7a10c0655a46258e13e29e015f30f77a06bfe7ce85a4e872330f307b7a0125,Normalized excerpt matched,"Boards and committees, explanatory note on changes to Condition 98 and Condition 124"
+A347,8be4adbd9b404958dfe1c0aa7d75651169b3558928e972af62a0bfc9a17948b4,Normalized excerpt matched,"C362-7-2, filing and registry date"
+A348,7b8e78b278f3ab6f0f7f642c257b03bef9e90c0fde182376acb65d6ddc28dcb1,Normalized excerpt matched,PDF p. 327
+A350,e08481c0a9366f8e1cedf5f765a22e205f7a68de61bde8759b3af5afd9867368,Normalized excerpt matched,PDF p. 16
+A351,1cb40d08e87c1b4dbdbcb1ed2d116d8822d6e366819c256cec5514d708b37407,Normalized excerpt matched,PDF p. 552
+A356,0b09876ab3fa9a6a0bf77bb002a473820cb5830c17ca395e4b6105d4f6da2814,Normalized excerpt matched,"October 18 entry, applicant identified as SSN in filing on intervention"
+A357,b7df9c9fedf8fe79e24745dad26bf1769ae3f4ffefe5de9cf3d3ccad66c92487,Normalized excerpt matched,PDF p. 75
+A358,b7df9c9fedf8fe79e24745dad26bf1769ae3f4ffefe5de9cf3d3ccad66c92487,Normalized excerpt matched,PDF p. 83
+A360,c70be93e3c8b877898dcf062a47886d9e02383cc6fae972f7aeff17f835adf43,OCR excerpt matched,PDF p. 13
+A376,da3eab955391c7dd3a2a9304e6df66adfed19f5abc255f3f4bd72476e03659a5,Normalized excerpt matched,PDF p. 115
+A378,da3eab955391c7dd3a2a9304e6df66adfed19f5abc255f3f4bd72476e03659a5,Normalized excerpt matched,PDF p. 126
+A379,da3eab955391c7dd3a2a9304e6df66adfed19f5abc255f3f4bd72476e03659a5,Normalized excerpt matched,PDF p. 128
+A380,da3eab955391c7dd3a2a9304e6df66adfed19f5abc255f3f4bd72476e03659a5,Normalized excerpt matched,PDF p. 133
+A382,9e5d8de89a7c5f3cf00bd5a29e64587be841bc6c81efc39bca13621bae01c93a,Normalized excerpt matched,PDF p. 357
+A385,177af81798ce77531eadfb1475136ff076909de5eb34b00c7f2847b06f802e33,Normalized excerpt matched,"Style of cause, filing date and September 4 disposition"
+A386,1fe7a278d2cc1258109cb686c5a543ffb797ca0d7fd40d4d0bec9771bb5be810,Normalized excerpt matched,"Style of cause, filing date and September 4 disposition"
+A387,ee46c6626307fc3c839d3fe0944312e266e89c15c0aacd32d8435f28933f9dfc,Normalized excerpt matched,"Style of cause, filing date and September 4 disposition"
+A388,872d3effb8bcc9f99faebc781c5a299b35b283e552f6a1be13bcaa477174cc06,Normalized excerpt matched,"Style of cause, filing date and September 4 disposition"
+A389,14bad242b7ed6ce43f1278e11d43cc0a684c09f42e76e56e82719706345b9438,Normalized excerpt matched,"Style of cause, filing date and September 4 disposition"
+A390,00e33a46fd956f1bbd034b1fa56e685bbabda3392b8f9c456be3adda0d830b10,Normalized excerpt matched,"Style of cause, filing date and September 4 disposition"
+A391,81084ab8d73a9f6562c23a914cca25e52e9050221ee01ffedbf67779b1915d8c,Normalized excerpt matched,"Style of cause, filing date and September 4 disposition"
+A392,8285bb6f2d66b4d78d2d1e74d8e3da099c40732405ea68124d809be5ab29cbbf,Normalized excerpt matched,"Style of cause, filing date and September 4 disposition"
+A395,61cb279aa53f07408d5d6abb0c0779ec5210eea41c5bd4f1e7ebbf6d38707998,Normalized excerpt matched,"Style of cause, filing date and September 4 disposition"
+A397,aaab5505f1c67d89afc35414fbdb64c7d86912c843fb1e489b7dca0e6bb17b63,Normalized excerpt matched,"Style of cause, filing date and September 4 disposition"
+B005,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 9
+B009,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 31
+B011,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 32
+B012,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 33
+B013,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 33
+B014,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 33
+B015,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 33
+B016,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 33
+B017,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 33
+B018,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 33
+B019,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 36
+B020,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 37
+B021,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 316
+B022,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 317
+B023,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 316
+B024,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 602
+B025,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 609
+B026,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 647
+B027,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 648
+B028,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 648
+B029,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 648
+B030,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 38
+B041,3f264d4f32c04771d25ccc509fae0dcba75fecf475e5371baa38c72d150271e2,Normalized excerpt matched,"News release, paragraph following Joint Review Panel report"
+B044,d0effd7bbdef6e281735c81bce9ba0f51dece707eff327d057e2a60d2e93569d,Normalized excerpt matched,"Opening, second paragraph and list of hearing evidence"
+B046,020b323054a458a2df9457ef9b2fb4ac124b820cd24b0968d94d32deaabc2194,Normalized excerpt matched,"T-1270-21, recorded entry 122, result dated 12 February 2024"
+B048,020b323054a458a2df9457ef9b2fb4ac124b820cd24b0968d94d32deaabc2194,Normalized excerpt matched,"T-1270-21, recorded entry 130, corrections filed"
+B049,a360a4479d91187acf1431abcf5b3056f3eb71ab2ff2b4f0bc52de4173fb81de,Normalized excerpt matched,"T-1367-21, recorded entry 1, Piikani Nation"
+B050,b0b7eb58f4830e84e0857413328aed5d5793f2a67556a89276e5d1981318acc8,Normalized excerpt matched,"T-1369-21, recorded entry 1, Stoney Nakoda Nations"
+B052,9746278486b537a0d7965b9ce21fa9e4ceb1c0f6e5bbd30fb75fd3e0fa31983a,Normalized excerpt matched,"A-98-24, recorded entry 66, discontinuance"
+B055,bd3c942fcfe2b9daef70bbb22cb28657942b956b7c1201d3e44d2c741d4ea2ad,Normalized excerpt matched,"Northback’s Federal Court Proceedings, paragraph 1, account of 2024 FC 231"
+B056,aef1055ee275fbef2455a7b61c15e497356da965ac6d6a3d34c6ff142d5e690e,Normalized excerpt matched,PDF p. 5
+B057,aef1055ee275fbef2455a7b61c15e497356da965ac6d6a3d34c6ff142d5e690e,Normalized excerpt matched,PDF p. 5
+B061,aef1055ee275fbef2455a7b61c15e497356da965ac6d6a3d34c6ff142d5e690e,Normalized excerpt matched,PDF p. 8
+B062,aef1055ee275fbef2455a7b61c15e497356da965ac6d6a3d34c6ff142d5e690e,Normalized excerpt matched,PDF p. 8
+B064,aef1055ee275fbef2455a7b61c15e497356da965ac6d6a3d34c6ff142d5e690e,Normalized excerpt matched,PDF p. 9
+B066,aef1055ee275fbef2455a7b61c15e497356da965ac6d6a3d34c6ff142d5e690e,Normalized excerpt matched,PDF p. 13
+B067,aef1055ee275fbef2455a7b61c15e497356da965ac6d6a3d34c6ff142d5e690e,Normalized excerpt matched,PDF p. 15
+B068,aef1055ee275fbef2455a7b61c15e497356da965ac6d6a3d34c6ff142d5e690e,Normalized excerpt matched,PDF p. 16
+B069,aef1055ee275fbef2455a7b61c15e497356da965ac6d6a3d34c6ff142d5e690e,Normalized excerpt matched,PDF p. 16
+B070,aef1055ee275fbef2455a7b61c15e497356da965ac6d6a3d34c6ff142d5e690e,Normalized excerpt matched,PDF p. 16
+B071,aef1055ee275fbef2455a7b61c15e497356da965ac6d6a3d34c6ff142d5e690e,Normalized excerpt matched,PDF p. 51
+B072,aef1055ee275fbef2455a7b61c15e497356da965ac6d6a3d34c6ff142d5e690e,Normalized excerpt matched,PDF p. 51
+B073,aef1055ee275fbef2455a7b61c15e497356da965ac6d6a3d34c6ff142d5e690e,Normalized excerpt matched,PDF p. 18
+B074,aef1055ee275fbef2455a7b61c15e497356da965ac6d6a3d34c6ff142d5e690e,Normalized excerpt matched,PDF p. 35
+B079,b4a60fe4b94ec03d23390495e23c816c96c1346ae4fe5a3ca13f463bcf32d787,Normalized excerpt matched,PDF p. 1
+B081,19cc3803afb83101a6e94bfdab1cf4e8e7f2573893c6fd3b61fe146058f315e7,Normalized excerpt matched,PDF p. 1
+B085,cf75fc1b46a562dfd2fa2d450b3e38bb3225657f676c2fab5b5ae03e4efc6228,Normalized excerpt matched,PDF p. 1
+B086,5e53cfa5bb87a8ad3b097647611ebc0e4c913ee574bc9ce07ab0efdf40a32591,Normalized excerpt matched,PDF p. 1
+B087,5e53cfa5bb87a8ad3b097647611ebc0e4c913ee574bc9ce07ab0efdf40a32591,Normalized excerpt matched,PDF p. 1
+B088,194fbb907576f0593090ae257e3c38c33cd3517ed5eb5252642367f76ccf8efa,Normalized excerpt matched,PDF p. 2
+B089,194fbb907576f0593090ae257e3c38c33cd3517ed5eb5252642367f76ccf8efa,Normalized excerpt matched,PDF p. 2
+B090,5b6895fa144f7bfb53f47305c5559a7a3649842afaff5dfb922f0af11680b03b,Normalized excerpt matched,PDF p. 5
+B091,2e20a0ec808b46bb3154086bcd2b3bdb7bedbf4dc45d483b1085649664ea3972,Normalized excerpt matched,PDF p. 5
+B092,28f4291149fa0ae098e8ac43e335c94ba5cfef2c502ac474e15ae0962dc29889,Normalized excerpt matched,PDF p. 6
+B101,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 569
+B102,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 66
+B103,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 66
+B104,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 66
+B105,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 66
+B107,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 62
+B108,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 570
+B124,8b47bfdf7f0a04ed7fb8da1e842fecce154246c785e14fcf84e3140b7493e805,Normalized excerpt matched,PDF p. 3
+B125,8b47bfdf7f0a04ed7fb8da1e842fecce154246c785e14fcf84e3140b7493e805,Normalized excerpt matched,PDF p. 2
+B141,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 50
+B145,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 228
+B146,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 229
+B147,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 229
+B151,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 327
+B152,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 430
+B153,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 430
+B156,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 80
+B157,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 335
+B158,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 11
+B159,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 11
+B162,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 13
+B163,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 13
+B164,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 291
+B165,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 247
+B167,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 254
+B170,d425a3b04d4a4c85e26ffadee66bec07a1952d0917ddd977143f24df5ceffd35,Normalized excerpt matched,PDF p. 1
+B171,87fb92c93162b9466adee3256817d7aa9ee785c34fa69b09b1fe39c1cfabab71,Normalized excerpt matched,PDF p. 52
+B172,87fb92c93162b9466adee3256817d7aa9ee785c34fa69b09b1fe39c1cfabab71,Normalized excerpt matched,PDF p. 53
+B173,87fb92c93162b9466adee3256817d7aa9ee785c34fa69b09b1fe39c1cfabab71,Normalized excerpt matched,PDF p. 59
+B174,87fb92c93162b9466adee3256817d7aa9ee785c34fa69b09b1fe39c1cfabab71,Normalized excerpt matched,PDF p. 60
+B175,87fb92c93162b9466adee3256817d7aa9ee785c34fa69b09b1fe39c1cfabab71,Normalized excerpt matched,PDF p. 61
+B179,7401e377b0a1a6162f7a3743fd80dbd02eb84a035441cd710e45fb552918caf3,Normalized excerpt matched,PDF p. 16
+B181,19e99d402a13d6cec747ce924218fa578bb52ec1c0aa3829d0aa4c461f2a172d,Normalized excerpt matched,PDF p. 1
+B186,5af36437b95b1cfd2677923b6b9f4bb3f8f5675f44158995f78ae8e81dcc25f5,Normalized excerpt matched,PDF p. 1
+B187,5af36437b95b1cfd2677923b6b9f4bb3f8f5675f44158995f78ae8e81dcc25f5,Normalized excerpt matched,PDF p. 1
+B188,5af36437b95b1cfd2677923b6b9f4bb3f8f5675f44158995f78ae8e81dcc25f5,Normalized excerpt matched,PDF p. 2
+B189,5af36437b95b1cfd2677923b6b9f4bb3f8f5675f44158995f78ae8e81dcc25f5,Normalized excerpt matched,PDF p. 2
+B190,5af36437b95b1cfd2677923b6b9f4bb3f8f5675f44158995f78ae8e81dcc25f5,Normalized excerpt matched,PDF p. 2
+B191,5af36437b95b1cfd2677923b6b9f4bb3f8f5675f44158995f78ae8e81dcc25f5,Normalized excerpt matched,PDF p. 2
+B193,840f8219c3c9cde99eb78bc61f545776ad9ee305d45ce9b82f44e09872d63d08,Normalized excerpt matched,Statement on further consideration
+B195,d06d10a55ec2783ef03f6e591b5d38f29e0c0d77ef6fbda64aeb520a2e01a9e8,Normalized excerpt matched,PDF p. 2
+B196,d06d10a55ec2783ef03f6e591b5d38f29e0c0d77ef6fbda64aeb520a2e01a9e8,Normalized excerpt matched,PDF p. 2
+B197,d06d10a55ec2783ef03f6e591b5d38f29e0c0d77ef6fbda64aeb520a2e01a9e8,Normalized excerpt matched,PDF p. 2
+B198,d06d10a55ec2783ef03f6e591b5d38f29e0c0d77ef6fbda64aeb520a2e01a9e8,Normalized excerpt matched,PDF p. 3
+B212,5aa5fea57c222d4d94ab7a7fea562997987dc9d3d92777ecf3c7088ba35a7f07,Normalized excerpt matched,PDF p. 24
+B213,5aa5fea57c222d4d94ab7a7fea562997987dc9d3d92777ecf3c7088ba35a7f07,Normalized excerpt matched,PDF p. 24
+B214,0f572e001d725ab5480e71caa4f96926c3427643acbb4602cad9e981eb3781b9,Normalized excerpt matched,PDF p. 2
+B215,63760df0d7bc2aa4249e2a0c3d79d777d17d0d54b3e3a1e43ad2f674f21a88ad,Normalized excerpt matched,PDF p. 5
+B216,ed888c6f4a05304b6718537be24fa4a4aeead76468ff16e14d744cbf0686949b,Normalized excerpt matched,PDF p. 3
+B217,552c009e7abfe98f2554390cc1c4fd9eefe8674c176578a3d3cb44842a427e4a,Normalized excerpt matched,PDF p. 1
+B218,0b20e8b1d93b6771ca9b85deab9feaa0cbf9c531adab06c685fe4875623d880d,OCR excerpt matched,PDF p. 1
+B219,c1e3d898af9d9df048f34ee91eeb3b35e392689b014e65fd023ea89f450ed1b0,OCR excerpt matched,PDF p. 4
+B222,1828392d68891e7f53c1d9577386f4ed565d4e7c627e621428850f177898c534,OCR excerpt matched,PDF p. 1
+B223,cf0129e8abe34072a0ccf05c5b3ca29107bdca39a2a5a79ace815f9f80ead3fe,Normalized excerpt matched,PDF p. 1
+B224,7a2ee01e6fe07129f84844a2140189b3c8ff6bbb3a24f3ee0d683b28192f458d,Normalized excerpt matched,PDF p. 1
+B225,b24c8b36760b15fdf635c13bf1a142c7a8939b041b9288e9b3cccc4ac9eae734,Normalized excerpt matched,PDF p. 2
+B226,1351476e7975bbd123af58373d814cef2d0808a6c32b3162637a12829ce94263,Normalized excerpt matched,PDF p. 2
+B227,1351476e7975bbd123af58373d814cef2d0808a6c32b3162637a12829ce94263,Normalized excerpt matched,PDF p. 15
+B228,1351476e7975bbd123af58373d814cef2d0808a6c32b3162637a12829ce94263,Normalized excerpt matched,PDF p. 15
+B229,1351476e7975bbd123af58373d814cef2d0808a6c32b3162637a12829ce94263,Normalized excerpt matched,PDF p. 17
+B230,1351476e7975bbd123af58373d814cef2d0808a6c32b3162637a12829ce94263,Normalized excerpt matched,PDF p. 17
+B231,b4ddf6cfd3a538aa220cd426425816c63a1b444cd7d84429fab095b9044cc841,Normalized excerpt matched,PDF p. 1
+B232,b4ddf6cfd3a538aa220cd426425816c63a1b444cd7d84429fab095b9044cc841,Normalized excerpt matched,PDF p. 5
+B233,319c990a4ef1a157f41998a84e625cc1d205913923fce83b81a283c732a468e6,Normalized excerpt matched,PDF p. 1
+B234,319c990a4ef1a157f41998a84e625cc1d205913923fce83b81a283c732a468e6,Normalized excerpt matched,PDF p. 3
+B235,18fc6682d469698f25d487359cb6bd1b1c649b11f39fe258d29774652bb7ac9d,Normalized excerpt matched,Opening response
+B236,18fc6682d469698f25d487359cb6bd1b1c649b11f39fe258d29774652bb7ac9d,Normalized excerpt matched,Continuing operations
+B237,daf94045d907273283226110928b31bb47febfff1f1d443af1285945daa45d5b,Normalized excerpt matched,Response to the minister’s decision on separate proposal
+B238,9c6caf6bde7c06f1474c9f4ed288e2f132b122ef82cb3cf7838d6b1dbe69a09e,Normalized excerpt matched,"Inuit employment, contemporaneous estimate"
+B239,9c6caf6bde7c06f1474c9f4ed288e2f132b122ef82cb3cf7838d6b1dbe69a09e,Normalized excerpt matched,Response to restructuring
+B266,7ca3ac3026271b7efc066ba9c2caaa6455b0ec38a9d98c961bb439ae90d36aeb,Normalized excerpt matched,PDF p. 23
+B267,7ca3ac3026271b7efc066ba9c2caaa6455b0ec38a9d98c961bb439ae90d36aeb,Normalized excerpt matched,PDF p. 23
+B269,7ca3ac3026271b7efc066ba9c2caaa6455b0ec38a9d98c961bb439ae90d36aeb,Normalized excerpt matched,PDF p. 25
+B270,7ca3ac3026271b7efc066ba9c2caaa6455b0ec38a9d98c961bb439ae90d36aeb,Normalized excerpt matched,PDF p. 25
+B279,7ca3ac3026271b7efc066ba9c2caaa6455b0ec38a9d98c961bb439ae90d36aeb,Normalized excerpt matched,PDF p. 30
+B286,5ad3f5d90a3d67bca90eaf189a899f80d5f9eb49ec28012f8652aeba6594a8cf,Normalized excerpt matched,PDF p. 173
+B287,5ad3f5d90a3d67bca90eaf189a899f80d5f9eb49ec28012f8652aeba6594a8cf,Normalized excerpt matched,PDF p. 173
+B288,5ad3f5d90a3d67bca90eaf189a899f80d5f9eb49ec28012f8652aeba6594a8cf,Normalized excerpt matched,PDF p. 173
+B289,5ad3f5d90a3d67bca90eaf189a899f80d5f9eb49ec28012f8652aeba6594a8cf,Normalized excerpt matched,PDF p. 157
+B290,5ad3f5d90a3d67bca90eaf189a899f80d5f9eb49ec28012f8652aeba6594a8cf,Normalized excerpt matched,PDF p. 157
+B291,5ad3f5d90a3d67bca90eaf189a899f80d5f9eb49ec28012f8652aeba6594a8cf,Normalized excerpt matched,PDF p. 158
+B292,5ad3f5d90a3d67bca90eaf189a899f80d5f9eb49ec28012f8652aeba6594a8cf,Normalized excerpt matched,PDF p. 158
+B293,b0452fb995ee139ec4c4bb6a6602b89721fbc6ac936ee1a40307a651ecf8016b,Normalized excerpt matched,PDF p. 1
+B294,b0452fb995ee139ec4c4bb6a6602b89721fbc6ac936ee1a40307a651ecf8016b,Normalized excerpt matched,PDF p. 16
+B295,da9bdceb0b6b473fb716513690d201b81f2771a2a8f19c4bfa1c78391d114f51,Normalized excerpt matched,PDF p. 1
+B296,da9bdceb0b6b473fb716513690d201b81f2771a2a8f19c4bfa1c78391d114f51,Normalized excerpt matched,PDF p. 2
+B300,0de39871af18c80ba29866c62c14aedf5062f3cc6c7fa8edd166b31adb76d270,Normalized excerpt matched,PDF p. 1
+B301,0de39871af18c80ba29866c62c14aedf5062f3cc6c7fa8edd166b31adb76d270,Normalized excerpt matched,PDF p. 1
+B305,d4d707ed451ef3152b02d67c61fb3ca13f0a738e5bec70a395b79a496447e7ec,Normalized excerpt matched,PDF p. 1
+B306,d4d707ed451ef3152b02d67c61fb3ca13f0a738e5bec70a395b79a496447e7ec,OCR excerpt matched,PDF p. 5
+B307,d4d707ed451ef3152b02d67c61fb3ca13f0a738e5bec70a395b79a496447e7ec,OCR excerpt matched,PDF p. 7
+B308,d30c4ea34626dd18064f77c010cd4b28d0501e05332eb877df79da178fba6f4f,Normalized excerpt matched,"Proposal, second paragraph"
+B325,b82754d23ef37cf29a36dad6eb470432d9788c00c9c728c5f674b86aaea950f5,Normalized excerpt matched,PDF p. 5
+B328,b82754d23ef37cf29a36dad6eb470432d9788c00c9c728c5f674b86aaea950f5,Normalized excerpt matched,PDF p. 5
+B348,c83bb656ef9129fe1999d6af357c54db56c6aa5d40dce076060e0901bfde2301,Normalized excerpt matched,PDF p. 43
+B349,c83bb656ef9129fe1999d6af357c54db56c6aa5d40dce076060e0901bfde2301,Normalized excerpt matched,PDF p. 43
+B365,c83bb656ef9129fe1999d6af357c54db56c6aa5d40dce076060e0901bfde2301,Normalized excerpt matched,PDF p. 14
+B367,c83bb656ef9129fe1999d6af357c54db56c6aa5d40dce076060e0901bfde2301,Normalized excerpt matched,PDF p. 14
+B368,c83bb656ef9129fe1999d6af357c54db56c6aa5d40dce076060e0901bfde2301,Normalized excerpt matched,PDF p. 14
+B369,c83bb656ef9129fe1999d6af357c54db56c6aa5d40dce076060e0901bfde2301,Normalized excerpt matched,PDF p. 14
+B371,c83bb656ef9129fe1999d6af357c54db56c6aa5d40dce076060e0901bfde2301,Normalized excerpt matched,PDF p. 14
+B373,c83bb656ef9129fe1999d6af357c54db56c6aa5d40dce076060e0901bfde2301,Normalized excerpt matched,PDF p. 315
+B374,c83bb656ef9129fe1999d6af357c54db56c6aa5d40dce076060e0901bfde2301,Normalized excerpt matched,PDF p. 315
+B387,13d6d55d0daeaed3e588c2fb4fd8e5b403ca4b6d9a04b6964cc88bb2e8da603c,Normalized excerpt matched,PDF p. 17
+B403,13d6d55d0daeaed3e588c2fb4fd8e5b403ca4b6d9a04b6964cc88bb2e8da603c,Normalized excerpt matched,PDF p. 172
+B438,25af9bc17c8fa444df19780bcf3fd9fb422e7aaa57fd02e43e63cc1cfbe02eea,Normalized excerpt matched,"Para. 150, lost opportunity"
+B457,17840dc4744623102c61e73829a946be0a37828ad98010b34f501bde28cb96c3,Normalized excerpt matched,Mine operations following financing
+B462,87fb92c93162b9466adee3256817d7aa9ee785c34fa69b09b1fe39c1cfabab71,Normalized excerpt matched,PDF p. 35
+B463,87fb92c93162b9466adee3256817d7aa9ee785c34fa69b09b1fe39c1cfabab71,Normalized excerpt matched,PDF p. 42
+B465,87fb92c93162b9466adee3256817d7aa9ee785c34fa69b09b1fe39c1cfabab71,Normalized excerpt matched,PDF p. 51
+B466,87fb92c93162b9466adee3256817d7aa9ee785c34fa69b09b1fe39c1cfabab71,Normalized excerpt matched,PDF p. 52
+B467,87fb92c93162b9466adee3256817d7aa9ee785c34fa69b09b1fe39c1cfabab71,Normalized excerpt matched,PDF p. 52
+B470,87fb92c93162b9466adee3256817d7aa9ee785c34fa69b09b1fe39c1cfabab71,Normalized excerpt matched,PDF p. 51
+B471,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 77
+B472,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 330
+B473,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 163
+B477,1f2e5225f09e0acf233eb54233bd1a122edb9cc8d9d8d05b1d9a45bbf8bef806,Normalized excerpt matched,PDF p. 4
+B479,cf8dd8cc8d3125ed841d328af70d1dbe8a6b3ab71cadc60ac7ab5804448c9260,Normalized excerpt matched,PDF p. 14
+B480,ca6130ca3b9410973d84587fa8b91928dc6d8764fb033fa8bc021f8c33567c59,Normalized excerpt matched,PDF p. 3
+B504,3c959e7d0d5728cdc829c077f2695f5fc9ef36d4ea79b6120adbde58b20a2ac3,Normalized excerpt matched,PDF p. 330
+B505,d06d10a55ec2783ef03f6e591b5d38f29e0c0d77ef6fbda64aeb520a2e01a9e8,Normalized excerpt matched,PDF p. 3
+B507,87fb92c93162b9466adee3256817d7aa9ee785c34fa69b09b1fe39c1cfabab71,Normalized excerpt matched,PDF p. 52
+B508,87fb92c93162b9466adee3256817d7aa9ee785c34fa69b09b1fe39c1cfabab71,Normalized excerpt matched,PDF p. 53
+B509,d06d10a55ec2783ef03f6e591b5d38f29e0c0d77ef6fbda64aeb520a2e01a9e8,Normalized excerpt matched,PDF p. 1
+B511,d30c4ea34626dd18064f77c010cd4b28d0501e05332eb877df79da178fba6f4f,Normalized excerpt matched,"Findings, magnitude"
+B512,d30c4ea34626dd18064f77c010cd4b28d0501e05332eb877df79da178fba6f4f,Normalized excerpt matched,"Conclusions, neighbouring community"
+B513,d30c4ea34626dd18064f77c010cd4b28d0501e05332eb877df79da178fba6f4f,Normalized excerpt matched,"Findings, effects assessed"
+B514,d30c4ea34626dd18064f77c010cd4b28d0501e05332eb877df79da178fba6f4f,Normalized excerpt matched,"Findings, risk"
+B515,bc43f3f92bd881ca577e65abdff70b77182767856ae90943b57970f18c755f78,Normalized excerpt matched,"Assessment results, SSN"
+B517,bc43f3f92bd881ca577e65abdff70b77182767856ae90943b57970f18c755f78,Normalized excerpt matched,"Responsible authorities, next step"
+B518,bc43f3f92bd881ca577e65abdff70b77182767856ae90943b57970f18c755f78,Normalized excerpt matched,"Lead, significance"
+B520,b1fb21030c9b9ce9cf210b34dde933bf903a5bf34dc5dfd0b0e054a6d10976de,Normalized excerpt matched,"Announcement, rejection"
+B532,7ca3ac3026271b7efc066ba9c2caaa6455b0ec38a9d98c961bb439ae90d36aeb,Normalized excerpt matched,PDF p. 25
+B533,7ca3ac3026271b7efc066ba9c2caaa6455b0ec38a9d98c961bb439ae90d36aeb,Normalized excerpt matched,PDF p. 25
+B534,7ca3ac3026271b7efc066ba9c2caaa6455b0ec38a9d98c961bb439ae90d36aeb,Normalized excerpt matched,PDF p. 23
+B535,5ad3f5d90a3d67bca90eaf189a899f80d5f9eb49ec28012f8652aeba6594a8cf,Normalized excerpt matched,PDF p. 157
+B536,5ad3f5d90a3d67bca90eaf189a899f80d5f9eb49ec28012f8652aeba6594a8cf,Normalized excerpt matched,PDF p. 173
+B537,bc43f3f92bd881ca577e65abdff70b77182767856ae90943b57970f18c755f78,Normalized excerpt matched,"Assessment results, author"
+B539,a5bd17f961f00011032657663c51d8e89367cd7541dc16752cbf26f83d3730e9,Normalized excerpt matched,PDF p. 1
+B543,95ecf36d4cb5749bd0c482aa985df2941d7a6a24cf28dfd384005343455c2e28,Normalized excerpt matched,PDF p. 36
+B544,95ecf36d4cb5749bd0c482aa985df2941d7a6a24cf28dfd384005343455c2e28,Normalized excerpt matched,PDF p. 50
+B545,95ecf36d4cb5749bd0c482aa985df2941d7a6a24cf28dfd384005343455c2e28,Normalized excerpt matched,PDF p. 51
+B556,dcd40e2b21700c09844dc5ddf8bff7a2d16612e8b9c9067b04e5a47a0504bee0,OCR excerpt matched,PDF p. 1
+B557,dcd40e2b21700c09844dc5ddf8bff7a2d16612e8b9c9067b04e5a47a0504bee0,OCR excerpt matched,PDF p. 1
+B558,dcd40e2b21700c09844dc5ddf8bff7a2d16612e8b9c9067b04e5a47a0504bee0,OCR excerpt matched,PDF p. 1
+B560,8f5f7f294171f2b446bc627a521459d1026ef5a879348ee8c9fe389250061e72,Normalized excerpt matched,PDF p. 6
+B570,8b1f1d50b6acefc2f6b34c324c746682b47130731468d152e792a5cce7a87993,Normalized excerpt matched,PDF p. 1
+B572,f1c89f925189df70ce5f431a25aec77568689808c668c80fdc98184d3dddf7aa,Normalized excerpt matched,PDF p. 1
+B573,f1c89f925189df70ce5f431a25aec77568689808c668c80fdc98184d3dddf7aa,Normalized excerpt matched,PDF p. 1
+B574,f1c89f925189df70ce5f431a25aec77568689808c668c80fdc98184d3dddf7aa,Normalized excerpt matched,PDF p. 2
+B577,f1c89f925189df70ce5f431a25aec77568689808c668c80fdc98184d3dddf7aa,Normalized excerpt matched,PDF p. 3
+B578,de928f1f031755b233560a337929280e5be27390c3dcf260476223e349371dca,OCR excerpt matched,PDF p. 1
+B584,9db7340cf8a37e27ed8a7af258e4853e6df8ec40506c1fc221cc3f1aff2caf95,Normalized excerpt matched,"Recent documents, date in Makita letter filename"
+B602,c83bb656ef9129fe1999d6af357c54db56c6aa5d40dce076060e0901bfde2301,Normalized excerpt matched,PDF p. 42
+B621,4ee4f7f0e9d139e51c022eaf2a34b656a1e4804b89d7167d5819a0f6e81ad9ac,Normalized excerpt matched,PDF p. 6
+B628,2136daa2483d6cd49f44ee6d44f79f6eef178a92fd5a076f892d081adf0ef62e,Normalized excerpt matched,PDF p. 1
+B629,d49f0a0a41e0b4b376d11c044214bfc976c4cd38425f229c960beb817d443a2e,Normalized excerpt matched,PDF p. 1
+B631,dd260db0cdce8d24afd776004dfa3bdd71e313062059b5018f6dc0a967adeeef,Normalized excerpt matched,PDF p. 1
+B632,dd260db0cdce8d24afd776004dfa3bdd71e313062059b5018f6dc0a967adeeef,Normalized excerpt matched,PDF p. 1
+B633,960ab3be1a3b56b8474a35173f023272b898dee613291b3b91aaafbec449c8b9,Normalized excerpt matched,PDF p. 5
+B634,df7062ebc1fb5e7cd072fc2808c44d3c090cc9f1a552cd24c80c7f7594b0cd70,Normalized excerpt matched,PDF p. 1
+B635,c52bd5d0a110af98b885e9fa1a01e9ab36fb0e24b3b6bc22dbf137d66bd3d1da,Normalized excerpt matched,PDF p. 8
+B636,c52bd5d0a110af98b885e9fa1a01e9ab36fb0e24b3b6bc22dbf137d66bd3d1da,Normalized excerpt matched,PDF p. 70
+B637,287c3a3b119dba6147430ce29e323d3d78f5e5b942f91689351d82712d78748a,Normalized excerpt matched,PDF p. 1
+B690,828dd893aee8a634de3e2026bd7c802284b167bbfbf3cee37cb2c6b011a4dd4d,Normalized excerpt matched,PDF p. 10
+B691,828dd893aee8a634de3e2026bd7c802284b167bbfbf3cee37cb2c6b011a4dd4d,Normalized excerpt matched,PDF p. 10
+B693,828dd893aee8a634de3e2026bd7c802284b167bbfbf3cee37cb2c6b011a4dd4d,Normalized excerpt matched,PDF p. 10
+B694,828dd893aee8a634de3e2026bd7c802284b167bbfbf3cee37cb2c6b011a4dd4d,Normalized excerpt matched,PDF p. 9
+B695,72f3501ffc378e3ee85939ebf7bf6ef55b72069b5578c59b4b2faa16682f07fb,OCR excerpt matched,PDF p. 1
+B696,72f3501ffc378e3ee85939ebf7bf6ef55b72069b5578c59b4b2faa16682f07fb,OCR excerpt matched,PDF p. 1
+B697,c3ff92dd6e7ac339c10699f8e3230f68f3726d2ea9ae688940f59f3a4c846776,Normalized excerpt matched,PDF p. 1
+B698,c3ff92dd6e7ac339c10699f8e3230f68f3726d2ea9ae688940f59f3a4c846776,Normalized excerpt matched,PDF p. 1
+B699,9281aa12041181ed72bba5444ce053ee07fd9c756136af07917f6dae86ccfe3b,Normalized excerpt matched,PDF p. 1
+B700,9281aa12041181ed72bba5444ce053ee07fd9c756136af07917f6dae86ccfe3b,Normalized excerpt matched,PDF p. 1
+B701,8bcd64ad97af0f6437bab94a08ea6b439661ec95dadc086e290489ea7dcbd7a3,Normalized excerpt matched,PDF p. 1
+B702,cf1850408b7e68c52e642ae31a67505f4ef6e70c203036018aa62d90dbbb6934,OCR excerpt matched,PDF p. 1
+B703,cf1850408b7e68c52e642ae31a67505f4ef6e70c203036018aa62d90dbbb6934,OCR excerpt matched,PDF p. 1
+B707,585f7b0a8fb5bdee76f8c1f0f5989babe17e6868ccf3cdd1fe71efc74fbf3f4f,Normalized excerpt matched,PDF p. 1
+B714,9d6a32057a6d8c90255f47a382fc2871f5d248a7780d4bc043163e0c86129d9e,Normalized excerpt matched,PDF p. 3
+B715,9d6a32057a6d8c90255f47a382fc2871f5d248a7780d4bc043163e0c86129d9e,Normalized excerpt matched,PDF p. 3
+B716,9d6a32057a6d8c90255f47a382fc2871f5d248a7780d4bc043163e0c86129d9e,Normalized excerpt matched,PDF p. 3
+B718,9d6a32057a6d8c90255f47a382fc2871f5d248a7780d4bc043163e0c86129d9e,Normalized excerpt matched,PDF p. 3
+B719,9d6a32057a6d8c90255f47a382fc2871f5d248a7780d4bc043163e0c86129d9e,Normalized excerpt matched,PDF p. 3
+B720,a6cd48ced538517ee1c0517f9547be5c743c5f3ccc8aca63619fc5271cf36c18,Normalized excerpt matched,PDF p. 1
+B726,a6cd48ced538517ee1c0517f9547be5c743c5f3ccc8aca63619fc5271cf36c18,Normalized excerpt matched,PDF p. 3
+B727,a6cd48ced538517ee1c0517f9547be5c743c5f3ccc8aca63619fc5271cf36c18,Normalized excerpt matched,PDF p. 4
+B728,a6cd48ced538517ee1c0517f9547be5c743c5f3ccc8aca63619fc5271cf36c18,Normalized excerpt matched,PDF p. 4
+B729,a6cd48ced538517ee1c0517f9547be5c743c5f3ccc8aca63619fc5271cf36c18,Normalized excerpt matched,PDF p. 4
+B736,a0bd7903f0e5b24dff087ad948a6f4836cb77e8894f9cacde7d3b6bf61289376,Normalized excerpt matched,PDF p. 1
+B737,a0bd7903f0e5b24dff087ad948a6f4836cb77e8894f9cacde7d3b6bf61289376,Normalized excerpt matched,PDF p. 1
+B738,a0bd7903f0e5b24dff087ad948a6f4836cb77e8894f9cacde7d3b6bf61289376,Normalized excerpt matched,PDF p. 1
+B741,59059f8374a91dfbc61537079eab9baedf2149f6ce8034af79e00d4198092892,Normalized excerpt matched,"First paragraph, Chief Gold Commissioner"
+B742,59059f8374a91dfbc61537079eab9baedf2149f6ce8034af79e00d4198092892,Normalized excerpt matched,"Second and third paragraphs, objection reiterated May 2019"
+B743,59059f8374a91dfbc61537079eab9baedf2149f6ce8034af79e00d4198092892,Normalized excerpt matched,Paragraph on statutory approvals
+B747,e7d594a67a21864253d94f7d84fcd70ba426da2d6018c6167c2cdaa71a0ff2ec,Normalized excerpt matched,"Decision summary, lease and underlying rights"
+B786,c2dd179a98a4abcecdaf84c8d8a1ab35f92237dda31de4fa011c5be0d68eb354,Normalized excerpt matched,Use of proceeds
+B792,9d6a32057a6d8c90255f47a382fc2871f5d248a7780d4bc043163e0c86129d9e,Normalized excerpt matched,PDF p. 3
+B800,a6cd48ced538517ee1c0517f9547be5c743c5f3ccc8aca63619fc5271cf36c18,Normalized excerpt matched,PDF p. 3
+B809,a6cd48ced538517ee1c0517f9547be5c743c5f3ccc8aca63619fc5271cf36c18,Normalized excerpt matched,PDF p. 3
+B811,828dd893aee8a634de3e2026bd7c802284b167bbfbf3cee37cb2c6b011a4dd4d,Normalized excerpt matched,PDF p. 10
+B813,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 38
+C007,73c394d718343ea3ddc5b7bb0e4d9aa4fee92ca6ebc4fba981a26f448eaf941a,Normalized excerpt matched,PDF p. 3
+C008,40ad844f6fccbb95d57175297e02c9d36dd61514e2ab747ca700cd66b2478599,Normalized excerpt matched,PDF p. 4
+C011,c11f595146d9a532dca8ec8b8f0113980ba35ccf54ccbdce0ac0da6cfc56dd94,Normalized excerpt matched,PDF p. 39
+C012,c11f595146d9a532dca8ec8b8f0113980ba35ccf54ccbdce0ac0da6cfc56dd94,Normalized excerpt matched,PDF p. 48
+C014,55a701a8ce1968ef72a350ebd88fb25624c442b85692f82f73b9c825e24358d9,Normalized excerpt matched,PDF p. 321
+C015,658305f8eadcccff8cdcf40f57b36b0b54110edef2f0ca71cf14f6faba96d055,Normalized excerpt matched,PDF p. 1
+C016,658305f8eadcccff8cdcf40f57b36b0b54110edef2f0ca71cf14f6faba96d055,Normalized excerpt matched,PDF p. 1
+C017,8f47102d429554c12eb73768e8c2bb3fd6db325f99968e85193d7392591fe1c3,Normalized excerpt matched,PDF p. 23
+C019,8f47102d429554c12eb73768e8c2bb3fd6db325f99968e85193d7392591fe1c3,Normalized excerpt matched,PDF p. 5
+C024,6e7fbbd168ddaa4a485b1ce33d32d7cb449de5933b811209d8b1f50ea2ef36e1,Normalized excerpt matched,PDF p. 3
+C025,6e7fbbd168ddaa4a485b1ce33d32d7cb449de5933b811209d8b1f50ea2ef36e1,Normalized excerpt matched,PDF p. 3
+C027,a07d3a59ebd59435053824e37c1205c5f77c29ea3821c921572d85ff70371a65,Normalized excerpt matched,PDF p. 224
+C028,34117adb81f0697bf607c671cdb887450801d03aaec123ac58611847330fd56f,Normalized excerpt matched,PDF p. 229
+C029,0568f72f0a97fd3575d78aaa6c92cdbb23c39b7962ebeedfc1930ecfcd5ee3ad,Normalized excerpt matched,"News release, opening and paragraphs after date, CEAA 2012 referral and ministerial statement"
+C031,199ddea588ae91f4e2e4ba290ec8011482527bff78a962a69a6860cf6fb51830,Normalized excerpt matched,"Communiqué de presse, premier paragraphe daté, effets environnementaux"
+C101,d61c1f24b3282be53c755a99aa4da7ed5db806ff549c776189efe48de45907a4,Normalized excerpt matched,"Second paragraph, commitment following discussions with Pictou Landing First Nation"
+C102,ecd196472682fcdf026007f4ec56681e4a2a0f68f3ff69d2867d7cd64eec9c36,Normalized excerpt matched,PDF p. 3
+C103,ecd196472682fcdf026007f4ec56681e4a2a0f68f3ff69d2867d7cd64eec9c36,Normalized excerpt matched,PDF p. 3
+C104,88e0451c3f8e40c307dd6e128ea4f99e20e494f33176590d3bb8d2c1a1d89000,Normalized excerpt matched,PDF p. 12
+C105,88e0451c3f8e40c307dd6e128ea4f99e20e494f33176590d3bb8d2c1a1d89000,Normalized excerpt matched,PDF p. 14
+C106,127e822bad5c22624efc55b6546dd324c6a38916bc887da6131cbff6c67b4ce8,Normalized excerpt matched,PDF p. 4
+C107,82274b1d53aea16897f3cdd3c5b5bb974f578f2ebea810360afb84a7b3696357,Normalized excerpt matched,"Quick Facts, royal assent and registration chronology"
+C109,659e77ed5a0b58dda89fe1f77cafa1d97ef6d9467cf840011a9926fbc3eebaec,Normalized excerpt matched,PDF p. 118
+C110,659e77ed5a0b58dda89fe1f77cafa1d97ef6d9467cf840011a9926fbc3eebaec,Normalized excerpt matched,PDF p. 118
+C111,6ee051fb40e0155c0670f0e07e6d13a6b7866476608e40ffd8a966a87270f056,Normalized excerpt matched,PDF p. 1
+C112,04f9ab67fedcf01b55ad58f3666456338e9c5fb1986940bfaff654fa8d266c27,Normalized excerpt matched,PDF p. 1
+C114,1b302ae807e0d70fd99d5dafcfc71a2518c0fabaef743aa013026f3b31567104,Normalized excerpt matched,"Request made for Friends of the Northumberland Strait, first two paragraphs"
+C115,dc84f3bd651ce042e34e58c3dd552ad351583d3716aa1380fd8e666125b33846,Normalized excerpt matched,PDF p. 5
+C116,dc84f3bd651ce042e34e58c3dd552ad351583d3716aa1380fd8e666125b33846,OCR excerpt matched,PDF p. 73
+C117,68d9b4246b6d6d5eb71c1db5ece9733db00bd9c0402b6ed5e91a0ff041f95f0c,Normalized excerpt matched,PDF p. 84
+C118,68d9b4246b6d6d5eb71c1db5ece9733db00bd9c0402b6ed5e91a0ff041f95f0c,Normalized excerpt matched,PDF p. 632
+C119,ec32d285b90a459e7a55aa0825ce6430687cc10f44812529c040d493cdf7933d,Normalized excerpt matched,Opening paragraph on the project then under review
+C120,e1b157f93e69fd2962fb2745e493de614b9d171e532c3248b5ae486e958dcce2,Normalized excerpt matched,PDF p. 1
+C121,e1b157f93e69fd2962fb2745e493de614b9d171e532c3248b5ae486e958dcce2,Normalized excerpt matched,PDF p. 1
+C122,e1b157f93e69fd2962fb2745e493de614b9d171e532c3248b5ae486e958dcce2,Normalized excerpt matched,PDF p. 1
+C123,82274b1d53aea16897f3cdd3c5b5bb974f578f2ebea810360afb84a7b3696357,Normalized excerpt matched,"Opening and Quick Facts, 20 December decision"
+C125,88e0451c3f8e40c307dd6e128ea4f99e20e494f33176590d3bb8d2c1a1d89000,Normalized excerpt matched,PDF p. 12
+C126,88e0451c3f8e40c307dd6e128ea4f99e20e494f33176590d3bb8d2c1a1d89000,Normalized excerpt matched,PDF p. 12
+C127,88e0451c3f8e40c307dd6e128ea4f99e20e494f33176590d3bb8d2c1a1d89000,Normalized excerpt matched,PDF p. 16
+C128,88e0451c3f8e40c307dd6e128ea4f99e20e494f33176590d3bb8d2c1a1d89000,Normalized excerpt matched,PDF p. 10
+C129,127e822bad5c22624efc55b6546dd324c6a38916bc887da6131cbff6c67b4ce8,Normalized excerpt matched,PDF p. 6
+C130,83b087208a47f609d07b209edccca604dd42de6e65bbb8ff23163f971341ec4b,Normalized excerpt matched,"Opening paragraph, challenge to the 17 December 2019 decision"
+C133,1fdefc132c84fbfe67df50d7348ec80e10097648ed04bc2b84c3be4fde8a8f49,Normalized excerpt matched,"Project Update, 5 May 2021"
+C135,9e1b06f1fc009c37a299f41c4f88807545d0dbd1b2d1a0b1859fc384b54c455d,Normalized excerpt matched,"Opening paragraphs, 15 July 2021 proposal"
+C136,798c84fef55930f3f87b94df76e1e406e2b4da0e346249831a55374a0036df69,Normalized excerpt matched,PDF p. 17
+C140,864d38064e7b429b78eb7382296e26fadd33bb9f911e3df75200f93a4460dd58,Normalized excerpt matched,"Premier paragraphe, avenir du site de Pictou"
+C152,ac85b65ce8b4aae4d4b0d415b2b2b7246daf195653f8c264e724bc5fcfdea404,Normalized excerpt matched,"Opening paragraphs, members’ pension interests"
+C157,65f91c5026bb315b4996079a00b8e1553424f975f26365d31d3b10a4bf42737a,Normalized excerpt matched,"Settlement outcomes, pension deficit and closure plan"
+C161,dc84f3bd651ce042e34e58c3dd552ad351583d3716aa1380fd8e666125b33846,Normalized excerpt matched,PDF p. 5
+C164,dc84f3bd651ce042e34e58c3dd552ad351583d3716aa1380fd8e666125b33846,Normalized excerpt matched,PDF p. 7
+C165,68d9b4246b6d6d5eb71c1db5ece9733db00bd9c0402b6ed5e91a0ff041f95f0c,Normalized excerpt matched,PDF p. 83
+C168,127e822bad5c22624efc55b6546dd324c6a38916bc887da6131cbff6c67b4ce8,Normalized excerpt matched,PDF p. 6
+C170,82274b1d53aea16897f3cdd3c5b5bb974f578f2ebea810360afb84a7b3696357,Normalized excerpt matched,"Quick Facts, 17 December review result"
+C201,6a0ab8fcc1986ae36f80002d7dc040d7966c2f4fe678882f75837530a260c452,Normalized excerpt matched,PDF p. 11
+C208,6a0ab8fcc1986ae36f80002d7dc040d7966c2f4fe678882f75837530a260c452,Normalized excerpt matched,PDF p. 326
+C216,22e14e4735555c0e340a0ee3b899afca0773b72e6d9b0897643af0b4004e52e9,Normalized excerpt matched,PDF p. 2
+C217,e3be318b01cf7522809353821f023e26eef4d6ac8d9efafee477b96f43e7de18,Normalized excerpt matched,PDF p. 50
+C222,be95708ae92d8e9dbf6e698b3520d20810848407df4ee232818155289a33f4a7,Normalized excerpt matched,"Reposted voting instructions, first eligibility paragraph and voting methods beneath Register to Vote"
+C223,ea3fd6b12c7d42634e0699660844b87ac34794aea7745393a295c19537839a4b,OCR excerpt matched,"Ballot question, above the All Ballots count table, scanned original"
+C224,007274d6d66ea8d24cc368bf57dcc7d5dc6c9ca36f1e242d5cf5cbd925fcab7f,OCR excerpt matched,"Release p. 1, opening definition of the two constituent First Nations"
+C225,007274d6d66ea8d24cc368bf57dcc7d5dc6c9ca36f1e242d5cf5cbd925fcab7f,OCR excerpt matched,"Release p. 1, paragraph immediately preceding vote result"
+C226,007274d6d66ea8d24cc368bf57dcc7d5dc6c9ca36f1e242d5cf5cbd925fcab7f,OCR excerpt matched,"Release p. 1, vote tally, also checked against the ratification officer’s All Ballots table"
+C227,e3be318b01cf7522809353821f023e26eef4d6ac8d9efafee477b96f43e7de18,Normalized excerpt matched,PDF p. 50
+C228,1d364b3d532b9e064ba346a9877790b05d93cd97ff1d163c0b070eaa6f84e0d8,Normalized excerpt matched,PDF p. 28
+C229,1d364b3d532b9e064ba346a9877790b05d93cd97ff1d163c0b070eaa6f84e0d8,Normalized excerpt matched,PDF p. 28
+C231,cb389a8bfc269ddbe9aea26bddc6e46db3420889df296c68e4975840aeed6a0d,Normalized excerpt matched,PDF p. 45
+C232,597f17f24dcad7ce18dcb635e694593069b186e2ad9cc7c7bb102fedfc918e5f,Normalized excerpt matched,"features[0].attributes, project_id 17520, project_state_en, updated_at 2021-09-15"
+C233,cb389a8bfc269ddbe9aea26bddc6e46db3420889df296c68e4975840aeed6a0d,Normalized excerpt matched,PDF p. 153
+C247,397fde045fa490f5f82bc1d4a92565e7947963362373a43e063944ff497e20e3,Normalized excerpt matched,PDF p. 146
+C250,6cea1838b343cfc9ca09013fa931e8e0cf3881ecb61c51475e72e2fd851d45c5,Normalized excerpt matched,"Interview, anticipated timelines for the second repository, first paragraph"
+C258,22e14e4735555c0e340a0ee3b899afca0773b72e6d9b0897643af0b4004e52e9,Normalized excerpt matched,PDF p. 1
+C308,03d9e4e4b82c703ad60c1842f82ea95fa8b2be695487a7548de490928c4d00c0,Normalized excerpt matched,PDF p. 1
+C311,f6097efb542b621ab5e506fa1cd90a88d1539165c9b39b7dba710de111ece5e1,Normalized excerpt matched,PDF p. 4
+C330,e16f970370ffe7a924a67ffcfaaa2da6bebd515c1af4954923a41870fa6bcbf4,Normalized excerpt matched,PDF p. 1
+C332,e16f970370ffe7a924a67ffcfaaa2da6bebd515c1af4954923a41870fa6bcbf4,Normalized excerpt matched,PDF p. 32
+C334,e16f970370ffe7a924a67ffcfaaa2da6bebd515c1af4954923a41870fa6bcbf4,Normalized excerpt matched,PDF p. 33
+C335,e16f970370ffe7a924a67ffcfaaa2da6bebd515c1af4954923a41870fa6bcbf4,Normalized excerpt matched,PDF p. 32
+C337,39de3d2eba9a01f0ce6ed6594a60d90ad09de6f76845e29c196b0a1425c4e8c0,Normalized excerpt matched,PDF p. 4
+C340,39de3d2eba9a01f0ce6ed6594a60d90ad09de6f76845e29c196b0a1425c4e8c0,Normalized excerpt matched,PDF p. 9
+C341,39de3d2eba9a01f0ce6ed6594a60d90ad09de6f76845e29c196b0a1425c4e8c0,Normalized excerpt matched,PDF p. 19
+C342,39de3d2eba9a01f0ce6ed6594a60d90ad09de6f76845e29c196b0a1425c4e8c0,Normalized excerpt matched,PDF p. 19
+C343,39de3d2eba9a01f0ce6ed6594a60d90ad09de6f76845e29c196b0a1425c4e8c0,Normalized excerpt matched,PDF p. 45
+C344,39de3d2eba9a01f0ce6ed6594a60d90ad09de6f76845e29c196b0a1425c4e8c0,Normalized excerpt matched,PDF p. 46
+C345,39de3d2eba9a01f0ce6ed6594a60d90ad09de6f76845e29c196b0a1425c4e8c0,Normalized excerpt matched,PDF p. 48
+C346,49538504253322e938f0e580fd8d1410f38fe822bea81cd8d1377207ab382947,Normalized excerpt matched,"First quotation by a Field Naturalists representative, report on 6 July"
+C347,79eec22feac760bc43bf3da132cc61a90d1bfdf5ed44f351860be99f42836cf4,Normalized excerpt matched,"Opening paragraphs, report and counsel’s caution about possible revival"
+C359,39de3d2eba9a01f0ce6ed6594a60d90ad09de6f76845e29c196b0a1425c4e8c0,Normalized excerpt matched,PDF p. 45
+C360,39de3d2eba9a01f0ce6ed6594a60d90ad09de6f76845e29c196b0a1425c4e8c0,Normalized excerpt matched,PDF p. 1
+C362,39de3d2eba9a01f0ce6ed6594a60d90ad09de6f76845e29c196b0a1425c4e8c0,Normalized excerpt matched,PDF p. 26
+C364,39de3d2eba9a01f0ce6ed6594a60d90ad09de6f76845e29c196b0a1425c4e8c0,Normalized excerpt matched,PDF p. 44
+C365,39de3d2eba9a01f0ce6ed6594a60d90ad09de6f76845e29c196b0a1425c4e8c0,Normalized excerpt matched,PDF p. 44
+C366,39de3d2eba9a01f0ce6ed6594a60d90ad09de6f76845e29c196b0a1425c4e8c0,Normalized excerpt matched,PDF p. 40
+C368,e16f970370ffe7a924a67ffcfaaa2da6bebd515c1af4954923a41870fa6bcbf4,Normalized excerpt matched,PDF p. 31
+C372,e16f970370ffe7a924a67ffcfaaa2da6bebd515c1af4954923a41870fa6bcbf4,Normalized excerpt matched,PDF p. 3
+C379,39de3d2eba9a01f0ce6ed6594a60d90ad09de6f76845e29c196b0a1425c4e8c0,Normalized excerpt matched,PDF p. 45
+C39-HISTORY-EN,4c588e3cc10af7d25afaa36d761d0aae69189b2319284de11ed7544830fa070a,Legislative phrases matched,Royal assent
+C39-HISTORY-FR,5c9a65df38c6929f79f1a685359250eab1c735bf541d0de6ad313c06eb1a9b0a,Legislative phrases matched,Royal assent
+C39-TEXT-EN,d533899833ee1ce8b5630cf3a83d44b76c7e1d20c5144f4775c926fafcd2cb74,Legislative phrases matched,"Pipeline certificates, new right of way and time limits"
+C39-TEXT-FR,c8c24b7b3df59c0b3d773efe56dc0188527e1989763115ebe345e88ab54cb281,Legislative phrases matched,"Pipeline certificates, new right of way and time limits"
+D007,fbe534b56551ee8b2865ff334ea0e7e0bb2ffc5df38f9976e3da7109ac477635,Normalized excerpt matched,"Opening paragraphs, sanction, initial capacity and planned in-service year"
+D010,868ef43a0ee1534a54d4904e8127a643ae02fb3dd93a9800ae5b003c32c475de,Normalized excerpt matched,"Paras. 53–57, the Office, Dark House and elected councils"
+D013,868ef43a0ee1534a54d4904e8127a643ae02fb3dd93a9800ae5b003c32c475de,Normalized excerpt matched,"Paras. 64–68, benefit agreements and conditions"
+D014,4be803250b0d05ed14baa8610fe37ceefceb7dc9f8abb34121060ddc9037e973,Normalized excerpt matched,"Guest column first published December 15, paragraphs identifying Skin Tyee councillor and quoting her position"
+D015,4be803250b0d05ed14baa8610fe37ceefceb7dc9f8abb34121060ddc9037e973,Normalized excerpt matched,"Column, concluding two paragraphs and elected chief’s byline"
+D016,868ef43a0ee1534a54d4904e8127a643ae02fb3dd93a9800ae5b003c32c475de,Normalized excerpt matched,"Paras. 14, 18–19, 61–63, spokesperson, consent protocol and access"
+D017,868ef43a0ee1534a54d4904e8127a643ae02fb3dd93a9800ae5b003c32c475de,Normalized excerpt matched,"Paras. 1–4 and 31–32, injunction application, orders and second blockade"
+D018,4eed454be049a834d9f25111976974529f6453b8328c3e7d0bb015d5a6a4f1b6,Normalized excerpt matched,"Opening three paragraphs, Unist’ot’en and Gitdumt’en checkpoints"
+D019,868ef43a0ee1534a54d4904e8127a643ae02fb3dd93a9800ae5b003c32c475de,Normalized excerpt matched,"Paras. 26–28 and 36–39, timing of surveys, January access and new bridge needs"
+D020,868ef43a0ee1534a54d4904e8127a643ae02fb3dd93a9800ae5b003c32c475de,Normalized excerpt matched,"Para. 39, Section 8 after missed access surveys and additional bridge procurement"
+D028,676d8b13886b5270000cd5db7df9af5d3a5a7256858357ee6c0f681bd5ac11ea,Normalized excerpt matched,"Paras. 1–4, applicant, capacity, five-year extension and relief sought"
+D029,676d8b13886b5270000cd5db7df9af5d3a5a7256858357ee6c0f681bd5ac11ea,Normalized excerpt matched,"Paras. 21–25, 2019 extension review, submissions and responses"
+D030,676d8b13886b5270000cd5db7df9af5d3a5a7256858357ee6c0f681bd5ac11ea,Normalized excerpt matched,"Paras. 51, 85, 140–142, procedural fairness, compliance and inquiry report findings, disposition"
+D031,af6a9dbbb0c8f56b6613c7277a4ea9fa82487518d13725f4c0ac6f0881b6a5de,Normalized excerpt matched,Release opening and closing requests on Wet’suwet’en law and consent
+D032,930244c23638099fc5a8d543b1c526a897755954c528cff84c04c338c8130607,Normalized excerpt matched,"Opening paragraph, opposition to injunction and request to B.C."
+D033,775d10319d16f888e6b73819f0c3dde2748e4b01fd214b78657ffc623c84dc5e,Normalized excerpt matched,Opening and closing paragraphs on consultation and enforcement
+D034,bbe8d09987d47ef4e4088119a794f43f0bd0cb4e1fbf876b9a960da0e150c91d,Normalized excerpt matched,"Premier paragraphe, demande de reprise des discussions"
+D035,253bfe9bde326835d168019a20fb1a063f34bb2bbf542d4e7e98475a7267c5d6,Normalized excerpt matched,"Opening two paragraphs, requested federal order and investigation"
+D036,7c4a61cda1187208565d049eed6719c4a85de2495bc02e3337c278e4c68fc740,Normalized excerpt matched,PDF p. 4
+D038,7c4a61cda1187208565d049eed6719c4a85de2495bc02e3337c278e4c68fc740,Normalized excerpt matched,PDF p. 1
+D041,64751404fe9ea14211f308acdea4f36fea982008e201f4708426aa24a13acf2a,Normalized excerpt matched,"Opening paragraph, statement on November 6 milestone"
+D042,e3de8aeb1e8162ed7f56c954769a3c396aa5a4f5d9c57db777d1d695eec3bb0c,Normalized excerpt matched,"Opening paragraph, agreement and toll effective date"
+D046,8e9640978a46d2c366b3b0d4e6c7962f34714871ad3e476566a15df6b31a2088,Normalized excerpt matched,"Second paragraph on current flows, before compressor expansion"
+D049,39577c620dd15545a29f576566bf6f5485b077dd28c2b74e217a7689f4372b10,Normalized excerpt matched,"Quotes, Chief Derek Orr on the two provincial agreements. Compare the next quote from MLA Morris."
+D050,3ff50f2fd8719ff57782130cf06c0000f69c19daa172c1e36538208eb9e1918c,Normalized excerpt matched,"Opening request and signatory list, Stand.earth and Wilderness Committee"
+D051,ebf3f13b20a3a968737b95835b2f372e6b538ada2b1e9db8c977c84ca8c72eae,Normalized excerpt matched,Opening paragraph and linked letter to financial institutions
+D053,676d8b13886b5270000cd5db7df9af5d3a5a7256858357ee6c0f681bd5ac11ea,Normalized excerpt matched,"Heading, hearing dates and paras. 1–3, governance and review grounds"
+D054,fbe534b56551ee8b2865ff334ea0e7e0bb2ffc5df38f9976e3da7109ac477635,Normalized excerpt matched,"Paragraph describing 670-km pipeline, initial capacity, expansion and target"
+D055,868ef43a0ee1534a54d4904e8127a643ae02fb3dd93a9800ae5b003c32c475de,Normalized excerpt matched,"Paras. 36–39 and 41, occupied camp and contractor estimates"
+D064,cadf3faf020d482c1049d2ae520abd8a88031da8ac9d8dd83233a2066d6d1c21,Normalized excerpt matched,PDF p. 13
+D065,cadf3faf020d482c1049d2ae520abd8a88031da8ac9d8dd83233a2066d6d1c21,Normalized excerpt matched,PDF p. 14
+D066,cadf3faf020d482c1049d2ae520abd8a88031da8ac9d8dd83233a2066d6d1c21,Normalized excerpt matched,PDF p. 14
+D067,cadf3faf020d482c1049d2ae520abd8a88031da8ac9d8dd83233a2066d6d1c21,Normalized excerpt matched,PDF p. 15
+D068,cadf3faf020d482c1049d2ae520abd8a88031da8ac9d8dd83233a2066d6d1c21,Normalized excerpt matched,PDF p. 16
+D069,cadf3faf020d482c1049d2ae520abd8a88031da8ac9d8dd83233a2066d6d1c21,Normalized excerpt matched,PDF p. 17
+D070,50fcb3345b460af680d9d936efeb6e6a562699ecfe0da618f27ba5fe8774246f,Normalized excerpt matched,PDF p. 1
+D071,ad1382682eb6ddb848827009f25d58929694b7c3d93a236f30705d8579ceb99a,Normalized excerpt matched,PDF p. 1
+D075,3e286b3f7c11e5080feb8d09a309c8fa198ff63bf8630fbd56a1b2fe08ffca7a,Normalized excerpt matched,PDF p. 2
+D076,5ccda0ac25f5744be619c074131b9bfbdab5c621df97a617aaa5f29ecdc20016,Normalized excerpt matched,PDF p. 10
+D077,5ccda0ac25f5744be619c074131b9bfbdab5c621df97a617aaa5f29ecdc20016,Normalized excerpt matched,PDF p. 13
+D078,5ccda0ac25f5744be619c074131b9bfbdab5c621df97a617aaa5f29ecdc20016,Normalized excerpt matched,PDF p. 16
+D080,ad1382682eb6ddb848827009f25d58929694b7c3d93a236f30705d8579ceb99a,Normalized excerpt matched,PDF p. 2
+D114,cd9c89b496f5a2008d6afd6b39df8e2bbeff34898ebae1e77a12511adaded2f0,Normalized excerpt matched,"Opening paragraphs, border facilities, two permit dates and Article 1"
+D115,26f178cec7ce0d7a15736870253cb71f1a752023321b6379cf8f65c37a2ee3bc,Normalized excerpt matched,PDF p. 27
+D116,6c0f181decd957ea1994a0131b67e82858bacb17961e42b461171ac22125aaa5,Normalized excerpt matched,"Opening, statement identifying both clients and filing date"
+D117,6e5527f090eb43f35494d0f239a912058b6eb4c2cf3e32b3ff8116477606dd8d,Normalized excerpt matched,PDF p. 45
+D118,df0abf87c6b674f5ee82700490d6b67b1656225fdb777881bcb4f71b51fbf945,Normalized excerpt matched,"May 5 statement, public hearing in York, Nebraska and testimony"
+D120,8b8c1a196abd570abc6a07040b7c90246f42826d5ea4cde330e0996464b72f8a,Normalized excerpt matched,PDF p. 12
+D121,dac1caf13c016bde62b0a24328153d5a3d0177701f9ece993e0c2cb4cad9b694,Normalized excerpt matched,PDF p. 51
+D122,dac1caf13c016bde62b0a24328153d5a3d0177701f9ece993e0c2cb4cad9b694,Normalized excerpt matched,PDF p. 52
+D123,dac1caf13c016bde62b0a24328153d5a3d0177701f9ece993e0c2cb4cad9b694,Normalized excerpt matched,PDF p. 54
+D124,d9fd2d717861a0aded9f6886cefc155fcb24fe1fde04a6c18b2a8d665a2490a7,Normalized excerpt matched,PDF p. 2
+D125,694387eb3ab239efd09010ee2c635ec35304c9d581fa0379ed0758877e04d328,Normalized excerpt matched,PDF p. 30
+D127,41f1ffb398a4e9ff9063b107397bd96ededf417ebf40f811d05da19cdcf5c0bf,Normalized excerpt matched,PDF p. 4
+D128,64aca97d69cad7d5db69ef5421c8d80c9dd8f917db26e8c6d9d5d6f044fe0929,Normalized excerpt matched,PDF p. 2
+D129,491f923064bb1a35964f8c261fdd9312a8a106f8ec4ce3cbdc223f34708838e5,Normalized excerpt matched,PDF p. 127
+D130,a6dbd3d6f4f021cd953821d620c4ab33c860008d4e497247c34e2da57fea9f26,Normalized excerpt matched,PDF p. 12
+D131,c757e0d695875a8620a36987e50cbb9938f3ae5bd49fdc417ddbe662f82482aa,Normalized excerpt matched,PDF p. 2
+D132,51b75a61c31a258473530252e0ead5466342d1a3ed14e6a9d321cb5ecb7c715b,Normalized excerpt matched,PDF p. 2
+D133,e2e6bae5e965fd107990f49dec6467a9ba7dea7257151a4db8bbc861ec204d79,Normalized excerpt matched,PDF p. 26
+D134,f97d9fc3844141086d80e37c05bab632d4abb637eb873a6db74daf6430f5399e,Normalized excerpt matched,PDF p. 19
+D135,f97d9fc3844141086d80e37c05bab632d4abb637eb873a6db74daf6430f5399e,Normalized excerpt matched,PDF p. 42
+D137,783b58b02678774964d27a5e445c6334de7be487aeb2445e0299fb765aa21f19,Normalized excerpt matched,"Proceedings and Orders, July 6, 2020, operative stay text"
+D138,95e6d5fa748d5ed948d2403835aa7b092e64c224c3401695c2651f010588a67b,Normalized excerpt matched,PDF p. 3
+D139,2ec3066a33ac8db14f68247a6cc2a43aa0df2c5879ecae4d6aa764fbb9325ba9,Normalized excerpt matched,PDF p. 11
+D141,a654b0e7a9ac0a6956134d8ce92fa2037d9becea935b7875534d5aec995a0e50,Normalized excerpt matched,"Third paragraph, Hardisty to Steele City, expected in-service year and capacity"
+D146,ff5d6a53ffbf92122dbc2d8081fb3ed56c1339903e6474f025d3f756fe8fdb31,Normalized excerpt matched,Announcement of project labour agreement and paragraph listing unions
+D147,afb22e1dc6c22d3c05a13e93ba23fd812ec04c5386f3dfce4e144c9e0f896805,Normalized excerpt matched,"Opening paragraph, investment ceiling and financing condition"
+D148,afb22e1dc6c22d3c05a13e93ba23fd812ec04c5386f3dfce4e144c9e0f896805,Normalized excerpt matched,"Natural Law Energy president and Nekaneet chief, two quotations and About Natural Law Energy"
+D149,a0e086d4cacde9f93c1c97ec556bc03cf9f8b44efc63b0f4f68fe34327a6c6b7,Normalized excerpt matched,Memorandum of Understanding and NLE - TCE Announcement
+D150,9c1d200dc06f134e768c0874fffdd959f03422e28afcafc59dd7106e87b4d8b4,Normalized excerpt matched,Opening paragraph and president’s statement on construction work
+D151,48bf9c2232b5a0473ca3013b3ed7e9794873f1cccc30bf62901785c76612701c,Normalized excerpt matched,"January 21, 2021 statement, opening"
+D152,bf52f1922bfad3184840f6e66e5226df4b7bdb7958061ab0498827b614863419,Normalized excerpt matched,"Déclaration du 21 janvier 2021, premier paragraphe"
+D153,8c20ecd84a0ecd2a7f14d95f04bcb1de83802ea1d0eaf9d59c9a4accbd76e66b,Normalized excerpt matched,PDF p. 5
+D156,ab425b997a1264a3a6fc759c94b57263ce16838c6ef0391c19c21c52f25620d9,Normalized excerpt matched,"Liquids Pipelines, Keystone XL, action following January 20 decision"
+D157,88ec6ae14c4a317e59025c9006f1d0ad8f76e11cfaf41333d0a1b08bb0dcc930,Normalized excerpt matched,"Opening two paragraphs, consultation, termination and prior suspension"
+D158,f8b14f788adc34c8015229119c37ef00f46db478d4915d9f6c4823a98236a31c,Normalized excerpt matched,"Canadian construction status at end of 2020, last project paragraph"
+D175,783b58b02678774964d27a5e445c6334de7be487aeb2445e0299fb765aa21f19,Normalized excerpt matched,"July 6 order, scope of stay, exception for Keystone XL"
+D177,8c20ecd84a0ecd2a7f14d95f04bcb1de83802ea1d0eaf9d59c9a4accbd76e66b,Normalized excerpt matched,PDF p. 1
+D231,839560ae663e280e5d137d08399353ed404056f956c298b57557eb2bad9568ef,Normalized excerpt matched,Chief McLeod on meetings and rail transport
+D232,234ced817be15eae2315e17b89a112885af19aff1c4c66d6bd7323304e571584,Normalized excerpt matched,Notice of BAPE submission
+D233,b314e012d7082bc4d55923ff324156818855b85aed660f108ac45342e4f99870,OCR excerpt matched,PDF p. 16
+D234,9fda4c8d9b619f6caa18f863f13e0422f5257144507b379b52f6e5fa6b01673b,Normalized excerpt matched,"Opening paragraph, named parties"
+D235,9fda4c8d9b619f6caa18f863f13e0422f5257144507b379b52f6e5fa6b01673b,Normalized excerpt matched,"John Telford, United Association, second quotation"
+D236,9fda4c8d9b619f6caa18f863f13e0422f5257144507b379b52f6e5fa6b01673b,Normalized excerpt matched,"Joe Mancinelli, LiUNA, quotation"
+D237,9fda4c8d9b619f6caa18f863f13e0422f5257144507b379b52f6e5fa6b01673b,Normalized excerpt matched,"Lionel Railton, International Union of Operating Engineers, quotation"
+D238,9fda4c8d9b619f6caa18f863f13e0422f5257144507b379b52f6e5fa6b01673b,Normalized excerpt matched,"Gary Kitchen, Teamsters Canada, quotation"
+D241,cb5502d184df7297c799aa7f1595ee5284d6e07a016d260eaf058c1b931c0f22,Normalized excerpt matched,PDF p. 1
+D242,ba71fe0d2a2c402cbccf72de9704ac02025d3e6928cef0c21ab7a3eff093cca3,Normalized excerpt matched,PDF p. 1
+D243,b3e3a02d5771eadd1d6a15b4b72dda56761e677f4d4eff8c995a0ff5cd519f0a,Normalized excerpt matched,PDF p. 1
+D244,cb5502d184df7297c799aa7f1595ee5284d6e07a016d260eaf058c1b931c0f22,Normalized excerpt matched,PDF p. 3
+D245,cb5502d184df7297c799aa7f1595ee5284d6e07a016d260eaf058c1b931c0f22,Normalized excerpt matched,PDF p. 3
+D246,cb5502d184df7297c799aa7f1595ee5284d6e07a016d260eaf058c1b931c0f22,Normalized excerpt matched,PDF p. 4
+D247,124afda3283472c7f63d7bca711832b18db695350484b6ec5b7072c04389d778,Normalized excerpt matched,PDF p. 1
+D248,124afda3283472c7f63d7bca711832b18db695350484b6ec5b7072c04389d778,Normalized excerpt matched,PDF p. 1
+D249,124afda3283472c7f63d7bca711832b18db695350484b6ec5b7072c04389d778,Normalized excerpt matched,PDF p. 2
+D250,124afda3283472c7f63d7bca711832b18db695350484b6ec5b7072c04389d778,Normalized excerpt matched,PDF p. 2
+D253,9fb4d41ee916f2c96c6602b85e5f2dffc54c12d8d709fed1f427ec5e1c937467,Normalized excerpt matched,PDF p. 1
+D254,8388052367c441911e7d985eeb1fdaed7d298d2a19c25f0132b86dacc57cbc15,Normalized excerpt matched,PDF p. 1
+D255,8388052367c441911e7d985eeb1fdaed7d298d2a19c25f0132b86dacc57cbc15,Normalized excerpt matched,PDF p. 1
+D256,8388052367c441911e7d985eeb1fdaed7d298d2a19c25f0132b86dacc57cbc15,Normalized excerpt matched,PDF p. 2
+D257,8e09cb3251772acda03d577fe78930c5909b43519a033a9e9e396f322e9679ff,Normalized excerpt matched,PDF p. 7
+D258,cd9358a2780bf8ce7906a47d1e4fdd78f23ec38109a9a33518b8a1d9c8e24d6d,Normalized excerpt matched,PDF p. 5
+D260,ade9e641dca009081fe291cca92669c81d914394175d385aab79b05a05725fc5,Normalized excerpt matched,PDF p. 3
+D261,ade9e641dca009081fe291cca92669c81d914394175d385aab79b05a05725fc5,Normalized excerpt matched,PDF p. 3
+D267,a6b5f9c5ab90517a33322fbc292f67d7f8e2ced91a2c177287c047dfaf1b99ab,Normalized excerpt matched,PDF p. 1
+D268,a6b5f9c5ab90517a33322fbc292f67d7f8e2ced91a2c177287c047dfaf1b99ab,Normalized excerpt matched,PDF p. 1
+D270,c331cd7dd0d28daa7de4654cf16300fa0ae996e36ad55aae9b51f7eef5bd6ed1,Normalized excerpt matched,"CEO statement, first paragraph"
+D274,516edaceb41d1c6e4881b0c12ac177e715b00f60f8c4bac252796e59f26d481a,Normalized excerpt matched,"Headline, joint response and first statement"
+D275,516edaceb41d1c6e4881b0c12ac177e715b00f60f8c4bac252796e59f26d481a,Normalized excerpt matched,Statement by Wolastoq Grand Chief Spasaqsit Possesom
+D276,9a459cf8fa90a9f2fb8b8ab53cbeb32df41e129a8ea370d204b365871b6bcfb9,Normalized excerpt matched,"Status, filing A86594"
+D277,9a459cf8fa90a9f2fb8b8ab53cbeb32df41e129a8ea370d204b365871b6bcfb9,Normalized excerpt matched,"Project description, conversion, construction and terminals"
+D286,33978a30e2f4e42644cd1281d79ee6b52342d3c57dd56ada709b7c58a49338a7,Normalized excerpt matched,PDF p. 2
+D287,cd9358a2780bf8ce7906a47d1e4fdd78f23ec38109a9a33518b8a1d9c8e24d6d,Normalized excerpt matched,PDF p. 1
+D288,a8b3c859f698d19575eb5b8577954399ccc225cadf46f90e7c24934040674236,Normalized excerpt matched,PDF p. 1
+D289,a8b3c859f698d19575eb5b8577954399ccc225cadf46f90e7c24934040674236,Normalized excerpt matched,PDF p. 3
+D292,124afda3283472c7f63d7bca711832b18db695350484b6ec5b7072c04389d778,Normalized excerpt matched,PDF p. 3
+D293,124afda3283472c7f63d7bca711832b18db695350484b6ec5b7072c04389d778,Normalized excerpt matched,PDF p. 3
+D294,ade9e641dca009081fe291cca92669c81d914394175d385aab79b05a05725fc5,Normalized excerpt matched,PDF p. 3
+D295,cd9358a2780bf8ce7906a47d1e4fdd78f23ec38109a9a33518b8a1d9c8e24d6d,Normalized excerpt matched,PDF p. 2
+D296,cd9358a2780bf8ce7906a47d1e4fdd78f23ec38109a9a33518b8a1d9c8e24d6d,Normalized excerpt matched,PDF p. 2
+D307,fd1c18b00c039e0af50549cfb6ae2bb654aaa82c8eeda1b8c7ab8c788eec2bd5,Normalized excerpt matched,PDF p. 2
+D312,096e5deda94bbfea96c1dc4520e2bb669e57f8451319589d48e4d6fe1739cd5a,Normalized excerpt matched,PDF p. 24
+D331,f79505668c31464284c9cf71565a91e27276004f971214cd812ad9b2b28f4116,Normalized excerpt matched,"November 9 opening paragraph, open letter and groups’ request"
+D332,096e5deda94bbfea96c1dc4520e2bb669e57f8451319589d48e4d6fe1739cd5a,Normalized excerpt matched,PDF p. 35
+D333,096e5deda94bbfea96c1dc4520e2bb669e57f8451319589d48e4d6fe1739cd5a,Normalized excerpt matched,PDF p. 36
+D334,096e5deda94bbfea96c1dc4520e2bb669e57f8451319589d48e4d6fe1739cd5a,Normalized excerpt matched,PDF p. 38
+D335,096e5deda94bbfea96c1dc4520e2bb669e57f8451319589d48e4d6fe1739cd5a,Normalized excerpt matched,PDF p. 274
+D336,f30785cb98af6ffbf29dd5e4fb01814dae21e972e25249a13f953cb4f89a8c2b,Normalized excerpt matched,"Opening paragraph, response to draft report on climate effects"
+D340,f80dd340761dd1bca47cba3782a50b114f29058c84bbedd354df3892341cce07,Normalized excerpt matched,"April 19 item, posting line immediately below the Pacific Northwest LNG heading"
+D341,1cb59631fff289fc3e52770951a3bce72ab0ce87471ddeebfa7c5afd78203ade,Normalized excerpt matched,Opening three paragraphs and quote attributed to Gitwilgyoots hereditary chief Yahaan
+D342,1cb59631fff289fc3e52770951a3bce72ab0ce87471ddeebfa7c5afd78203ade,Normalized excerpt matched,"Delegation’s request, quotes from the Union president, Gitxsan hereditary leader and Chief NaMoks"
+D343,096e5deda94bbfea96c1dc4520e2bb669e57f8451319589d48e4d6fe1739cd5a,Normalized excerpt matched,PDF p. 4
+D345,096e5deda94bbfea96c1dc4520e2bb669e57f8451319589d48e4d6fe1739cd5a,Normalized excerpt matched,PDF p. 6
+D346,096e5deda94bbfea96c1dc4520e2bb669e57f8451319589d48e4d6fe1739cd5a,Normalized excerpt matched,PDF p. 125
+D347,096e5deda94bbfea96c1dc4520e2bb669e57f8451319589d48e4d6fe1739cd5a,Normalized excerpt matched,PDF p. 82
+D348,b306d4d1687b1fddd1f86bcb0c92ff4f6d4203613f234d4665a65c4c1b3436b1,Normalized excerpt matched,"Premier’s statement on federal approval, conditions and outstanding investment decision"
+D349,4ab85568d3b84ad5befb6654bd3b792559476f776e9c8bfbe6f984d37b1948e1,Normalized excerpt matched,"Response on September 28, 2016 to conditional approval"
+D352,36b4c4c3090a97145a4fabe0b1d428c030b48b394061f07dbb82ea745442e7cf,Normalized excerpt matched,"Fourth paragraph, federal minister quotation and backgrounder on four-party monitoring committee"
+D353,36b4c4c3090a97145a4fabe0b1d428c030b48b394061f07dbb82ea745442e7cf,Normalized excerpt matched,Statement of Lax Kw’alaams Band mayor on safeguards
+D354,36b4c4c3090a97145a4fabe0b1d428c030b48b394061f07dbb82ea745442e7cf,Normalized excerpt matched,Statement of Metlakatla chief councillor on safeguards
+D355,8824e5c909a10f4845fc4885eda12a200ec34b67e44ccfbb90664e4f93ca628b,Normalized excerpt matched,"Opening and backgrounder, Metlakatla support, conditions, facility-specific commitments and differing triggers"
+D356,793c2b489f830acd1511aca6a5c0896590d2aa24b6be2710de37f0077b90792d,Normalized excerpt matched,"LNG Benefits Agreement, statement by mayor and backgrounder on staged payments and land"
+D357,edc68a8c8ba3ebbfdafab67941df989cc4ae3b0ee3b6a43abfaf403519314c28,Normalized excerpt matched,"July 25 Canadian statement, opening and fourth paragraph, sponsor decision and campaign reaction"
+D358,021ca23c68d4e358d527773c2c3c6825718aaeedb0fae75b8ca2d1f2b9bee027,Normalized excerpt matched,"Kuala Lumpur dateline, July 26 and first three paragraphs, decision and reasons"
+D359,021ca23c68d4e358d527773c2c3c6825718aaeedb0fae75b8ca2d1f2b9bee027,Normalized excerpt matched,"Opening and fourth paragraph, specific site, continuing development options"
+D369,096e5deda94bbfea96c1dc4520e2bb669e57f8451319589d48e4d6fe1739cd5a,Normalized excerpt matched,PDF p. 274
+D371,36b4c4c3090a97145a4fabe0b1d428c030b48b394061f07dbb82ea745442e7cf,Normalized excerpt matched,"Backgrounder, first and third paragraphs, date and composition"
+D373,8824e5c909a10f4845fc4885eda12a200ec34b67e44ccfbb90664e4f93ca628b,Normalized excerpt matched,"Backgrounder, Metlakatla funding trigger"
+D374,793c2b489f830acd1511aca6a5c0896590d2aa24b6be2710de37f0077b90792d,Normalized excerpt matched,"Backgrounder, Lax Kw’alaams trust threshold and second stage"
+D427,96139a6c6367c5454c451edeec6e41170bc0303d3b87a4734f033c5603879034,Normalized excerpt matched,PDF p. 33
+D438,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 13
+D442,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 37
+D447,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 35
+D448,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 14
+D453,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 41
+D454,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 42
+D455,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 43
+D456,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 44
+D457,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 44
+D459,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 45
+D460,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 45
+D461,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 45
+D463,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 660
+D464,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 46
+D466,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 47
+D467,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 48
+D468,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 48
+D469,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 49
+D470,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 50
+D471,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 50
+D472,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 50
+D473,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 50
+D474,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 51
+D475,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 51
+D476,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 69
+D477,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 70
+D478,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 71
+D479,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 212
+D480,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 213
+D481,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 625
+D482,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 709
+D483,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 731
+D484,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 723
+D485,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 799
+D486,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 810
+D487,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 830
+D488,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 858
+D492,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 913
+D493,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 921
+D494,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 921
+D495,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 923
+D496,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 932
+D497,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 934
+D499,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 936
+D500,4c2792283c54704a05c062b8bb0ddc1f2c8e17edf5b702939c060245b2313902,Normalized excerpt matched,PDF p. 936
+D503,4bfc8bdf545ff8a17348254700e5c4c657358e8c9c8d9fccf54119f519367146,Normalized excerpt matched,Opening authorization and statutory authority
+D504,3821c532ec6edb3361c80286e72de3fa2ff8e6c340d9c7e4a9470070a4058361,Normalized excerpt matched,PDF p. 2
+D505,3821c532ec6edb3361c80286e72de3fa2ff8e6c340d9c7e4a9470070a4058361,Normalized excerpt matched,PDF p. 3
+D506,3821c532ec6edb3361c80286e72de3fa2ff8e6c340d9c7e4a9470070a4058361,Normalized excerpt matched,PDF p. 3
+D507,dfff60ca5f71eb990afa5d29f2508727bb3f9899b095e49b584076c857acf0fb,Normalized excerpt matched,"Opening paragraphs, coalition membership and counsel"
+D508,60e9a5f4d041ce2702c8776f86e5477e126ac1316264082e4862ec237acc3f8d,Normalized excerpt matched,PDF p. 1
+D509,a7fb0335e7ebe35e2177f789f967a592fcc4e07d28b05fb2629abb4116831884,Normalized excerpt matched,"Open letter to Prime Minister and Minister Wilkinson, closing paragraph"
+D510,6dafc4fe7aacaef9bd5e773daeafa2c9524915405107a31514cbaae9c685b8f9,Normalized excerpt matched,Grand Chief Stewart Phillip’s response
+D511,a59ca7cbea7978e701c1aa91700f0c2d3c4ba0872a366d95b62cb8b6cf20e962,Normalized excerpt matched,"President’s response, opening analysis"
+D512,7dcfe4190130cb5f85e3dc135fa9f3e5725104058add9ef11448fa8f1a638c72,Normalized excerpt matched,PDF p. 29
+D517,d4fa1d7b36cd411bb9189e6732970aca01b10ff6f201f429ee2654f8e6d3b88e,Normalized excerpt matched,"Letter to Minister Wilkinson, opening paragraph"
+D519,d4fa1d7b36cd411bb9189e6732970aca01b10ff6f201f429ee2654f8e6d3b88e,Normalized excerpt matched,"Letter, fourth paragraph, market expectations and project path"
+D520,d4fa1d7b36cd411bb9189e6732970aca01b10ff6f201f429ee2654f8e6d3b88e,Normalized excerpt matched,"Letter, fourth paragraph, development, climate and Indigenous rights"
+D521,d4fa1d7b36cd411bb9189e6732970aca01b10ff6f201f429ee2654f8e6d3b88e,Normalized excerpt matched,"Letter, fifth paragraph, opposition and looming deadline"
+D522,2e94ac08568e47347eb59060cf3aba7d9b426f330723498963b8304830f0cb08,Normalized excerpt matched,Ministers’ opening paragraphs
+D529,fbc5e4431666f7b70a4d2911a44dec23ad6c1ac7d8f840ba52ee61d8ffb1e223,Table values matched,"PDF p. 77, table 2.3-1, construction capital expenditures in 2010 and 2014 dollars"
+E001,ee6b550d685a57f9be89ce1c0b193e026b5a1c3547b32e79dd7c0c83298776c9,Normalized excerpt matched,"Quick Facts, first bullet"
+E002,cdac520736ae1c0410e313b987450f91ca13f15ae77e4887b14d70f64bd4e540,Normalized excerpt matched,PDF p. 12
+F010,fee9c3a2630ffdf5730b03f1dd46ec041634ae4e6cf5873000ffbd5fd35a9988,Normalized excerpt matched,PDF p. 233
+F018,d533b913869a051131b0018ffaa0b54b0830c36731cd3f23ea5a362480cf697e,Normalized excerpt matched,PDF p. 17
+F019,d533b913869a051131b0018ffaa0b54b0830c36731cd3f23ea5a362480cf697e,Normalized excerpt matched,PDF p. 17
+F021,d533b913869a051131b0018ffaa0b54b0830c36731cd3f23ea5a362480cf697e,Normalized excerpt matched,PDF p. 19
+F022,d533b913869a051131b0018ffaa0b54b0830c36731cd3f23ea5a362480cf697e,Normalized excerpt matched,PDF p. 19
+F029,33b4052b937cf7d8d8ebceb599554d804213950b3d3503f4f286feafc5ef964d,Normalized excerpt matched,Announcement
+F033,d533b913869a051131b0018ffaa0b54b0830c36731cd3f23ea5a362480cf697e,Normalized excerpt matched,PDF p. 17
+F034,d533b913869a051131b0018ffaa0b54b0830c36731cd3f23ea5a362480cf697e,Normalized excerpt matched,PDF p. 19
+F050,eba3aa3620cb0585aca79dbf0fe8edf5e1c6550d0bda40f00eaad54a436d35b8,Normalized excerpt matched,PDF p. 8
+F051,eba3aa3620cb0585aca79dbf0fe8edf5e1c6550d0bda40f00eaad54a436d35b8,Normalized excerpt matched,PDF p. 8
+F052,eba3aa3620cb0585aca79dbf0fe8edf5e1c6550d0bda40f00eaad54a436d35b8,Normalized excerpt matched,PDF p. 9
+F053,eba3aa3620cb0585aca79dbf0fe8edf5e1c6550d0bda40f00eaad54a436d35b8,Normalized excerpt matched,PDF p. 9
+F054,eba3aa3620cb0585aca79dbf0fe8edf5e1c6550d0bda40f00eaad54a436d35b8,Normalized excerpt matched,PDF p. 11
+F057,85f7cfc01ee0af8b9a68fbd61272341623d52b90239b9d758bae9f700a045028,Normalized excerpt matched,PDF p. 1
+F059,dcab73873d5b218ca0140511971bf6e14838ad5b1a7d6b9816525a95ea6c63b3,Normalized excerpt matched,PDF p. 1
+F060,dcab73873d5b218ca0140511971bf6e14838ad5b1a7d6b9816525a95ea6c63b3,Normalized excerpt matched,PDF p. 1
+F066,50cc8c1ff62fd75ce458970228a0fa0d3070e648d9a5156cd8da473aba5e36cd,Normalized excerpt matched,Description. Reported dissolution date
+F067,643343bd30649e37420ba8db849d809419e2430e9b919ed84a0f128ba57b06df,Normalized excerpt matched,"Part I, Mackenzie Delta"
+F074,eba3aa3620cb0585aca79dbf0fe8edf5e1c6550d0bda40f00eaad54a436d35b8,Normalized excerpt matched,PDF p. 8
+G005,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 73
+G006,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 73
+G007,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 50
+G008,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 50
+G013,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 88
+G014,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 88
+G015,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 88
+G016,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 88
+G017,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 93
+G018,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 93
+G019,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 94
+G021,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 88
+G022,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 88
+G024,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 88
+G025,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 88
+G026,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 88
+G027,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 88
+G028,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 88
+G034,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 143
+G035,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 144
+G036,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 144
+G037,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 145
+G038,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 146
+G039,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 147
+G040,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 148
+G041,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 144
+G087,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 74
+G088,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 88
+G096,392c1ad7b099328e4896ba9ce76bc3962b74ca4cc4819191bc64d736662f1edb,Normalized excerpt matched,PDF p. 88
+L020,66aae7af21ef2c4c158f90cf735ddc95cb3876461d1f0b505d78ba544d594954,Normalized excerpt matched,PDF p. 10
+L021,68d9b4246b6d6d5eb71c1db5ece9733db00bd9c0402b6ed5e91a0ff041f95f0c,OCR excerpt matched,PDF p. 596
+L022,39577c620dd15545a29f576566bf6f5485b077dd28c2b74e217a7689f4372b10,Normalized excerpt matched,"Quotes, Mike Morris MLA, immediately after Chief Derek Orr"
+L024,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 498
+L025,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 516
+L026,6f7a090d27e145b9f45d013377ca7fb73601e73fa83668dcc04a30361dd24721,Normalized excerpt matched,PDF p. 554
+R002,1389d9d5f3e3db880b96a74da2a0ea2d7d788a6f3022dd0e32852c7146feb3b2,Normalized excerpt matched,PDF p. 8
+R003,af98b22848de77fe6ec57ae0676808106d92492181abda5e0b303a9a539f6291,Normalized excerpt matched,PDF p. 6
+R004,33532853bf202f556aa96fca0fb9bbeeadc0651da2d1307c9a099325cb0752fc,Normalized excerpt matched,PDF p. 5
+R005,f0678d238f5a9fd09ae8c754b061af25adf8db6b739db6c6a10e481671f830f6,Normalized excerpt matched,PDF p. 5
+R007,6f9b886e27942eccd090912dc55f0df3719cceec3d90299fbc2b6ae3ec331409,Normalized excerpt matched,PDF p. 2
+R008,1389d9d5f3e3db880b96a74da2a0ea2d7d788a6f3022dd0e32852c7146feb3b2,Normalized excerpt matched,PDF p. 11
+R009,6f9b886e27942eccd090912dc55f0df3719cceec3d90299fbc2b6ae3ec331409,Normalized excerpt matched,PDF p. 18

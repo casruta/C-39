@@ -1,0 +1,20 @@
+project_id,date,axis,event,sources
+HYO,2014-10-17,policy,The chair of Ontario’s advisory council proposed retaining the transmission business and reducing ownership in distribution and Hydro One Brampton.,I001
+HYO,2015-04-11,commercial,The Power Workers’ Union later reported agreeing with the government and employers on a compensation framework with a fallback if an offering did not proceed.,I008|I009
+HYO,2015-04-16,policy,Ontario announced a staged offering of Hydro One with a CAD 4 billion infrastructure earmark. The 2015 budget envisaged selling up to 60%.,I002|I003|I004
+HYO,2015-10-29,policy,The Financial Accountability Office reported that the government had not announced a specific timetable for subsequent sales.,I005
+HYO,2015-11-05,commercial,The initial public offering closed with 81.1 million base shares at CAD 20.50 each. Ontario sold existing shares. The parties signed a governance agreement distinguishing investor and management roles.,I010|I011|I012|I056
+HYO,2015-11-12,commercial,Ontario reported CAD 1.83 billion gross IPO proceeds after the underwriters exercised their option. The Province retained about 84%.,I013|I014|I056
+HYO,2016-04-29,commercial,"After the second offering and its over-allotment closed, Ontario held about 70.1%.",I017|I018
+HYO,2016-07-12,commercial,Ontario and First Nations representatives announced an agreement in principle. A collective purchase depended on ratification and the level of participation.,I019|I020|I021|I053|I054|I055
+HYO,2016-09,judicial,CUPE Ontario reported serving notice of intent in September.,I023
+HYO,2016-12-07,judicial,CUPE Ontario announced the filing of a misfeasance suit. The plaintiffs sought damages and declaratory relief.,I022|I023|I024|I025
+HYO,2017-05-17,commercial,The final public offering closed at CAD 23.25 per share for 120 million shares. Ontario held 49.9% and said it had exceeded its broad CAD 9 billion objective.,I026|I027|I028|I029
+HYO,2017-08-14,judicial,Ontario’s Superior Court struck the claim under Rule 21 and dismissed the action.,I030|I031|I032
+HYO,2017-12,commercial,Ontario sold about 14 million shares to OFN Power Holdings LP. The Province retained about 47.4%. Hydro One received none of the sale proceeds.,I033|I034|I035|I037|I057
+HYO,2018-02-12,policy,The Financial Accountability Office distinguished cash and non-cash amounts and modelled a financing alternative using provincial debt.,I038|I039|I040|I041|I042|I043|I058
+HYO,2018-03-19,judicial,The Court of Appeal heard CUPE’s appeal with the other plaintiffs.,I030|I044
+HYO,2018-03-27,judicial,"The Court of Appeal upheld dismissal. The pleaded facts could not support an inference of bad faith. The respondents were entitled to CAD 15,000 in appeal costs.",I045|I046|I047|I059
+HYO,2018-08-15,policy,Ontario announced that the Hydro One Accountability Act provisions required approval by the Management Board of Cabinet for the new compensation framework and future changes.,I048
+HYO,2026-02-12,policy,Hydro One’s 2025 annual discussion described a statutory restriction on provincial sales below 40% of a voting class and the Province’s continuing influence over shareholder votes.,I049|I050
+HYO,2026-09-30,commercial,Hydro One reported that the Province held about 47.1% at quarter end. Management used information available on 9 November 2026.,I051|I052

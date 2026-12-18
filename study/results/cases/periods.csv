@@ -1,0 +1,11 @@
+table,period,records,files
+events,Trudeau,486,26
+events,Carney,84,19
+events,boundary,5,5
+events,unknown,0,0
+events,pre-period,224,23
+actions,Trudeau,299,26
+actions,Carney,8,6
+actions,boundary,0,0
+actions,unknown,0,0
+actions,pre-period,129,20

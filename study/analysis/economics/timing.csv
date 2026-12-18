@@ -1,0 +1,7 @@
+model_date,construction_billion_CAD,utilization,after_20_years,long_term_rate_percent,early_service,late_service,early_npv,late_npv,late_less_early,unit,sources
+2020-12-08,12.6,reference,contract,8.0,2022-12-31,2023-12-31,1500,400,-1100,million CAD,E045|E046|E047
+2020-12-08,12.6,reference,contract,8.5,2022-12-31,2023-12-31,600,-400,-1000,million CAD,E045|E046|E047
+2020-12-08,12.6,reference,contract,9.0,2022-12-31,2023-12-31,-200,-1200,-1000,million CAD,E045|E046|E047
+2020-12-08,12.6,reference,cost of service,8.0,2022-12-31,2023-12-31,-500,-1200,-700,million CAD,E045|E046|E047
+2020-12-08,12.6,reference,cost of service,8.5,2022-12-31,2023-12-31,-1100,-1800,-700,million CAD,E045|E046|E047
+2020-12-08,12.6,reference,cost of service,9.0,2022-12-31,2023-12-31,-1700,-2400,-700,million CAD,E045|E046|E047

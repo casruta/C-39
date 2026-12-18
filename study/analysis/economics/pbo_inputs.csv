@@ -1,0 +1,13 @@
+model_date,service_date,construction_billion_CAD,utilization,after_20_years,long_term_rate_percent,system_npv,unit,sources
+2020-12-08,2022-12-31,12.6,reference,contract,8.0,1500,million CAD,E045|E047
+2020-12-08,2022-12-31,12.6,reference,contract,8.5,600,million CAD,E045|E047
+2020-12-08,2022-12-31,12.6,reference,contract,9.0,-200,million CAD,E045|E047
+2020-12-08,2022-12-31,12.6,reference,cost of service,8.0,-500,million CAD,E045|E047
+2020-12-08,2022-12-31,12.6,reference,cost of service,8.5,-1100,million CAD,E045|E047
+2020-12-08,2022-12-31,12.6,reference,cost of service,9.0,-1700,million CAD,E045|E047
+2020-12-08,2023-12-31,12.6,reference,contract,8.0,400,million CAD,E046|E047
+2020-12-08,2023-12-31,12.6,reference,contract,8.5,-400,million CAD,E046|E047
+2020-12-08,2023-12-31,12.6,reference,contract,9.0,-1200,million CAD,E046|E047
+2020-12-08,2023-12-31,12.6,reference,cost of service,8.0,-1200,million CAD,E046|E047
+2020-12-08,2023-12-31,12.6,reference,cost of service,8.5,-1800,million CAD,E046|E047
+2020-12-08,2023-12-31,12.6,reference,cost of service,9.0,-2400,million CAD,E046|E047

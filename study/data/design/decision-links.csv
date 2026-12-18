@@ -1,0 +1,21 @@
+project_id,event_id,decision,items,decision_type,authority,treatment,limits
+NG,E-ab2d85b04aae,Provincial equivalency agreement,R2-08,procedure,Canada,qualified,Judgment displaced a waiver and required a provincial decision. No provincial power to veto the federal work is inferred.
+NG,E-6fe2fd9abee2,Federal approval and certificates,R2-03|R2-04|R2-05|R2-06,authorization,Canada,qualified,One joint remedy. The controlling defect concerned Crown consultation. The court left Cabinet a choice.
+EAS,E-a676a365360d,Recusal and hearing adjournment,R2-23|R2-24,procedure,Canada,qualified,One ruling resolved overlapping motions. A successor panel restarted review. The applicants later withdrew.
+TMX,E-a37c0fff0546,Federal expansion approval,R2-10|R2-11,authorization,Canada,qualified,One joint remedy on two grounds. Marine review and renewed consultation overlapped. The project entered service.
+TMX,E-c0fc82d0689b,West Alternative,R2-14,design,Canada,qualified,Coldwater supported this route while declining support for the project. The sponsor sought the variance.
+KXL,E-53e55697a7a0,Record of decision and injunction,R2-30,authorization,US,qualified,The 2019 presidential permit superseded the authority. The 2021 revocation was separate.
+KXL,E-92c7de859fab,Water crossings under Nationwide Permit 12,R2-32,authorization,US,qualified,The US court narrowed the remedy. The Supreme Court stayed it for other projects.
+PNW,E-2fe64c33be71,Consultation list,R2-33,procedure,Canada,qualified,The agency identified shared salmon concerns. Its expansion of participation preceded approval.
+FRO,E-76c0602d4e90,North pit conditions,R2-28,design,Canada,qualified,The provincial approval form took up elements of joint commitments. Implementation is unverified.
+GRM,E-ef76e29012e6,Provincial mine denial,R1-05|R1-07,authorization,Canada,qualified,One panel report. Economic objections affected the weight of benefits. Trout and water concerns supplied independent reasons.
+GRM,E-fdbd337253d2,Federal review applications,R1-08,procedure,Canada,limited,The docket establishes grants to two Nations. The precise terms and effect of later corrections remain open.
+AJX,E-be2d0d07ffe2,Provincial certificate refusal,R1-02,authorization,Canada,qualified,Ministers expressly considered the assessment and cultural effects. Other grounds remained.
+MR2,E-c2d5697f93a4,Adjournment,R1-13,procedure,Canada,qualified,This ruling changed hearing dates. A later request during the pandemic failed.
+MR2,E-80aa8e0dbcfa,Admission of employee statements,R1-15,evidence,Canada,qualified,Supportive labour initiative. Employee statements were admitted. Union narration was excluded.
+MR2,E-f6cae68a1331,Review board report,R1-16|R1-17,recommendation,Canada,qualified,The Board considered QIA evidence about mitigation. Agreement with WWF on emission targets concerned existing activity. Distinct issues in one report.
+MR2,E-a45bd2da6d7d,Ministers accept the recommendation,R1-18,authorization,Canada,qualified,Ministers cited joint Inuit recommendations. This decision concerns only the northern expansion.
+NPU,E-f4d542560854,Further assessment required,R1-25,procedure,Canada,qualified,The minister ordered the requested report citing shared concerns. The statutory deadline for the existing outfall already applied.
+OST,E-c5c73242be6b,Wind approval revoked on remittal,R1-30,authorization,Canada,qualified,The tribunal found proposed mitigation inadequate. Another participant also sought revocation.
+KIN,E-115258a8c148,Notice of termination to host,R1-28,commercial,Canada,qualified,The negative host Nation vote engaged a prior sponsor undertaking. This changed the site decision. The obligation to manage waste continued.
+CLY,E-e6d62290e06e,Survey authorization quashed,R2-01,authorization,Canada,qualified,Three appellants shared relief. The survey authorization was distinct from any later development.

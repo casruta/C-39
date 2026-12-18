@@ -1,0 +1,60 @@
+Checking analysis/receipts.py
+Required metadata present and local snapshot hashes match.
+3505/3505 receipts verified, 1406 distinct byte streams, 1374 AB or CA register entries, 0 unresolved.
+Checking analysis/audit_registries.py --raw sources/local/raw
+Canadian price vectors {'cpi': Decimal('164.2'), 'gfcf': Decimal('139.7')}
+NRCan flows {(2017, 2020): {'added': 447, 'completed': 234, 'interrupted': 94, 'other_removals': 81, 'opening': 421, 'closing': 459, 'includes_holds': 0}, (2021, 2024): {'added': 445, 'completed': 178, 'interrupted': 144, 'other_removals': 78, 'opening': 459, 'closing': 504, 'includes_holds': 1}}
+NRCan active workbooks 474 636589.064640250 CAD million {'records': 474, 'paired': 384, 'paired_prior_m': Decimal('432493.012105710'), 'paired_current_m': Decimal('448576.760000000'), 'higher': 69, 'lower': 37, 'crossed_up': 6, 'crossed_down': 0}
+Display precision check status In Review 100 133555.49999999999987 -> 133555.500000000
+NRCan >100 {'base_records': 474, 'above': 359, 'at_boundary': 12, 'percent_records': Decimal('75.7'), 'above_bn': Decimal('630.226'), 'percent_value': Decimal('99.0')}
+National map subset Counter({'point': 295, 'line': 23}) Counter({'Energy': 172, 'Mining': 127, 'Forest': 19}) omitted workbook geometry labels Counter({'blank': 104, 'Point': 44, 'Line': 8})
+IAAC Completed 5079 2026-09-21
+IAAC In progress 1173 2026-09-22
+IAAC Terminated 348 2026-09-18
+IAAC terminations started under Trudeau, last updated under Carney 74
+IAAC Terminated by start {'Trudeau': 267, 'pre-period': 55, 'Carney': 26}
+B.C. {'base': 648, 'missing_cost_base': 44, 'records': 648, 'involvement': 43, 'statements': 20, 'both': 20} {'base': 648, 'missing_cost_base': 44, 'records': 200, 'involvement': 32, 'statements': 15, 'both': 15}
+Alberta {'history_ids': 3739, 'history_rows': 141647, 'keyed_rows': 113006, '11_year_ids': 3637, '10_year_ids': 3383, 'history_only': 110, 'feed_only': 8, 'feed_only_cancelled': 2} overlap 3383 latest unkeyed 2016-03-31
+exception 1985 2017-05 2017-07 gaps [] unlinked Unlinked []
+exception 3479 2017-06 2017-07 gaps [] unlinked Unlinked []
+exception 4423 2021-01 2025-12 gaps ['2023-11', '2023-12', '2024-01'] timing conflict Cancelled [('2021-01', 'Proposed'), ('2023-11', 'Cancelled')]
+exception 12183 2026-07 2026-11 gaps [] entry conflict Under Construction [('2026-07', 'Under Construction')]
+Alberta first proposed above 100 186 eligible 36 134 Counter({('next month', 'Completed'): 62, ('active', 'Proposed'): 53, ('active', 'Under Construction'): 40, ('next month', 'Cancelled'): 14, ('same month', 'Completed'): 7, ('same month', 'Cancelled'): 6, ('unlinked', 'Unlinked'): 2, ('timing conflict', 'Cancelled'): 1, ('entry conflict', 'Under Construction'): 1})
+('agreed', 'all', 0, 36) {'calendar_eligible': 134, 'known_early_exits_removed': 0, 'denominator': 134, 'cancelled': 6, 'completed': 25, 'no_terminal_label': 100, 'unresolved': 3, 'lower_pct': Decimal('4.5'), 'upper_pct': Decimal('6.7')}
+('agreed', 'all', 12, 36) {'calendar_eligible': 134, 'known_early_exits_removed': 2, 'denominator': 132, 'cancelled': 5, 'completed': 24, 'no_terminal_label': 100, 'unresolved': 3, 'lower_pct': Decimal('3.8'), 'upper_pct': Decimal('6.1')}
+('agreed', 'all', 12, 48) {'calendar_eligible': 123, 'known_early_exits_removed': 1, 'denominator': 122, 'cancelled': 11, 'completed': 32, 'no_terminal_label': 76, 'unresolved': 3, 'lower_pct': Decimal('9.0'), 'upper_pct': Decimal('11.5')}
+('qualified', 'all', 12, 48) {'calendar_eligible': 123, 'known_early_exits_removed': 1, 'denominator': 122, 'cancelled': 9, 'completed': 31, 'no_terminal_label': 76, 'unresolved': 6, 'lower_pct': Decimal('7.4'), 'upper_pct': Decimal('12.3')}
+('log', 'all', 12, 48) {'calendar_eligible': 123, 'known_early_exits_removed': 1, 'denominator': 122, 'cancelled': 12, 'completed': 32, 'no_terminal_label': 76, 'unresolved': 2, 'lower_pct': Decimal('9.8'), 'upper_pct': Decimal('11.5')}
+('next', 'all', 12, 48) {'calendar_eligible': 123, 'known_early_exits_removed': 1, 'denominator': 122, 'cancelled': 11, 'completed': 32, 'no_terminal_label': 77, 'unresolved': 2, 'lower_pct': Decimal('9.0'), 'upper_pct': Decimal('10.7')}
+Alberta broad proposed 1301 movement {'entered_above_now_below': 2, 'first_cost_missing_later_above': 22, 'first_at_or_below_later_above': 16, 'first_above_last_missing': 21, 'initial': 186, 'last': 201}
+Alberta >100 through 2025 {'through_2025': 175, 'cpi': 199, 'gfcf': 206}
+Candidate pools {9: 11, 10: 42, 11: 160, 12: 37}
+Raw originals 212 SHA-256 of sorted checksum list e1d07d4d69eee976a45ebeb822d8abbe87769d2f04354673bf8a776ace521ed3
+Tables 30 non-key cells compared 10029
+Recalculation agrees with the checked tables.
+Checking analysis/audit_awards.py --raw sources/local/raw
+initial including corrections 45 entries, 24 files, CAD 4837715.73
+additional review proceedings 6 entries, 4 files, CAD 84363.59
+all linked orders 51 entries, 24 files, CAD 4922079.32
+Awards agree at clause, payee, proceeding and summary level.
+Checking analysis/audit_mine.py --pdf sources/local/cases --fx sources/local/raw/FXA.json
+I-6, lease / funding / aggregate royalties [Decimal('73.1'), Decimal('65.6'), Decimal('27.6')]
+II-7 anomalies {'2025': Decimal('11.2'), '2026': Decimal('11.2'), '2034': Decimal('93.2'), '2035': Decimal('114.2'), '2036': Decimal('117.5'), '2037': Decimal('112.3')}
+2025 consolidated net revenue US$M 587.1 nominal approximation C$M 820.65
+2024 consolidated net revenue US$M 614.0 nominal approximation C$M 841.06
+All checked tables agree.
+Checking analysis/audit_economics.py --tables analysis/economics --raw sources/local/cases
+166 references match their hashes, 60 distinct originals.
+Mainline bbl/day {'before2024': Decimal('324046.37'), 'after2024': Decimal('669152.92'), 'pre12': Decimal('341728.13'), 'post12': Decimal('693811.56'), '9m2025': Decimal('745891.74'), '9m2026': Decimal('805866.73'), 'archive2023': Decimal('346128.56'), '2023': Decimal('348010.48'), '2024': Decimal('555060.32'), '2025': Decimal('761365.09')}
+Existing Keystone bbl/day 585097.53
+PBO 2020 paired changes, CAD millions [-1100, -1000, -1000, -700, -700, -700]
+PBO 2022 displayed levels give -1100, printed change -1200, CAD millions.
+APMC nominal net, CAD thousands -1320016
+108 measures and 41 calculated results.
+1745 cells across 16 output files.
+Recalculated quantities match the checked outputs.
+Checking analysis/audit_generation.py
+N156 288 rows from 577621 to 577908
+N157 4343 rows from 586164 to 590506
+N158 4417 rows from 656460 to 660876
+Positive TVS1 hourly reports in 2022 3345 of 8760

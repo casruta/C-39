@@ -1,0 +1,51 @@
+project_id,measure,value,unit,currency,basis,as_of,geography,scope,sources
+GRM,Coal benchmark low,100,USD/tonne,USD,Benga scenario in panel report,2021-06-17,AB,No lower-quality product pricing,K006|K013|K023
+GRM,Alberta tax low,6,million CAD/year,CAD,Benga scenario in real 2019 CAD,2021-06-17,AB,Annual average confirmed in original table. Panel doubts reliability,K007|K011|K012|K013|K014|K019|K026|K027|K070|K071
+GRM,Federal tax low,10,million CAD/year,CAD,Benga scenario in real 2019 CAD,2021-06-17,CA,Annual average confirmed in original table. Panel doubts reliability,K007|K011|K012|K013|K015|K019|K026|K027|K070|K073
+GRM,Alberta royalty low,3,million CAD/year,CAD,Benga scenario in real 2019 CAD,2021-06-17,AB,Annual average confirmed in original table. Panel doubts reliability,K007|K011|K012|K013|K016|K019|K026|K027|K070|K075
+GRM,Coal benchmark reference,140,USD/tonne,USD,Benga scenario in panel report,2021-06-17,AB,No lower-quality product pricing,K006|K013|K023
+GRM,Alberta tax reference,19,million CAD/year,CAD,Benga scenario in real 2019 CAD,2021-06-17,AB,Annual average confirmed in original table. Panel doubts reliability,K007|K011|K012|K013|K014|K019|K026|K027|K070|K071
+GRM,Federal tax reference,28,million CAD/year,CAD,Benga scenario in real 2019 CAD,2021-06-17,CA,Annual average confirmed in original table. Panel doubts reliability,K007|K011|K012|K013|K015|K019|K026|K027|K070|K073
+GRM,Alberta royalty reference,30,million CAD/year,CAD,Benga scenario in real 2019 CAD,2021-06-17,AB,Annual average confirmed in original table. Panel doubts reliability,K007|K011|K012|K013|K016|K019|K026|K027|K070|K075
+GRM,Coal benchmark high,200,USD/tonne,USD,Benga scenario in panel report,2021-06-17,AB,No lower-quality product pricing,K006|K013|K023
+GRM,Alberta tax high,38,million CAD/year,CAD,Benga scenario in real 2019 CAD,2021-06-17,AB,Annual average confirmed in original table. Panel doubts reliability,K007|K011|K012|K013|K014|K019|K026|K027|K070|K071
+GRM,Federal tax high,57,million CAD/year,CAD,Benga scenario in real 2019 CAD,2021-06-17,CA,Annual average confirmed in original table. Panel doubts reliability,K007|K011|K012|K013|K015|K019|K026|K027|K070|K073
+GRM,Alberta royalty high,65,million CAD/year,CAD,Benga scenario in real 2019 CAD,2021-06-17,AB,Annual average confirmed in original table. Panel doubts reliability,K007|K011|K012|K013|K016|K019|K026|K027|K070|K075
+GRM,GDP supported by construction,163,million CAD,CAD,Input-output forecast reported to panel,2021-06-17,AB,Component of total. Unit from para 3043. No verified price base,K001|K018|K025
+GRM,GDP supported by operations,95,million CAD/year,CAD,Input-output forecast reported to panel,2021-06-17,AB,CAD inferred from same table and para 3043. No verified price base,K002|K018|K025
+GRM,Employment supported by construction,1165,person-years,,Input-output forecast reported to panel,2021-06-17,AB,Including supplier and induced effects,K003|K005|K025
+GRM,Employment supported by operations,610,person-years/year,,Input-output forecast reported to panel,2021-06-17,AB,Including supplier and induced effects,K004|K005|K025
+GRM,GDP supported by construction,47,million CAD,CAD,Input-output forecast reported to panel,2021-06-17,BC,Component of total. Unit from para 3043. No verified price base,K001|K018|K025
+GRM,GDP supported by operations,38,million CAD/year,CAD,Input-output forecast reported to panel,2021-06-17,BC,CAD inferred from same table and para 3043. No verified price base,K002|K018|K025
+GRM,Employment supported by construction,370,person-years,,Input-output forecast reported to panel,2021-06-17,BC,Including supplier and induced effects,K003|K005|K025
+GRM,Employment supported by operations,250,person-years/year,,Input-output forecast reported to panel,2021-06-17,BC,Including supplier and induced effects,K004|K005|K025
+AJX,Study copper recovery,85.9,percent,,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K063|K056|K065
+AJX,Study gold recovery,85.1,percent,,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K064|K056|K065
+AJX,Mill feed,426293,thousand tonnes,,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K042|K056|K065
+AJX,Model life,18,years,,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K042|K056|K065
+AJX,Produced copper,2312.771,million lb,,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K043|K056|K065
+AJX,Produced gold,2240,thousand oz,,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K043|K056|K065
+AJX,Payable copper,2214.7,million lb,,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K053|K056|K065
+AJX,Payable gold,2165.7,thousand oz,,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K053|K056|K065
+AJX,Payable silver,1167.2,thousand oz,,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K053|K056|K065
+AJX,Long-run copper,3.21,USD/lb,USD,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K044|K056|K065
+AJX,Long-run gold,1200,USD/oz,USD,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K045|K056|K065
+AJX,Long-run silver,16,USD/oz,USD,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K046|K056|K065
+AJX,Study revenue,9806.3,million USD,USD,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K048|K056|K065
+AJX,Study EBITDA,4158.7,million USD,USD,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K048|K056|K065
+AJX,Study pre-tax NPV at 8%,429.4,million USD,USD,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K049|K056|K065
+AJX,Study after-tax NPV at 8%,215.6,million USD,USD,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K050|K056|K065
+AJX,Study operating expense,5648,million USD,USD,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K051|K056|K065
+AJX,Study offsite expense,1116,million USD,USD,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K051|K056|K065
+AJX,Study income taxes,718,million USD,USD,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K051|K056|K065
+AJX,Study capital,1666,million USD,USD,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K052|K056|K065
+AJX,Study cost exchange rate,1.2,CAD/USD,,"2016 technical report, whole mine",2016-02-19,BC,LOM model or stated long-run assumption. No additionality claim,K047|K056|K065
+GRM,Alberta tax NPV8 low,33,million CAD,CAD,"Benga IR6.3(b), 2019 dollars, 8% discount",2020-03,AB,Subsequent panel questioned feasibility model. Currency per panel,K072|K070|K078|K007|K011|K012
+GRM,Federal tax NPV8 low,49,million CAD,CAD,"Benga IR6.3(b), 2019 dollars, 8% discount",2020-03,CA,Subsequent panel questioned feasibility model. Currency per panel,K074|K070|K078|K007|K011|K012
+GRM,Alberta royalty NPV8 low,26,million CAD,CAD,"Benga IR6.3(b), 2019 dollars, 8% discount",2020-03,AB,Subsequent panel questioned feasibility model. Currency per panel,K076|K070|K078|K007|K011|K012
+GRM,Alberta tax NPV8 reference,126,million CAD,CAD,"Benga IR6.3(b), 2019 dollars, 8% discount",2020-03,AB,Subsequent panel questioned feasibility model. Currency per panel,K072|K070|K078|K007|K011|K012
+GRM,Federal tax NPV8 reference,190,million CAD,CAD,"Benga IR6.3(b), 2019 dollars, 8% discount",2020-03,CA,Subsequent panel questioned feasibility model. Currency per panel,K074|K070|K078|K007|K011|K012
+GRM,Alberta royalty NPV8 reference,187,million CAD,CAD,"Benga IR6.3(b), 2019 dollars, 8% discount",2020-03,AB,Subsequent panel questioned feasibility model. Currency per panel,K076|K070|K078|K007|K011|K012
+GRM,Alberta tax NPV8 high,274,million CAD,CAD,"Benga IR6.3(b), 2019 dollars, 8% discount",2020-03,AB,Subsequent panel questioned feasibility model. Currency per panel,K072|K070|K078|K007|K011|K012
+GRM,Federal tax NPV8 high,411,million CAD,CAD,"Benga IR6.3(b), 2019 dollars, 8% discount",2020-03,CA,Subsequent panel questioned feasibility model. Currency per panel,K074|K070|K078|K007|K011|K012
+GRM,Alberta royalty NPV8 high,452,million CAD,CAD,"Benga IR6.3(b), 2019 dollars, 8% discount",2020-03,AB,Subsequent panel questioned feasibility model. Currency per panel,K076|K070|K078|K007|K011|K012

@@ -1,0 +1,13 @@
+# Independent review
+
+Use only review_items.csv (the factual questions), screen.csv (project keys) and evidence.csv from this packet and the original documents or related primary public records. Original files are in ../A/raw, ../B/raw etc by source_id with a file extension. Use ONLY those raw subdirectories to consult other groups until submitting. Do not look at the other groups' draft decisions, codes or analysis. Do not use shared browser or git. Work inside this folder. Read the evidence and inspect operative documents, paying particular attention to party names, disposition and timing. Disclose if any previous communication could have influenced you.
+
+1. Return ratings.csv with columns item,grade,scope,reason,sources. One rating for each numbered specific request or action. Rate only the immediate step. Record appeal, cure, independent sufficient grounds and alternatives in reason. Use sources in A001|A003 format from the packet, include meaningful pinpoints in reason if you consulted other pages. Use concise writing. scope values are authorization, procedure, evidence, design, physical, contract, commercial, other, uncertain. Grade using these six values following lines 341–347 in protocol/research-plan.md.
+- direct when the action obtained operative relief or directly triggered a binding step. Identify the action that succeeded. Distinguish a procedural win from denial of the proposal.
+- substantial when the decision-maker explicitly relied on a material submission or negotiated condition traceable to the actor.
+- contributory when the evidence links this action to a specific, corroborated change alongside other causes.
+- uncertain if participation is shown but the connection remains unresolved even if the ultimate result aligned with the participant.
+- none if that particular objective failed or was denied.
+- unassessed when there is no disposition or no basis in the evidence to judge this question.
+2. Return eligibility.csv with project_id,screen,reason,sources using screen values eligible, indeterminate, excluded, context. Evaluate strict nominal first announced original domestic capex > CAD 100m as in the protocol. Context for a closure or legal comparator. Do not assume the first available cost is the original. Supplement with own searching if necessary. Include every file in screen.csv.
+3. Provide review.md noting limitations, the most material adverse case for any claimed intervention, and separate commercial links and attribution. Include any primary eligibility or wrong-party concerns. Use complete sentences. Keep your independent results fixed after submission. No communication with others before submitting. By 01:37 UTC.

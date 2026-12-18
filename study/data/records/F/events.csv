@@ -1,0 +1,41 @@
+project_id,date,axis,event,sources
+ACE,2025-05,commercial,First dated month in the retrospective Alberta history for this ID. Public listing date unverified.,F008
+ACE,2026-05-20,commercial,Three partners announce ACE. Keyera subsequently identifies May as the sanction month,F001|F002|F006|F009
+ACE,2026-05-20,construction,Keyera reports land clearing and forecasts service in mid-2028,F005
+ACE,2026-11-10,commercial,Keyera includes ACE among investments described as on schedule,F007
+EWC,2022-12-15,design,Two virtual meetings on proposals recorded in municipal staff report,F010
+EWC,2023-01-16,policy,Council endorses two peaking units and requests a report on grid decarbonization. Recorded vote eight in favour and two against,F021|F022|F034
+EWC,2023-01-16,design,Sponsor targets fourth quarter 2024 construction and December 2025 operation,F013
+EWC,2023-05-16,commercial,Capital Power reports procurement selection and a 2025 target,F024|F035
+EWC,2023-09-18,commercial,Final IESO procurement results report 106 MW nameplate and 81 to 100 MW seasonal contract capacities,F025
+EWC,2023,commercial,2023 annual report already targets 2026. Its growth spending table pools Ontario assets,F026
+EWC,2026-11-02,regulatory,Sponsor reports receipt of approval to operate in the Ontario market after quarter-end,F028
+EWC,2026-11-02,commercial,Third quarter report moves expected completion from Q3 to Q4 2026,F027
+EWC,2026-11-10,commercial,Sponsor announces commercial operation. Exact dispatch date unverified,F029|F030
+TRV,2018-05,commercial,First listing in Alberta monthly records,F043
+TRV,2021-06-23,construction,Developer and investor report that construction has started,F036|F037|F040
+TRV,2022,commercial,System operator identifies a 2022 launch. Registry completion month is November,F042|F043
+TRV,2026-03,commercial,AESO publishes retrospective listing in the 2025 statistical report,F042
+MGP,2010-12,regulatory,NEB finds the original project in the public interest,F046
+MGP,2015-11-09,regulatory,Interim extension for the pipeline and part of the gathering system,F047
+MGP,2016-06-02,regulatory,Board decides to grant sunset extensions through 2022 subject to required approvals for the pipeline,F052|F053|F054|F055
+MGP,2016-09-23,policy,Governor in Council approves amending order,F056
+MGP,2016-09-26,regulatory,Board transmits order extending the pipeline deadline to December 31 2022,F057
+MGP,2017,commercial,Imperial decides to stop at this time and writes down its interest,F067|F068|F069
+MGP,2017-12-28,commercial,Alberta records joint venture dissolution. Specific date rests on the registry,F066
+GEN,2013-12-05,design,Capital Power announces a joint venture for up to 1050 MW,F075
+GEN,2015-01-08,regulatory,Partners announce major approvals and a 1060 MW design with planned site preparation in mid-2015,F076|F077|F079
+GEN,2016,commercial,Annual report makes timing contingent on market certainty and need,F080
+GEN,2019,commercial,Development remains dependent on new generation demand in the 2019 report,F081
+GEN,2020,commercial,Both partners decide against pursuing units 4 and 5 in the first quarter,F082|F083|F084|N147
+GEN,2020-07-03,regulatory,The Alberta Utilities Commission rescinded the approvals at the sponsor’s request.,F090|N148
+GEN,2020-07-30,commercial,Company reports arbitration over exit costs,F089
+GEN,2021,commercial,Settlement and partial impairment reversal reflect expected reuse in a separate repowering investment,F085|F086|F091
+SUN,2018-04-16,commercial,Aurora announces an industrial greenhouse at Medicine Hat,F093|F094
+SUN,2019,construction,In the quarter to December the issuer defers work to align production with demand,F096|F097
+SUN,2020-05,commercial,Alberta stage label becomes cancelled but description still contemplates partial build,F106
+SUN,2020-09-25,commercial,MD&A still includes a plan for the first six rooms,F098
+SUN,2021,commercial,FY2021 filing reports a halt during the fiscal year and a fair value impairment,F099|F100|F101
+SUN,2022-08-25,commercial,Aurora subsidiary acquires 50.1 percent controlling interest in Bevo,F121|F122
+SUN,2023-07-21,commercial,Transfer to controlled Bevo through a subsidiary. Two potential payments depend on milestones,F102|F103|F121|F123|F124
+SUN,2024-06-20,commercial,Issuer discloses annual carrying cost reduction and discusses reuse for plant propagation,F104|F105

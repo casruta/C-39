@@ -1,0 +1,16 @@
+Independent English reading of the 153-line article draft, 17 December 2026
+
+I read the output of python -B docs/analysis/tools/check_openings.py reports/projects/README.md before the complete article. I assessed the text as a reader. I did not audit outside records.
+
+Opening sentences
+I could identify nine proposals stopped by public authorities, a decisive site vote, contested court orders, two completed pipelines and the limits on timing and valuation. The first sentence missed the five developer withdrawals. All 17 case paragraphs opened with labels, so reading those opening sentences alone did not tell me what happened in each case. I recommend a short outcome sentence for each case.
+
+Full account
+Nine proposals ended with public action. Ontario’s tribunal revoked the Ostrander Point approval after the Field Naturalists’ appeal. In Clyde River the Hamlet and co-appellants won cancellation of a survey authorization. Cabinet chose to reject Northern Gateway after the court reopened the matter. B.C. refused Ajax and Morrison. Alberta’s panel denied the Grassy Mountain mine. Federal ministers declined Kiggavik at that time and rejected the Mary River expansion while the mine remained open. Quebec and Ottawa refused Énergie Saguenay.
+
+Of five withdrawals, Ontario Power Generation’s promise made the Saugeen Ojibway Nation vote decisive for that site. The Energy East motions explained the hearing restart. The later withdrawal had other potential causes. TC Energy terminated Keystone XL after the US President revoked the permit. Teck withdrew Frontier before Cabinet ruled and PETRONAS cited market conditions after approval. Trans Mountain and Coastal GasLink entered service. Northern Pulp was a mill closure.
+
+Interpretation and corrections
+The split adds to 17. The 12 decisions include several steps on one file, not 12 further projects. Clarify the 19-file review within the larger pool of 27. Nine plus five less two shared decisions gives 12. The 188-day and 10.5-day gaps reconcile. Neither measures the effect of a specific objection. Northern Gateway’s $23.742 billion difference reconciles and is conditional on the sponsor’s assumptions.
+
+Describe the two revocations as the last steps, since Northern Gateway also lost approval earlier. Distinguish the $86,441.39 reimbursement from total costs. Name the wind farm and mine in key findings. Define LNG on first use. Avoid reading the named opponents as the cause of all 14 outcomes.

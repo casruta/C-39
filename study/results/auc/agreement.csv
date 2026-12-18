@@ -1,0 +1,5 @@
+field,records,agree,disagreements,agreement_pct,kappa_unweighted
+outcome,51,51,0,100.0,1.000
+organized,51,50,1,98.0,0.961
+target,51,47,4,92.2,0.523
+concern,51,50,1,98.0,0.963

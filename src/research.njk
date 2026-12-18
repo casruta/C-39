@@ -1,0 +1,61 @@
+---
+layout: base.njk
+pagination:
+  data: research
+  size: 1
+  alias: researchPage
+  addAllPagesToCollections: true
+permalink: "/posts/canadian-development-projects/{{ researchPage }}/"
+eleventyComputed:
+  title: "{% if researchPage == 'data' %}Data: Bill C-39: Who’s standing in the way of Canadian projects?{% else %}Sources: Bill C-39: Who’s standing in the way of Canadian projects?{% endif %}"
+---
+<article class="research" data-view="{{ researchPage }}">
+  <header class="page-header post-header">
+    <h1>{{ title }}</h1>
+    <p class="post-subtitle"><a href="../">Return to the article</a></p>
+    <nav class="research-mobile" aria-label="Research material">
+      <a href="../data/"{% if researchPage == 'data' %} aria-current="page"{% endif %}>Data</a>
+      <a href="../sources/"{% if researchPage == 'sources' %} aria-current="page"{% endif %}>Sources</a>
+    </nav>
+  </header>
+  <div class="prose">
+    {% if researchPage == 'data' %}
+      <p id="finding"></p>
+      <details class="research-guide">
+        <summary>How to read and verify the data</summary>
+        <p>Each row links to the evidence behind it. An objection may change one decision without stopping construction. These 17 projects cannot tell us how often opposition stops projects across Canada.</p>
+        <p>Documented means a record supports the stated event. Inferred marks an interpretation. Unestablished means the record does not show that the group caused the result.</p>
+        <p id="reviewed"></p>
+        <p><a href="/posts/canadian-development-projects/data/review-report.md" hreflang="en" download>Review report</a> · <a href="/posts/canadian-development-projects/data/claims.csv" hreflang="en" download>Claim register</a> · <a href="/posts/canadian-development-projects/data/judicial-locators.csv" hreflang="en" download>Court references</a> · <a href="/posts/canadian-development-projects/data/receipts.csv" hreflang="en" download>Source checks</a></p>
+      </details>
+    {% else %}
+      <p>Search for a project, an organization or a reference code. Open a source to see its original wording, how it informed the analysis and which findings rely on it.</p>
+      <details class="research-guide">
+        <summary>What does this library cover?</summary>
+        <p>The study cites 803 passages from 333 document editions, including two judgments in one volume. The library also includes 136 Alberta records and four parliamentary links. The collection covers the 17 projects and selected comparisons.</p>
+        <p>Short excerpts help locate passages. Open the original to read the full context. A filing shows what a party asked for. The reasons and subsequent records establish what changed.</p>
+        <p><a href="#C345">Ostrander Point order</a> · <a href="#A214">Clyde River judgment</a> · <a href="https://github.com/casruta/casruta.github.io/blob/main/reports/projects/methods.md">Methods</a></p>
+      </details>
+    {% endif %}
+    <form id="filters" role="search">
+      <label><span>{% if researchPage == 'data' %}Dataset{% else %}Use in the study{% endif %}</span><select id="dataset"></select></label>
+      <label><span>Project or collection</span><select id="project"></select></label>
+      <label><span>Search</span><input type="search" id="query" placeholder="Name, keyword or code"></label>
+      <label><span>Sort by</span><select id="sort"></select></label>
+    </form>
+    <p id="scope"></p>
+    <div class="result-tools">
+      <strong id="total" role="status"></strong>
+      <button type="button" id="clear">Clear filters</button>
+      {% if researchPage == 'data' %}<a id="download" download>Download CSV</a>{% endif %}
+    </div>
+    <div id="results"></div>
+    <button id="more" hidden>Show more</button>
+    <p class="result-tools"><a href="#filters">Back to search</a>
+      {% if researchPage == 'data' %}<a href="../sources/">Browse sources</a>{% else %}<a href="../data/">Explore the data</a>{% endif %}
+    </p>
+    <noscript><a href="https://github.com/casruta/casruta.github.io/tree/main/reports/projects/sources/by-project">Read the project guides without JavaScript</a></noscript>
+  </div>
+</article>
+<script id="research-payload" type="application/json">{{ research[researchPage] | safe }}</script>
+<script type="module" src="/js/research.js?v={{ build }}"></script>

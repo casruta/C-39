@@ -1,0 +1,31 @@
+listing,base,missing_cost_base,screen,records,involvement,statements,both
+All,648,44,all,648,43,20,20
+All,648,44,>100m,200,32,15,15
+All,648,44,>250m,129,28,13,13
+All,648,44,>500m,82,22,9,9
+All,648,44,>1000m,46,14,5,5
+All,648,44,>5000m,7,4,1,1
+Completed,18,0,all,18,0,0,0
+Completed,18,0,>100m,5,0,0,0
+Completed,18,0,>250m,3,0,0,0
+Completed,18,0,>500m,3,0,0,0
+Completed,18,0,>1000m,2,0,0,0
+Completed,18,0,>5000m,0,0,0,0
+Construction started,241,6,all,241,8,3,3
+Construction started,241,6,>100m,79,4,2,2
+Construction started,241,6,>250m,47,2,1,1
+Construction started,241,6,>500m,28,2,1,1
+Construction started,241,6,>1000m,17,2,1,1
+Construction started,241,6,>5000m,3,2,1,1
+On hold,48,8,all,48,8,4,4
+On hold,48,8,>100m,22,8,4,4
+On hold,48,8,>250m,17,8,4,4
+On hold,48,8,>500m,15,6,3,3
+On hold,48,8,>1000m,6,3,0,0
+On hold,48,8,>5000m,0,0,0,0
+Proposed,341,30,all,341,27,13,13
+Proposed,341,30,>100m,94,20,9,9
+Proposed,341,30,>250m,62,18,8,8
+Proposed,341,30,>500m,36,14,5,5
+Proposed,341,30,>1000m,21,9,4,4
+Proposed,341,30,>5000m,4,2,0,0

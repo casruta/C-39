@@ -1,0 +1,96 @@
+project_id,measure,value,unit,currency,basis,as_of,geography,scope,sources
+GRM,Projected life,20,years,,Sponsor projection or plan,2014-09-29,AB,"Early project summary, 2018 to 2038",B111
+GRM,"Proposed average production, low",2,million clean tonnes/year,,Sponsor projection or plan,2014-09-29,AB,Early summary,B112
+GRM,"Proposed average production, high",4,million clean tonnes/year,,Sponsor projection or plan,2014-09-29,AB,Early summary,B112
+GRM,Maximum annual production,4.5,million tonnes/year,,Sponsor projection or plan,2021-06-17,AB,"Metallurgical coal, panel description",B005
+GRM,Approximate mine life,23,years,,Sponsor projection or plan,2021-06-17,AB,"Panel description, distinct from federal approximation",B005
+GRM,Approximate mine life,25,years,,Sponsor projection or plan,2021-08-06,AB,"Federal release, distinct from panel description",B043
+GRM,Approximate operations employment,400,workers,,Sponsor projection or plan,2021-06-17,AB,"Operating phase, headcount estimate",B007
+GRM,"Construction employment, strict lower bound",1500,person-years,,Sponsor projection exceeding this number,2021-06-17,AB|BC,"Both provinces, construction only",B008
+GRM,Initial drilling,46,boreholes,,Sponsor projection or plan,2023-08-31,AB,"All lands, application as reconstructed by regulator",B058|B118
+GRM,Initial drilling on public land,27,boreholes,,Sponsor projection or plan,2023-08-31,AB,Subset of original total,B119|B118
+GRM,Revised drilling,33,boreholes,,Sponsor projection or plan,2025-05-15,AB,"All lands, as considered by regulator",B060|B118
+GRM,Revised drilling on public land,14,boreholes,,Sponsor projection or plan,2025-05-15,AB,Subset of revised total,B060|B118
+GRM,"Revised production range, low",2,million tonnes/year,,Sponsor projection or plan,2025-11,AB,"Product coal, revised notice",B080
+GRM,"Revised production range, high",3.75,million tonnes/year,,Sponsor projection or plan,2025-11,AB,"Product coal, revised notice",B080
+GRM,Revised average production,2.5,million clean tonnes/year,,Sponsor projection or plan,2026-04,AB,"Revised concept, average",B082
+GRM,Revised anticipated life,26,years,,Sponsor projection or plan,2026-04,AB,Revised concept,B082
+GRM,Water volume requested,150,acre-feet/year,,Sponsor projection or plan,2026-04-27,AB,"Industrial use per Northback response, no allocation inferred",B089
+MR2,Southern development,18,million tonnes/year,,"Original proposal, federally approved",2012-12-03,NU,"Steensby route, separate from northern throughput",B120|B134|B194
+MR2,Northern base,4.2,million tonnes/year,,Underlying northern allowance,2018,NU,"Early Revenue Phase, truck and ship via Milne",B132|B487
+MR2,Temporary northern limit,6,million tonnes/year,,Separate temporary approval,2018-10-30,NU,Through 2019 before extensions,B132|B474
+MR2,Temporary northern renewal,6,million tonnes/year,,Separate renewal,2022-10-04,NU,Through end 2022,B124|B509
+MR2,Phase 2 northern proposal,12,million tonnes/year,,Requested ordinary annual volume,2022-01-24,NU,"Milne, inclusive of existing northern capacity",B133|B210
+MR2,Phase 2 make-up ceiling,14.4,million tonnes/year,,Requested one-year flexibility,2022-01-24,NU,"Only to make up shortfalls, subject to activity limits",B148|B210
+MR2,North Railway length,110,km,,Proposed,2022-05-13,NU,"Mine to Milne Port, assessed scope",B141
+MR2,Proposed carrier ceiling,168,ore carriers/season,,Closing submission,2022-01-24,NU,"Northern route, after revision. Carrier counts are distinct from one-way transits.",B209|B149
+MR2,Temporary northern sustaining limit,6,million tonnes/year,,Authorized until 31 December 2024,2023-11-17,NU,"Milne shipping, separate from limited stranded ore provision",B128
+MR2,Stranded ore shipping allowance,0.9,million tonnes/year,,"Upper bound, prior-year inventory only",2023-11-17,NU,2023 and 2024 shipping seasons only,B129
+MR2,Reverted northern limit,4.2,million tonnes/year,,Certificate reversion and affidavit,2026-05-14,NU,Trucking and shipping each governed by this same limit,B130|B131|B487|B618
+MR2,Modelled capital expenditure,1252.5,million CAD,CAD,"EcoTec June 2018 forecast in August addendum, price basis unresolved",2018-08,CA,"Northern build only, CAPEX 12 Mtpa, 2018–2021. Includes Nunavut.",B199|B200|B201|B203|B207
+MR2,Modelled direct construction employment,2891,FTE-years,,Sum of annual direct full-time equivalents in EcoTec scenario,2018-08,CA,"Northern build only, CAPEX 12 Mtpa, 2018–2021. Includes Nunavut. Labour attributed by permanent residence, irrespective of workplace.",B200|B204|B203|B206|B613
+MR2,Modelled capital expenditure,278.4,million CAD,CAD,"EcoTec June 2018 forecast in August addendum, price basis unresolved",2018-08,NU,"Northern build only, CAPEX 12 Mtpa, 2018–2021. Subset of Canadian total. Printed total retained. Annual values add to CAD 278.6 million.",B199|B200|B202|B203|B207|B614|B615|B616
+MR2,Modelled direct construction employment,575,FTE-years,,Sum of annual direct full-time equivalents in EcoTec scenario,2018-08,NU,"Northern build only, CAPEX 12 Mtpa, 2018–2021. Subset of Canadian total. Labour attributed by permanent residence, irrespective of workplace.",B200|B205|B203|B206|B613
+MR2,Original Milne Railway estimate recalled in 2026,910,million USD,USD,"Initial affidavit, retrospective 2018 rail estimate",2026-05-14,NU,Northern railway estimate. Coverage differs or is unreconciled with Canadian build scenario.,B481|B483|B484
+MR2,"Reported Milne Railway capital spending, strict lower bound",1.06,billion USD,USD,Debtors’ sworn claim exceeding this amount,2026-05-14,NU,"2017–2022 project spending, procurement geography, recoverability and overlap unresolved",B481|B489|B491|B492|B499|B500
+MR2,"Alternative southern infrastructure estimate, lower bound",4,billion USD,USD,"Initial affidavit, at least this much",2026-05-14,NU,"Steensby Railway and port, separate alternative",B481|B486|B496
+MR2,Ore hauled,4.2,million dry metric tonnes,,Baffinland 2025 annual report,2025,NU,"Mine to Milne via Tote Road, Fig. 4:20. Company reports compliance.",B450|B452|B453|B611|B612
+MR2,Ore shipped,4.34,million dry metric tonnes,,Baffinland 2025 annual report,2025,NU,"Milne, 29 July–9 October, Fig. 4:19. Apparent 0.14 million tonne difference from certificate ceiling despite company compliance label. Regulator treatment unresolved.",B451|B452|B453|B609|B610|B130|B618
+MR2,Ore carriers,49,ore carriers,,Baffinland 2025 annual report,2025,NU,Shipping season via Milne,B451
+MR2,"Reported workforce reduction, strict lower bound",20,percent,,Retrospective corporate disclosure exceeding this value,2024,CA,"Debtors’ cost measures, no Phase 2 attribution or Nunavut-specific allocation",B497
+MR2,Approximate Inuit employment,300,workers,,QIA and NTI statement,2026-05-26,NU,"Existing Mary River operation, no expansion jobs inferred",B238
+MR2,Pre-sale advance ceiling,300,million USD,USD,"Contract maximum, subject to rail milestones",2020-12-09,CA,"Nunavut Iron Ore and Glencore, conditional funding. Includes received and unavailable amounts.",B481|B638|B641
+MR2,Pre-sale advance received,50,million USD,USD,Principal reported at year end,2025-12-31,CA,"Nunavut Iron Ore pre-sale, interest-bearing advance",B639|B642|B644|B481
+MR2,Pre-sale advance annual interest rate,8.75,percent per annum,,2025 consolidated statements,2025-12-31,CA,Applies to prepayment received,B644
+MR2,Pre-sale carrying amount,72.4,million USD,USD,2025 consolidated statements,2025-12-31,CA,"Year-end balance under Nunavut Iron Ore agreement, overlaps principal",B645
+MR2,Pre-sale contingent balance inaccessible,250,million USD,USD,"Unmet milestones in consolidated notes, described as cancelled in later affidavit",2025-12-31,CA,"Nunavut Iron Ore pre-sale, undrawn financing capacity. No loss amount inferred.",B481|B640|B641|B643
+MR2,Reported consolidated net loss,102.4,million USD,USD,"Loss magnitude in initial affidavit, year ended 31 December 2025",2025,CA,"Baffinland and 123 Canada Inc. accounting perimeter, excludes parent consolidation, no project allocation",B481|B498
+AJX,Proposed throughput,60000,tonnes of ore/day,,Abacus development plan,2008-10-06,BC,Open pit,B240
+AJX,Capital to production,535,million USD,USD,"Preliminary assessment, pre-tax",2009-06-22,BC,Canadian mine and associated facilities,B242|B243
+AJX,Mine life,23,years,,Approximate preliminary estimate,2009-06-22,BC,Initial production plan,B244
+AJX,Capital expenditure,795,million USD,USD,Bankable feasibility estimate,2011,BC,Updated technology,B245|B246
+AJX,Initial capital,1.307,billion USD,USD,"Abacus feasibility update, rounded headline",2016-02-19,BC,New layout and technology,B247|B248
+AJX,Proposed throughput,65000,tonnes of ore/day,,Nominal average in feasibility update,2016-02-19,BC,Updated mine plan,B249
+AJX,Mine life,18,years,,Feasibility update,2016-02-19,BC,Updated mine plan,B249
+AJX,Copper in concentrate,58000,tonnes/year,,Average projected output,2016-02-19,BC,Feasibility update,B250
+AJX,Gold in concentrate,125000,ounces/year,,Average projected output,2016-02-19,BC,Feasibility update,B250
+AJX,Contingent City benefits,3.8,million CAD/year,CAD,Proponent account of agreement in principle,2017-11-17,BC,"Kamloops, no transfer confirmed",B299|B302|B280
+AJX,Construction employment,1290,direct FTE/year,,Annual average forecast over 2.5 years,2017-11-20,BC,Project construction,B276
+AJX,Operating employment,450,direct FTE,,Approximate sponsor forecast in provincial summary,2017-11-20,BC,"BC, assessment case",B277|B275
+AJX,Mine life,23,years,,Approximate assessment case,2017-12-14,BC,Federal scope differs from sponsor feasibility update,B519|B249
+AJX,Mine area,1700,hectares,,Provincial decision announcement,2017-12-14,BC,Open pit mine near Kamloops,B308
+KIG,Proposed uranium production,3000,tonnes uranium/year,,"Approximate, 2008 proposal",2008-11,NU,Uranium in concentrate,B312
+KIG,Operating life,17,years,,"Approximate, 2008 proposal",2008-11,NU,Mining and milling,B313
+KIG,"Proposed uranium production, low",3200,tonnes uranium/year,,Updated final impact statement,2014-09,NU,"Concentrate range, lower endpoint",B325
+KIG,"Proposed uranium production, high",3800,tonnes uranium/year,,Updated final impact statement,2014-09,NU,"Concentrate range, upper endpoint",B325
+KIG,Production life,12,years,,Approximate fact sheet and hearing report,2014-09,NU,Summary and socioeconomic simulation use 14 years,B324|B327|B339|B344
+KIG,Construction staffing,750,people,,Fact sheet upper limit,2014-09,NU,"Other assessment passage gives 1,200 peak",B603|B362
+KIG,"Operational employment, low",400,people,,Fact sheet lower endpoint,2014-09,NU,Direct site workforce estimate,B603
+KIG,"Operational employment, high",600,people,,Fact sheet upper endpoint,2014-09,NU,Direct site workforce estimate,B603
+KIG,"Construction employment, direct",611,FTE/year,,"Sponsor input-output simulation, four-year annual average",2014-09,NU,Construction model may overstate labour effects. Distinct from staffing counts.,B336|B338|B333|B608
+KIG,Winter access road,99,km,,Preferred road length,2015-05-08,NU,Baker Lake to sites,B354
+KIG,All-season access road,114,km,,Contingent option,2015-05-08,NU,"Alternative, do not sum with winter road",B355
+KIG,Peak construction staffing,1200,jobs,,Reported upper peak estimate,2015-05-08,NU,Board account of sponsor estimate differs from fact sheet,B362|B603
+KIG,Operational staffing,550,employees,,Proponent estimate in Board report,2015-05-08,NU,Within fact sheet range,B363|B603
+MOR,Preliminary capital estimate,175.2,million CAD,CAD,Pacific Booker summary of Beacon Hill assessment,2004-08-11,BC,"Morrison and Hearne Hill study, 25,000 tonnes per day version",B384
+MOR,Feasibility capital estimate,516.68,million CAD,CAD,Sponsor summary of 2009 study,2009-02-27,BC,"Morrison mine and 30,000 tonnes per day mill, includes contingency",B385|B386
+MOR,Feasibility contingency,59.92,million CAD,CAD,Sponsor summary of 2009 study,2009-02-27,BC,Contained in capital estimate,B385
+MOR,Original planned rate,18000,tonnes/day,,Earlier plan described retrospectively in preliminary assessment release,2004-08-11,BC,Morrison and Hearne Hill,B383
+MOR,Preliminary mining rate,25000,tonnes/day,,Preliminary assessment,2004-08-11,BC,Morrison and Hearne Hill,B384
+MOR,Mill throughput,30000,tonnes/day,,2009 feasibility study release,2009-02-27,BC,"Morrison mill, same magnitude as later ore extraction assumption",B386|B721
+MOR,Construction period,24,months,,Provincial report on application forecasts,2012-08-21,BC,Schedule contingent on all approvals,B390
+MOR,Disturbed area,1165,ha,,Provincial report on application forecasts,2012-08-21,BC,"Mine and off-site facilities, excluding buffer",B389
+MOR,Project area,2028,ha,,Provincial report on application forecasts,2012-08-21,BC,"Includes 863 ha buffer and 1,165 ha disturbed area",B389
+MOR,Annual concentrate production,130000,tonnes/year,,Provincial report on application forecasts,2012-08-21,BC,"Copper and gold concentrate, excludes separate molybdenum concentrate",B387
+MOR,"Copper output, strict lower bound",1.37,billion lb,,Provincial report on application forecasts,2012-08-21,BC,"Lifetime forecast, exceeds this amount",B388
+MOR,Mine life,21,years,,Provincial report on application forecasts,2012-08-21,BC,Operating life of design reviewed by ministers,B388|B721
+MOR,Construction employment,1117,jobs/year,,Provincial report on application forecasts,2012-08-21,BC,"Model across proponent, supplier, indirect and induced, 2 years. Includes temporary work.",B410|B411|B409
+MOR,Construction employment at company,225,jobs/year,,Provincial report on application forecasts,2012-08-21,BC,Subset of construction total. Job count does not establish FTEs.,B410|B411|B412
+MOR,Operations employment,601,jobs/year,,Provincial report on application forecasts,2012-08-21,BC,"Across proponent, supplier, indirect and induced over assumed mine life",B413|B409
+MOR,Operations employment at company,251,jobs/year,,Provincial report on application forecasts,2012-08-21,BC,Subset of operations total,B413|B414
+MOR,Noncash impairment allowance,29836916,CAD,CAD,"Fiscal year ended January 31, 2022. Board authorized statements May 31 following February 7 refusal.",2022-01-31,BC,"Morrison mineral interests and exploration costs. Accounting allowance high in estimation uncertainty, no welfare valuation.",B752|B753|B754|B755|B756|B757|B758
+MOR,Impairment of mineral interests,4832500,CAD,CAD,"Fiscal 2022, recognized in statements authorized May 31",2022-01-31,BC,Included in total impairment,B754|B755|B756
+MOR,Impairment of exploration and evaluation assets,25004416,CAD,CAD,"Fiscal 2022, recognized in statements authorized May 31",2022-01-31,BC,Included in total impairment,B754|B755|B756
+MOR,Exploration and evaluation additions,173957,CAD,CAD,"Six months ended July 31, 2026, unaudited",2026-07-31,BC,"Period additions for Morrison, included in closing balance",B761|B764
+MOR,Deferred exploration balance,741358,CAD,CAD,Unaudited interim statements,2026-07-31,BC,"Morrison closing balance, new costs after impairment",B760|B761|B762|B764
+MOR,Contiguous mineral claim acquisition,70000,CAD,CAD,Unaudited interim statements,2026-07-31,BC,"Additional adjoining claim, separate from exploration costs",B763|B764

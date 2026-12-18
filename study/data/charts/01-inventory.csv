@@ -1,0 +1,6 @@
+dimension,level,strict_gt_million,base_records,above,at_boundary,percent_records,above_bn,percent_value
+all,Canada,100,474,359,12,75.7,630.226,99.0
+all,Canada,250,474,262,4,55.3,614.015,96.5
+all,Canada,500,474,185,5,39.0,585.272,91.9
+all,Canada,1000,474,106,8,22.4,526.681,82.7
+all,Canada,5000,474,25,2,5.3,345.414,54.3

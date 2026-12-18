@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-08",
+  "tools": [
+    {
+      "id": "statcan-wds",
+      "capability": "official data retrieval",
+      "source": "https://www.statcan.gc.ca/en/developers/wds/user-guide",
+      "status": "candidate",
+      "use_when": "Known StatCan table or vector; metadata and revisions",
+      "limitations": "Preserve reference periods, units, scale factors and status codes.",
+      "tested_version": null,
+      "benchmark": null,
+      "installation_policy": "Install only for a selected task after compatibility review."
+    },
+    {
+      "id": "ckanapi",
+      "capability": "catalogue discovery",
+      "source": "https://github.com/ckan/ckanapi",
+      "status": "candidate",
+      "use_when": "Repeated searches of CKAN resources",
+      "limitations": "Check each portal transport and API support.",
+      "tested_version": null,
+      "benchmark": null,
+      "installation_policy": "Install only for a selected task after compatibility review."
+    },
+    {
+      "id": "pooch",
+      "capability": "download caching",
+      "source": "https://github.com/fatiando/pooch",
+      "status": "candidate",
+      "use_when": "Repeated downloads with approved hashes",
+      "limitations": "Checksums establish identity; semantic review remains required.",
+      "tested_version": null,
+      "benchmark": null,
+      "installation_policy": "Install only for a selected task after compatibility review."
+    },
+    {
+      "id": "pdfplumber",
+      "capability": "digital PDF extraction",
+      "source": "https://github.com/jsvine/pdfplumber",
+      "status": "candidate",
+      "use_when": "Page coordinates and visual table inspection",
+      "limitations": "Unfamiliar layouts require reviewed cell comparisons.",
+      "tested_version": null,
+      "benchmark": null,
+      "installation_policy": "Install only for a selected task after compatibility review."
+    },
+    {
+      "id": "pandera",
+      "capability": "dataframe validation",
+      "source": "https://github.com/unionai-oss/pandera",
+      "status": "candidate",
+      "use_when": "Reusable dataframe schemas and failure reports",
+      "limitations": "Disable silent coercion, dropping and filtering unless explicitly justified.",
+      "tested_version": null,
+      "benchmark": null,
+      "installation_policy": "Install only for a selected task after compatibility review."
+    },
+    {
+      "id": "camelot",
+      "capability": "PDF table extraction",
+      "source": "https://github.com/camelot-dev/camelot",
+      "status": "candidate",
+      "use_when": "Second table extraction method after failure",
+      "limitations": "Parsing scores require source and unit verification.",
+      "tested_version": null,
+      "benchmark": null,
+      "installation_policy": "Install only for a selected task after compatibility review."
+    },
+    {
+      "id": "docling",
+      "capability": "complex document extraction",
+      "source": "https://github.com/docling-project/docling",
+      "status": "candidate",
+      "use_when": "Mixed layouts or scans beyond simpler extractors",
+      "limitations": "Model artifacts and dependencies add cost; benchmark numeric cells.",
+      "tested_version": null,
+      "benchmark": null,
+      "installation_policy": "Install only for a selected task after compatibility review."
+    },
+    {
+      "id": "scipy",
+      "capability": "statistical diagnostics",
+      "source": "https://github.com/scipy/scipy",
+      "status": "candidate",
+      "use_when": "A specified method or justified anomaly diagnostic",
+      "limitations": "Document assumptions and thresholds; short series need care.",
+      "tested_version": null,
+      "benchmark": null,
+      "installation_policy": "Install only for a selected task after compatibility review."
+    }
+  ]
+}

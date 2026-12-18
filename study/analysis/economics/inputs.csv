@@ -1,0 +1,109 @@
+key,project_id,measure,as_of,unit,currency,sources
+nameplate_old,TMX,Original nominal capacity,2024-04-30,bbl/day,,E001|E003|E020
+nameplate_new,TMX,Expanded nominal capacity,2024-05-01,bbl/day,,E001|E002|E018
+main2023,TMX,Mainline deliveries,2023,bbl/day,,E004
+puget2023,TMX,Puget Sound deliveries,2023,bbl/day,,E008
+west2023,TMX,Westridge Marine Terminal deliveries,2023,bbl/day,,E008
+main2024,TMX,Mainline deliveries,2024,bbl/day,,E004|E005
+bc2024,TMX,BC deliveries,2024,bbl/day,,E006
+puget2024,TMX,Puget Sound deliveries,2024,bbl/day,,E006
+west2024,TMX,Westridge Marine Terminal deliveries,2024,bbl/day,,E007
+main2025,TMX,Mainline deliveries,2025,bbl/day,,E005
+bc2025,TMX,BC deliveries,2025,bbl/day,,E006
+puget2025,TMX,Puget Sound deliveries,2025,bbl/day,,E006
+west2025,TMX,Westridge Marine Terminal deliveries,2025,bbl/day,,E007
+spot2025,TMX,Uncommitted spot deliveries,2025,bbl/day,,E093
+main9m2025,TMX,Nine-month mainline deliveries,2025-09-30,bbl/day,,E009
+spot9m2025,TMX,Nine-month uncommitted spot deliveries,2025-09-30,bbl/day,,E094
+firm9m2025,TMX,Nine-month firm transportation revenue,2025-09-30,million CAD,CAD,E092|E017
+fee9m2025,TMX,Nine-month fee-based transportation revenue,2025-09-30,million CAD,CAD,E092|E017
+adj9m2025,TMX,Nine-month transportation regulatory adjustment,2025-09-30,million CAD,CAD,E091|E017
+transport9m2025,TMX,Nine-month transportation revenue,2025-09-30,million CAD,CAD,E091|E017
+main9m2026,TMX,Nine-month mainline deliveries,2026-09-30,bbl/day,,E009
+spot9m2026,TMX,Nine-month uncommitted spot deliveries,2026-09-30,bbl/day,,E094
+firm9m2026,TMX,Nine-month firm transportation revenue,2026-09-30,million CAD,CAD,E092|E017
+fee9m2026,TMX,Nine-month fee-based transportation revenue,2026-09-30,million CAD,CAD,E092|E017
+adj9m2026,TMX,Nine-month transportation regulatory adjustment,2026-09-30,million CAD,CAD,E091|E017
+transport9m2026,TMX,Nine-month transportation revenue,2026-09-30,million CAD,CAD,E091|E017
+firm2024,TMX,Firm transportation revenue,2024,million CAD,CAD,E012|E010|E097
+fee2024,TMX,Fee-based transportation revenue,2024,million CAD,CAD,E013|E017|E097
+adj2024,TMX,Transportation regulatory adjustment,2024,million CAD,CAD,E014|E016
+transport2024,TMX,Transportation revenue,2024,million CAD,CAD,E014|E017|E096
+lease2024,TMX,Lease revenue,2024,million CAD,CAD,E015
+other2024,TMX,Other revenue,2024,million CAD,CAD,E015
+total2024,TMX,Total consolidated revenue,2024,million CAD,CAD,E015
+firm2025,TMX,Firm transportation revenue,2025,million CAD,CAD,E012|E010|E097
+fee2025,TMX,Fee-based transportation revenue,2025,million CAD,CAD,E013|E017|E097
+adj2025,TMX,Transportation regulatory adjustment,2025,million CAD,CAD,E014|E016
+transport2025,TMX,Transportation revenue,2025,million CAD,CAD,E014|E017|E096
+lease2025,TMX,Lease revenue,2025,million CAD,CAD,E015
+other2025,TMX,Other revenue,2025,million CAD,CAD,E015
+total2025,TMX,Total consolidated revenue,2025,million CAD,CAD,E015
+openingliab,TMX,Revenue from opening contract liabilities,2025,million CAD,CAD,E095
+reg2023,TMX,Regulated pipeline revenue,2023,million CAD,CAD,E159|E160|E022|E023|E024|E161
+reg2024,TMX,Regulated pipeline revenue,2024,million CAD,CAD,E159|E160|E022|E023|E024|E161
+reg2025,TMX,Regulated pipeline revenue,2025,million CAD,CAD,E159|E160|E022|E023|E024|E161
+firmratefixed,TMX,Firm fixed tariff,2026-05-01,CAD/m³,CAD,E026|E024|E027
+firmratevariable,TMX,Firm variable tariff,2026-05-01,CAD/m³,CAD,E026|E024|E027
+firmratetotal,TMX,Firm total tariff,2026-05-01,CAD/m³,CAD,E026|E024|E027
+spotratefixed,TMX,Uncommitted fixed tariff,2026-05-01,CAD/m³,CAD,E025|E024|E027
+spotratevariable,TMX,Uncommitted variable tariff,2026-05-01,CAD/m³,CAD,E025|E024|E027
+spotratetotal,TMX,Uncommitted total tariff,2026-05-01,CAD/m³,CAD,E025|E024|E027
+firmratefixed25,TMX,Firm fixed tariff,2025-05-01,CAD/m³,CAD,E108|E106|E109
+firmratevariable25,TMX,Firm variable tariff,2025-05-01,CAD/m³,CAD,E108|E106|E109
+firmratetotal25,TMX,Firm total tariff,2025-05-01,CAD/m³,CAD,E108|E106|E109
+spotratefixed25,TMX,Uncommitted fixed tariff,2025-05-01,CAD/m³,CAD,E107|E106|E109
+spotratevariable25,TMX,Uncommitted variable tariff,2025-05-01,CAD/m³,CAD,E107|E106|E109
+spotratetotal25,TMX,Uncommitted total tariff,2025-05-01,CAD/m³,CAD,E107|E106|E109
+contractedcapacity,TMX,Capacity reserved for committed service,2025-09-03,bbl/day,,E125
+spotcapacity,TMX,Capacity made available for spot service,2025-09-03,bbl/day,,E125
+ramp,TMX,Reported ramp-up utilization,2024-05,percent,,E132|E129
+published_utilization,TMX,Reported average utilization,2025-06,percent,,E124
+pricegap_before,TMX,WTI–WCS crude price differential,2024-04,USD/bbl,USD,E127
+pricegap_after,TMX,WTI–WCS crude price differential,2025-07,USD/bbl,USD,E127
+launchflow_apr,TMX,Launch period monthly deliveries,2024-04,bbl/day,,E135
+launchrev_apr,TMX,Launch period monthly transportation revenue,2024-04,thousand CAD,CAD,E134|E136
+launchflow_may,TMX,Launch period monthly deliveries,2024-05,bbl/day,,E135
+launchrev_may,TMX,Launch period monthly transportation revenue,2024-05,thousand CAD,CAD,E134|E136
+launchflow_jun,TMX,Launch period monthly deliveries,2024-06,bbl/day,,E135
+launchrev_jun,TMX,Launch period monthly transportation revenue,2024-06,thousand CAD,CAD,E134|E136
+launchflow_q2,TMX,Second quarter mainline deliveries,2024-06-30,bbl/day,,E135
+launchrev_q2,TMX,Second quarter transportation revenue,2024-06-30,thousand CAD,CAD,E134|E136
+pbo22_ref,TMX,Reference financial NPV,2022-06-22,million CAD,CAD,E137|E049
+pbo22_late,TMX,One-year timing test financial NPV,2022-06-22,million CAD,CAD,E048|E049
+pbo22_diff,TMX,Printed change in financial NPV,2022-06-22,million CAD,CAD,E048|E049
+construction24,TMX,Cumulative construction capital incurred,2024-12-31,billion CAD,CAD,E054
+carrying24,TMX,Cumulative financial carrying costs capitalized,2024-12-31,billion CAD,CAD,E054
+route18,TMX,Detailed route approved,2018-08-16,percent,,E030
+pending23,TMX,Outstanding leave-to-open applications,2023-12-31,applications,,E041
+pendingcond23,TMX,Conditions pending approval,2023-12-31,conditions,,E041
+cdnscope,KXL,Length in Canada,2009-02-27,km,,E060
+capacity,KXL,Proposed cross-border capacity,2020-03-31,bbl/day,,E061
+new,KXL,New contracted service,2020-03-31,bbl/day,,E062
+shift,KXL,Existing service to be shifted,2020-03-31,bbl/day,,E063
+ebitda,KXL,Projected annual EBITDA on new agreements,2020-03-31,billion USD/year,USD,E064
+investment,KXL,North American investment at decision,2020-03-31,billion USD,USD,E084
+invest,KXL,APMC Investment cash flow,2021-03-31,thousand CAD,CAD,E067
+buyback,KXL,APMC US Class A repurchase cash flow,2021-03-31,thousand CAD,CAD,E068
+cancontrib,KXL,APMC Canadian Class A contribution,2021-03-31,thousand CAD,CAD,E069
+uscontrib,KXL,APMC US Class A contribution,2021-03-31,thousand CAD,CAD,E069
+provision,KXL,APMC guarantee allowance change,2021-03-31,thousand CAD,CAD,E071
+guarantee,KXL,APMC guarantee payment,2022-03-31,thousand CAD,CAD,E072|E078
+liq2022,KXL,APMC liquidation proceeds,2022-03-31,thousand CAD,CAD,E073
+liq2023,KXL,APMC liquidation proceeds,2023-03-31,thousand CAD,CAD,E073
+liq2024,KXL,APMC liquidation proceeds,2024-03-31,thousand CAD,CAD,E074
+liq2025,KXL,APMC liquidation proceeds,2025-03-31,thousand CAD,CAD,E074
+liq2026,KXL,APMC liquidation proceeds,2026-03-31,thousand CAD,CAD,E075
+liqcheck,KXL,APMC cumulative disposition proceeds,2026-03-31,million CAD,CAD,E076
+carrying,KXL,APMC investment carrying value,2026-03-31,thousand CAD,CAD,E077
+finance,KXL,APMC KXL segment finance costs,2026-03-31,thousand CAD,CAD,E079
+segloss,KXL,APMC KXL segment net and comprehensive loss,2026-03-31,thousand CAD,CAD,E089
+early_volume,KXL,Original signed transportation agreements,2010-03-11,bbl/day,,E139|E141
+early_toll,KXL,PGI assumption for original KXL toll,2010-03-11,USD/bbl,USD,E141|E149
+early_charges,KXL,PGI original KXL toll expense,2010-03-11,million USD,USD,E141
+pgi_low,KXL,PGI low producer net benefit,2010-03-11,million USD,USD,E142
+pgi_high,KXL,PGI high producer net benefit,2010-03-11,million USD,USD,E142
+muse,KXL,Muse producer net benefit,2010-03-11,million USD,USD,E144
+early_work,KXL,Estimated direct and indirect construction labour,2010-03-11,person-months,,E138|E150
+early_wages,KXL,Estimated construction wages and salaries,2010-03-11,million CAD,CAD,E138|E150
+early_property,KXL,Estimated additional annual municipal property taxes,2010-03-11,million CAD/year,CAD,E138|E151

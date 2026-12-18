@@ -1,0 +1,4 @@
+*.sqlite binary
+*.pdf binary
+*.png binary
+*.zip binary

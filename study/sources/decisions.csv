@@ -1,0 +1,9 @@
+slot,position,source_id,disposition,study_id,reason
+9,1,12020,ineligible,,Telecommunications network outside manufacturing and transport
+9,2,12192,ineligible,,Data centre outside manufacturing and transport
+9,3,12183,ineligible,,Data centre outside manufacturing and transport
+9,4,12118,selected,ACE,New rail terminal with post-transition sanction. Original announcement unresolved
+10,1,7014,selected,EWC,Ontario peaking plant addition. Prior public meetings and later operating evidence
+11,1,3656,selected,TRV,System operator confirms service. Organized action search remains incomplete
+12,1,2003,retained,MGP,Actual commercial stop and strong evidence of organized opposition. Fails negative comparison
+12,2,644,reserve,GEN,Both partners discontinued development. Earlier organized participation unresolved

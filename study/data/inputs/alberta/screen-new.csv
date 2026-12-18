@@ -1,0 +1,151 @@
+scope,entry,basis,gt_m,total,missing,at_boundary,above,proposed,under_construction,completed,cancelled,unlinked,earlier_name,absent_shorter_feed,changed_sector,changed_name,internal_gaps
+broad,Proposed,first,100,1301,483,12,186,53,41,69,21,2,0,2,5,41,1
+broad,Proposed,first,250,1301,483,5,108,40,20,34,12,2,0,2,5,30,0
+broad,Proposed,first,500,1301,483,9,61,25,12,16,6,2,0,2,4,21,0
+broad,Proposed,first,1000,1301,483,5,37,17,9,7,2,2,0,2,4,16,0
+broad,Proposed,first,5000,1301,483,0,9,7,2,0,0,0,0,0,2,6,0
+broad,Proposed,last,100,1301,424,8,201,57,46,81,15,2,0,2,4,44,1
+broad,Proposed,last,250,1301,424,6,110,37,24,39,8,2,0,2,4,28,0
+broad,Proposed,last,500,1301,424,6,66,25,15,19,5,2,0,2,3,20,0
+broad,Proposed,last,1000,1301,424,1,40,18,11,8,1,2,0,2,3,15,0
+broad,Proposed,last,5000,1301,424,0,11,8,3,0,0,0,0,0,1,7,0
+broad,Proposed,through_2025,100,1199,414,12,175,45,38,69,21,2,0,2,4,37,1
+broad,Proposed,through_2025,250,1199,414,5,99,33,18,34,12,2,0,2,4,26,0
+broad,Proposed,through_2025,500,1199,414,7,56,21,11,16,6,2,0,2,3,18,0
+broad,Proposed,through_2025,1000,1199,414,5,33,14,8,7,2,2,0,2,3,13,0
+broad,Proposed,through_2025,5000,1199,414,0,6,5,1,0,0,0,0,0,1,3,0
+broad,Proposed,cpi,100,1199,414,0,199,48,38,88,23,2,0,2,4,42,1
+broad,Proposed,cpi,250,1199,414,0,109,33,19,41,14,2,0,2,4,29,0
+broad,Proposed,cpi,500,1199,414,0,66,24,13,20,7,2,0,2,4,19,0
+broad,Proposed,cpi,1000,1199,414,0,42,17,9,11,3,2,0,2,3,15,0
+broad,Proposed,cpi,5000,1199,414,0,6,5,1,0,0,0,0,0,1,3,0
+broad,Proposed,gfcf,100,1199,414,0,206,50,39,92,23,2,0,2,4,45,1
+broad,Proposed,gfcf,250,1199,414,0,113,33,19,45,14,2,0,2,4,29,0
+broad,Proposed,gfcf,500,1199,414,0,68,26,13,20,7,2,0,2,4,19,0
+broad,Proposed,gfcf,1000,1199,414,0,42,17,9,11,3,2,0,2,3,15,0
+broad,Proposed,gfcf,5000,1199,414,0,7,5,1,1,0,0,0,0,1,4,0
+broad,Under Construction,first,100,196,12,1,19,0,4,15,0,0,0,0,1,2,1
+broad,Under Construction,first,250,196,12,1,7,0,2,5,0,0,0,0,1,2,0
+broad,Under Construction,first,500,196,12,0,6,0,2,4,0,0,0,0,0,2,0
+broad,Under Construction,first,1000,196,12,0,2,0,0,2,0,0,0,0,0,1,0
+broad,Under Construction,first,5000,196,12,0,1,0,0,1,0,0,0,0,0,0,0
+broad,Under Construction,last,100,196,11,1,19,0,4,15,0,0,0,0,1,2,1
+broad,Under Construction,last,250,196,11,1,6,0,2,4,0,0,0,0,1,1,0
+broad,Under Construction,last,500,196,11,0,5,0,2,3,0,0,0,0,0,1,0
+broad,Under Construction,last,1000,196,11,0,1,0,0,1,0,0,0,0,0,0,0
+broad,Under Construction,last,5000,196,11,0,1,0,0,1,0,0,0,0,0,0,0
+broad,Under Construction,through_2025,100,196,12,1,19,0,4,15,0,0,0,0,1,2,1
+broad,Under Construction,through_2025,250,196,12,1,7,0,2,5,0,0,0,0,1,2,0
+broad,Under Construction,through_2025,500,196,12,0,6,0,2,4,0,0,0,0,0,2,0
+broad,Under Construction,through_2025,1000,196,12,0,2,0,0,2,0,0,0,0,0,1,0
+broad,Under Construction,through_2025,5000,196,12,0,1,0,0,1,0,0,0,0,0,0,0
+broad,Under Construction,cpi,100,196,12,0,23,0,4,19,0,0,0,0,1,2,1
+broad,Under Construction,cpi,250,196,12,0,9,0,2,7,0,0,0,0,1,2,0
+broad,Under Construction,cpi,500,196,12,0,6,0,2,4,0,0,0,0,0,2,0
+broad,Under Construction,cpi,1000,196,12,0,2,0,0,2,0,0,0,0,0,1,0
+broad,Under Construction,cpi,5000,196,12,0,1,0,0,1,0,0,0,0,0,0,0
+broad,Under Construction,gfcf,100,196,12,0,24,0,4,20,0,0,0,0,1,2,1
+broad,Under Construction,gfcf,250,196,12,0,9,0,2,7,0,0,0,0,1,2,0
+broad,Under Construction,gfcf,500,196,12,0,6,0,2,4,0,0,0,0,0,2,0
+broad,Under Construction,gfcf,1000,196,12,0,2,0,0,2,0,0,0,0,0,1,0
+broad,Under Construction,gfcf,5000,196,12,0,1,0,0,1,0,0,0,0,0,0,0
+narrow,Proposed,first,100,396,126,10,140,42,20,58,18,2,0,2,4,30,1
+narrow,Proposed,first,250,396,126,5,92,34,15,31,10,2,0,2,4,26,0
+narrow,Proposed,first,500,396,126,9,51,22,8,14,5,2,0,2,3,17,0
+narrow,Proposed,first,1000,396,126,3,33,16,7,7,1,2,0,2,3,14,0
+narrow,Proposed,first,5000,396,126,0,8,6,2,0,0,0,0,0,1,5,0
+narrow,Proposed,last,100,396,133,7,139,39,20,65,13,2,0,2,3,28,1
+narrow,Proposed,last,250,396,133,6,89,31,16,33,7,2,0,2,3,21,0
+narrow,Proposed,last,500,396,133,6,53,22,9,16,4,2,0,2,2,14,0
+narrow,Proposed,last,1000,396,133,1,34,16,8,7,1,2,0,2,2,11,0
+narrow,Proposed,last,5000,396,133,0,10,7,3,0,0,0,0,0,0,6,0
+narrow,Proposed,through_2025,100,372,115,10,132,37,17,58,18,2,0,2,4,27,1
+narrow,Proposed,through_2025,250,372,115,5,85,29,13,31,10,2,0,2,4,23,0
+narrow,Proposed,through_2025,500,372,115,7,47,19,7,14,5,2,0,2,3,15,0
+narrow,Proposed,through_2025,1000,372,115,3,30,14,6,7,1,2,0,2,3,12,0
+narrow,Proposed,through_2025,5000,372,115,0,6,5,1,0,0,0,0,0,1,3,0
+narrow,Proposed,cpi,100,372,115,0,148,39,17,70,20,2,0,2,4,29,1
+narrow,Proposed,cpi,250,372,115,0,93,29,13,37,12,2,0,2,4,24,0
+narrow,Proposed,cpi,500,372,115,0,57,22,9,18,6,2,0,2,4,16,0
+narrow,Proposed,cpi,1000,372,115,0,37,16,7,10,2,2,0,2,3,13,0
+narrow,Proposed,cpi,5000,372,115,0,6,5,1,0,0,0,0,0,1,3,0
+narrow,Proposed,gfcf,100,372,115,0,149,39,17,71,20,2,0,2,4,29,1
+narrow,Proposed,gfcf,250,372,115,0,97,29,13,41,12,2,0,2,4,24,0
+narrow,Proposed,gfcf,500,372,115,0,59,24,9,18,6,2,0,2,4,16,0
+narrow,Proposed,gfcf,1000,372,115,0,37,16,7,10,2,2,0,2,3,13,0
+narrow,Proposed,gfcf,5000,372,115,0,7,5,1,1,0,0,0,0,1,4,0
+narrow,Under Construction,first,100,71,8,1,17,0,2,15,0,0,0,0,1,2,1
+narrow,Under Construction,first,250,71,8,1,7,0,2,5,0,0,0,0,1,2,0
+narrow,Under Construction,first,500,71,8,0,6,0,2,4,0,0,0,0,0,2,0
+narrow,Under Construction,first,1000,71,8,0,2,0,0,2,0,0,0,0,0,1,0
+narrow,Under Construction,first,5000,71,8,0,1,0,0,1,0,0,0,0,0,0,0
+narrow,Under Construction,last,100,71,6,1,17,0,2,15,0,0,0,0,1,2,1
+narrow,Under Construction,last,250,71,6,1,6,0,2,4,0,0,0,0,1,1,0
+narrow,Under Construction,last,500,71,6,0,5,0,2,3,0,0,0,0,0,1,0
+narrow,Under Construction,last,1000,71,6,0,1,0,0,1,0,0,0,0,0,0,0
+narrow,Under Construction,last,5000,71,6,0,1,0,0,1,0,0,0,0,0,0,0
+narrow,Under Construction,through_2025,100,71,8,1,17,0,2,15,0,0,0,0,1,2,1
+narrow,Under Construction,through_2025,250,71,8,1,7,0,2,5,0,0,0,0,1,2,0
+narrow,Under Construction,through_2025,500,71,8,0,6,0,2,4,0,0,0,0,0,2,0
+narrow,Under Construction,through_2025,1000,71,8,0,2,0,0,2,0,0,0,0,0,1,0
+narrow,Under Construction,through_2025,5000,71,8,0,1,0,0,1,0,0,0,0,0,0,0
+narrow,Under Construction,cpi,100,71,8,0,20,0,2,18,0,0,0,0,1,2,1
+narrow,Under Construction,cpi,250,71,8,0,9,0,2,7,0,0,0,0,1,2,0
+narrow,Under Construction,cpi,500,71,8,0,6,0,2,4,0,0,0,0,0,2,0
+narrow,Under Construction,cpi,1000,71,8,0,2,0,0,2,0,0,0,0,0,1,0
+narrow,Under Construction,cpi,5000,71,8,0,1,0,0,1,0,0,0,0,0,0,0
+narrow,Under Construction,gfcf,100,71,8,0,21,0,2,19,0,0,0,0,1,2,1
+narrow,Under Construction,gfcf,250,71,8,0,9,0,2,7,0,0,0,0,1,2,0
+narrow,Under Construction,gfcf,500,71,8,0,6,0,2,4,0,0,0,0,0,2,0
+narrow,Under Construction,gfcf,1000,71,8,0,2,0,0,2,0,0,0,0,0,1,0
+narrow,Under Construction,gfcf,5000,71,8,0,1,0,0,1,0,0,0,0,0,0,0
+all,Proposed,first,100,2272,669,16,217,61,49,84,21,2,0,2,7,50,1
+all,Proposed,first,250,2272,669,9,118,42,25,37,12,2,0,2,5,33,0
+all,Proposed,first,500,2272,669,11,64,26,14,16,6,2,0,2,4,22,0
+all,Proposed,first,1000,2272,669,5,40,18,11,7,2,2,0,2,4,17,0
+all,Proposed,first,5000,2272,669,0,9,7,2,0,0,0,0,0,2,6,0
+all,Proposed,last,100,2272,573,12,242,67,58,100,15,2,0,2,5,60,1
+all,Proposed,last,250,2272,573,9,122,40,30,42,8,2,0,2,5,32,0
+all,Proposed,last,500,2272,573,7,70,26,18,19,5,2,0,2,3,22,0
+all,Proposed,last,1000,2272,573,1,43,19,13,8,1,2,0,2,3,16,0
+all,Proposed,last,5000,2272,573,0,11,8,3,0,0,0,0,0,1,7,0
+all,Proposed,through_2025,100,2103,567,16,202,49,46,84,21,2,0,2,6,44,1
+all,Proposed,through_2025,250,2103,567,9,109,35,23,37,12,2,0,2,4,29,0
+all,Proposed,through_2025,500,2103,567,9,59,22,13,16,6,2,0,2,3,19,0
+all,Proposed,through_2025,1000,2103,567,5,36,15,10,7,2,2,0,2,3,14,0
+all,Proposed,through_2025,5000,2103,567,0,6,5,1,0,0,0,0,0,1,3,0
+all,Proposed,cpi,100,2103,567,0,235,52,46,110,25,2,0,2,6,52,1
+all,Proposed,cpi,250,2103,567,1,122,36,24,46,14,2,0,2,4,33,0
+all,Proposed,cpi,500,2103,567,0,71,25,15,22,7,2,0,2,4,21,0
+all,Proposed,cpi,1000,2103,567,0,45,18,11,11,3,2,0,2,3,16,0
+all,Proposed,cpi,5000,2103,567,0,7,5,2,0,0,0,0,0,1,3,0
+all,Proposed,gfcf,100,2103,567,0,246,54,47,118,25,2,0,2,6,57,1
+all,Proposed,gfcf,250,2103,567,1,127,36,24,51,14,2,0,2,5,33,0
+all,Proposed,gfcf,500,2103,567,0,74,27,16,22,7,2,0,2,4,22,0
+all,Proposed,gfcf,1000,2103,567,0,45,18,11,11,3,2,0,2,3,16,0
+all,Proposed,gfcf,5000,2103,567,0,8,5,2,1,0,0,0,0,1,4,0
+all,Under Construction,first,100,429,21,1,23,0,5,18,0,0,0,0,1,2,1
+all,Under Construction,first,250,429,21,1,8,0,2,6,0,0,0,0,1,2,0
+all,Under Construction,first,500,429,21,0,6,0,2,4,0,0,0,0,0,2,0
+all,Under Construction,first,1000,429,21,0,2,0,0,2,0,0,0,0,0,1,0
+all,Under Construction,first,5000,429,21,0,1,0,0,1,0,0,0,0,0,0,0
+all,Under Construction,last,100,429,22,1,23,0,5,18,0,0,0,0,1,2,1
+all,Under Construction,last,250,429,22,1,7,0,2,5,0,0,0,0,1,1,0
+all,Under Construction,last,500,429,22,0,5,0,2,3,0,0,0,0,0,1,0
+all,Under Construction,last,1000,429,22,0,1,0,0,1,0,0,0,0,0,0,0
+all,Under Construction,last,5000,429,22,0,1,0,0,1,0,0,0,0,0,0,0
+all,Under Construction,through_2025,100,427,20,1,23,0,5,18,0,0,0,0,1,2,1
+all,Under Construction,through_2025,250,427,20,1,8,0,2,6,0,0,0,0,1,2,0
+all,Under Construction,through_2025,500,427,20,0,6,0,2,4,0,0,0,0,0,2,0
+all,Under Construction,through_2025,1000,427,20,0,2,0,0,2,0,0,0,0,0,1,0
+all,Under Construction,through_2025,5000,427,20,0,1,0,0,1,0,0,0,0,0,0,0
+all,Under Construction,cpi,100,427,20,0,29,0,5,24,0,0,0,0,1,3,1
+all,Under Construction,cpi,250,427,20,0,10,0,2,8,0,0,0,0,1,2,0
+all,Under Construction,cpi,500,427,20,0,6,0,2,4,0,0,0,0,0,2,0
+all,Under Construction,cpi,1000,427,20,0,2,0,0,2,0,0,0,0,0,1,0
+all,Under Construction,cpi,5000,427,20,0,1,0,0,1,0,0,0,0,0,0,0
+all,Under Construction,gfcf,100,427,20,0,31,0,5,26,0,0,0,0,1,3,1
+all,Under Construction,gfcf,250,427,20,0,10,0,2,8,0,0,0,0,1,2,0
+all,Under Construction,gfcf,500,427,20,0,6,0,2,4,0,0,0,0,0,2,0
+all,Under Construction,gfcf,1000,427,20,0,2,0,0,2,0,0,0,0,0,1,0
+all,Under Construction,gfcf,5000,427,20,0,1,0,0,1,0,0,0,0,0,0,0

@@ -1,0 +1,9 @@
+key,start,end,component,signed_cash,running_selected_net,unit,sources
+invest,2020-01-01,2021-03-31,APMC Investment cash flow,-1036124,-1036124,thousand CAD,E067
+buyback,2020-01-01,2021-03-31,APMC US Class A repurchase cash flow,631781,-404343,thousand CAD,E068
+guarantee,2021-04-01,2022-03-31,APMC guarantee payment,-1035002,-1439345,thousand CAD,E072|E078
+liq2022,2021-04-01,2022-03-31,APMC liquidation proceeds,37795,-1401550,thousand CAD,E073
+liq2023,2022-04-01,2023-03-31,APMC liquidation proceeds,63770,-1337780,thousand CAD,E073
+liq2024,2023-04-01,2024-03-31,APMC liquidation proceeds,8924,-1328856,thousand CAD,E074
+liq2025,2024-04-01,2025-03-31,APMC liquidation proceeds,8812,-1320044,thousand CAD,E074
+liq2026,2025-04-01,2026-03-31,APMC liquidation proceeds,28,-1320016,thousand CAD,E075

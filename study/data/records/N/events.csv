@@ -1,0 +1,44 @@
+project_id,date,axis,event,sources
+TRV,2017-10-20,regulatory,The system operator lists this as the application date for P2009 Greengate Travers MPC Solar. Public availability then is unverified,N117
+TRV,2018-04-09,design,An archived Greengate page names Travers Solar at 400 MW. The menu lacks a precise site and price,N115|N124
+TRV,2018-05-02,commercial,Greengate presents a project to Vulcan County. May 11 reporting attributes a $500 million construction estimate to that presentation,N101|N102|N116
+TRV,2019-02,regulatory,The developer advertises a February 20 open house. County minutes of February 27 report attendance at a Greengate solar open house,N114|N151
+TRV,2019-03-13,design,Greengate briefs Vulcan County again on Travers Solar,N113
+TRV,2019-04-25,regulatory,The Alberta Utilities Commission registers applications for the 400 MW AC plant and Little Bow 991S substation,N118
+TRV,2019-08-21,commercial,Vulcan County votes to provide a letter supporting a particular infrastructure funding application,N105
+TRV,2019-08-26,regulatory,The Commission approves the plant and substation with conditions. Little Bow Resort and Canadian Natural Resources Limited sought removal of their participation notices after further consultation resolved their concerns. The Commission reports no opposition in this proceeding,N118|N119
+TRV,2019-08-26,regulatory,The Commission requires a report on first-year glare complaints despite no stated glare concerns. Greengate reports notifying Kainai Resources Inc. and Siksika Nation. Notification gives no position,N118|N119
+TRV,2019-11-28,regulatory,The Commission transfers approvals to Travers Solar GP Ltd. Rule 033 replaces several original monitoring requirements,N106|N107
+TRV,2020-01-15,regulatory,The municipal commission approves the local permit with conditions. Minutes record no speakers for or against it. Staff report a landowner support letter and no outstanding county landowner objections,N103|N108
+TRV,2020-01-29,commercial,Project assets transfer internally to Travers 2 Solar LP. On March 25 the Commission confirms the approval holder remains the same,N122
+TRV,2020-02-03,commercial,Greengate announces an investment agreement and describes approximately C$500 million in capital for 400 MWac,N104
+TRV,2020-05-20,commercial,County council approves a prospective aggregate sale at the advertised commercial rate for the Greengate solar build. Actual supply is unverified,N129
+TRV,2020-10-23,regulatory,The Commission approves an increase from 400 to 465 MW. The sponsor considered the change administrative and conducted no public notification or consultation for this increase,N120
+TRV,2020-11-24,design,The Commission issues the amended plant approval associated with the updated panel and site design,N109
+TRV,2020-12-16,regulatory,The municipal commission approves the amended permit. Its minutes record no speakers on that application,N109|N121
+TRV,2021-05-05,regulatory,The municipal commission approves a construction work camp with conditions. A landowner objection later in those minutes concerns a separate subdivision,N128
+TRV,2021-11-29,regulatory,The Commission grants additional time for transmission line 1005AL. This establishes a line deadline only,N123
+TRV,2021,construction,AESO places the capacity addition near year-end. Its later report identifies a 2022 uprating. A capacity addition alone does not date commercial service,N126|N127
+GEN,2012-12-06,design,Capital Power announces the Capital Power Energy Centre with two candidate sites. Its subsequent filings link this proposal to Genesee 4 and 5,N130|N134|N135
+GEN,2013-04,design,Capital Power identifies a site near Genesee after assessing two locations. An April 29 presentation confirms site selection,N131|N132|N133
+GEN,2013-11-25,regulatory,The federal assessment agency receives the project description and opens a December 2 to 23 public comment period,N137
+GEN,2013-12-05,regulatory,The sponsor reports an Ermineskin Cree First Nation request for consultation. The request alone establishes no position on construction,N136
+GEN,2013-12-20,regulatory,The Commission registers the application for the 1050 MW generating units,N135|N139
+GEN,2014-01-16,regulatory,The federal agency determines that a federal assessment is unnecessary,N138
+GEN,2014-05-26,regulatory,The Commission grants confidentiality for one Gunn Métis Local 55 record and declines it for a second. This ruling concerns handling of evidence,N139
+GEN,2014-06-13,regulatory,The Commission denies standing and finds a hearing unnecessary. Five objections included three organizations and two individual submissions. One private letter supported the proposal and EPCOR described a monitoring role,N139
+GEN,2014-08-12,regulatory,The Commission approves two 525 MW units subject to conditions. These original proceedings preceded November 2015,N139|N140
+GEN,2014-12-04,commercial,Capital Power estimates its own share of the facility cost. A prior discussion of two partnerships does not establish a unique whole-project estimate,N141|N142
+GEN,2015-09-08,construction,Date construction activities began according to the 2018 account. In 2020 the sponsor said construction had not started. The extent of work remains unresolved,N146|N148
+GEN,2016-05-26,regulatory,The Commission approves the grid connection after requests to revise its schedule. The partners supported connection and the Commission reports no other submissions on this proceeding,N145
+GEN,2017-11,construction,The sponsor later reports suspending activities. It cites Alberta market transition and uncertainty over new generation needs in explaining its revised schedule,N146
+GEN,2018-10-17,regulatory,The Commission registers an extension request. The sponsor reports no concerns from those contacted on the revised schedule,N146
+GEN,2018-12-11,regulatory,The Commission waives notice and extends the completion deadlines to March 2022 for unit 4 and March 2023 for unit 5,N146|N148
+GEN,2020-05-04,commercial,Capital Power reports the partners’ first-quarter decision to discontinue the project. This is the disclosure date,N147
+GEN,2020-06-11,regulatory,The Commission registers Capital Power’s request to rescind authorization for the two unbuilt units following the commercial decision,N147|N148
+TRV,2018-02,design,"The February project list names Greengate Travers MPC Solar, 400 MW in planning area 49. This is the list vintage. Exact public release date and precise site remain unverified",N152|N153
+GEN,2013-04-30,regulatory,AESO records receipt of connection project 1440 for units 4 and 5. This is the receipt date in a later list,N152|N153
+TRV,2021-12-20,construction,The first appearance of TVS1 Travers in the second-half hourly file shows 400 MW of capability. Its 288 hourly volumes through December 31 are zero,N154|N155|N156
+TRV,2022-01-10,construction,The first positive hourly volume located for TVS1 is very small and may reflect testing. These data cannot establish a commercial service date,N154|N155|N156|N157
+TRV,2022-03-24,design,The maximum capability field for TVS1 changes from 400 to 465 in the operator’s hourly series,N154|N155|N157
+TRV,2022-10-13,commercial,"The highest reported hourly volume of 2022 occurs at 10 a.m. Mountain prevailing time. The operator describes the series as unit generation, distinct from settlement or sales",N154|N155|N157|N158

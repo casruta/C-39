@@ -1,0 +1,8 @@
+2026-12-17T01:32:51.678244+00:00 OK
+252 packet hashes and passages; 136 distinct sources
+34 additional slices; 14 originals
+34 action ratings; exact key sets and per-project references.
+9 eligibility ratings.
+Immediate grades, no deduplication. Counter({'direct': 12, 'none': 11, 'contributory': 4, 'substantial': 3, 'uncertain': 3, 'unassessed': 1})
+Eligibility. Counter({'indeterminate': 5, 'context': 2, 'eligible': 2})
+138 distinct citations in review narrative.

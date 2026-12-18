@@ -1,0 +1,207 @@
+project_id,date,axis,event,sources
+AJX,2008-10-06,design,"Abacus announced a project manager and a 60,000 tonne per day open pit plan near Kamloops.",B240|B241
+AJX,2009-06-22,commercial,Preliminary assessment put capital to production at USD 535 million and mine life near 23 years.,B242|B243|B244
+AJX,2011,commercial,"KGHM’s bankable study raised the estimate to USD 795 million, citing technological changes.",B245|B246
+AJX,2011-02-25,regulatory,The Environmental Assessment Office determined the project was reviewable in British Columbia.,B251
+AJX,2013-08,design,"The provincial office dates a redesign announcement to August 2013, linking public feedback to relocation southward and a change from dry to wet tailings.",B252|B253
+AJX,2014-05,design,Abacus later described a May 2014 announcement of site changes. The two accounts could cover different design decisions.,B538|B252
+AJX,2015-07,regulatory,"SSN Joint Council initiated a community assessment, including a 46-member panel.",B262|B263
+AJX,2015-09,regulatory,KGHM Ajax submitted the application for screening after revision of information requirements.,B254
+AJX,2016-01-18,regulatory,"A 180-day application review began. The public submitted more than 3,300 comments on the application.",B255|B256
+AJX,2016-02-19,design,"The feasibility update used 65,000 tonnes per day, an 18-year mine life and USD 1.307 billion initial capital.",B247|B248|B249
+AJX,2016-05-04,regulatory,"At KGHM Ajax’s request the office suspended the review clock for participation in the SSN process and responses to public, SSN and working group comments.",B257|B258|B530
+AJX,2016-09,regulatory,Provincial ministers and SSN Joint Chiefs signed the government-to-government framework. The collaboration plan accommodated additional exchanges.,B264|B265
+AJX,2017-03-04,regulatory,SSN Joint Council opposed development at Pípsell after its own assessment and considered the offers of accommodation insufficient.,B266|B267|B300|B534
+AJX,2017-03-29,regulatory,The office lifted the suspension after receiving sufficient information to continue and added 110 days for coordinated review.,B259|B281|B531
+AJX,2017-07-17,commercial,The City announced a community benefits agreement in principle. The contemplated CAD 3.8 million annually was conditional on proceeding.,B299|B302|B280
+AJX,2017-07-18,regulatory,"City correspondence places its 5–1 opposition vote on July 18. The provincial summary gives July 17, the date the City assigns to the separate benefits announcement.",B297|B271|B299
+AJX,2017-08-08,regulatory,Both assessment bodies released their joint report for comment.,B285
+AJX,2017-10-10,regulatory,Kamloops reiterated opposition and rejected reading a contingent benefit as support.,B297|B298
+AJX,2017-10-23,regulatory,SSN sent its decision and supporting reports to ministers.,B300|B301
+AJX,2017-11-17,regulatory,KGHM Ajax contested the report’s cultural and traditional use conclusions and detailed anticipated benefits.,B303|B304|B302
+AJX,2017-11-20,regulatory,The office recorded a further 55-day extension ending that day for a 63-day comment period and summary. The executive director recommended refusal.,B282|B283|B309
+AJX,2017-12-13,regulatory,"Two provincial ministers declined to issue a certificate, weighing the effects on SSN and risks near Kamloops among multiple adverse effects.",B305|B306|B307|B511|B512|B513|B514
+AJX,2017-12-14,regulatory,The federal minister announced likely significant effects involving Indigenous heritage and traditional uses. The responsible authorities were to seek Cabinet’s decision.,B515|B517|B518|B537
+AJX,2018-06-27,regulatory,Canada announced rejection because the likely significant adverse effects were unjustified. KGHM identified a negative Cabinet decision.,B520|B521|B522
+AJX,2018-06-27,commercial,KGHM expected no further reduction of recoverable value from the federal decision given its real estate cap in the 2017 valuation.,B523|B524
+AJX,2020,commercial,"KGHM re-established a Kamloops office during the third quarter for engagement and potential resubmission, according to Abacus.",B526|B527
+AJX,2026-07-20,commercial,Abacus reported continuing engagement to pursue a possible environmental resubmission.,B525
+AJX,2026-11-24,commercial,Abacus reported an 80% KGHM and 20% Abacus ownership split and recounted the earlier resubmission initiative.,B526|B527|B528|B529
+GRM,2014-09-29,design,Benga’s provincial assessment summary projected 20 years over 2018–2038 and average production in a range of 2 to 4 million clean tonnes per year.,B111|B112
+GRM,2015-03-20,regulatory,Benga submitted its project description to the federal assessment agency.,B002
+GRM,2015-03-30,regulatory,The Canadian Environmental Assessment Agency invited public comments.,B001
+GRM,2015-11-10,regulatory,Benga filed the environmental impact assessment with both authorities.,B003
+GRM,2016-01-13,regulatory,"The federal agency sought revisions on cumulative effects, the first of four requests on this issue.",B106
+GRM,2016-08,regulatory,"Benga filed an updated assessment. The panel’s chronology records 12 August, while paragraph 23 gives 15 August.",B109|B110|B113
+GRM,2017-10-25,regulatory,Benga submitted the integrated application to the Alberta Energy Regulator.,B004
+GRM,2020-01-24,regulatory,The panel said the Elan South proposal did not meet the assessment test for reasonable foreseeability.,B107
+GRM,2020-04,regulatory,The panel advised Benga about difficulties navigating the record. It declined to require a fully consolidated assessment and called for references to the existing record.,B102|B103|B104
+GRM,2020-06,regulatory,Benga supplied the requested material in its twelfth addendum.,B104|B105
+GRM,2020-06-25,regulatory,The panel found the assessment complete under Alberta law.,B115
+GRM,2020-10-16,regulatory,"The panel asked for an extension to deliver its report. It cited complexity, addenda, submissions, work on completeness, pandemic logistics and consultation advice.",B098|B099
+GRM,2020-10-27,regulatory,The electronic public hearing began.,B009
+GRM,2020-12-17,regulatory,The panel was notified that the minister had granted the extension.,B100
+GRM,2021-01-15,regulatory,The panel closed the record after written arguments.,B010
+GRM,2021-06-17,regulatory,"Acting as Alberta regulator, the joint panel denied the coal applications and associated environmental, water and public land applications. Surface water and trout effects drove the determination.",B027|B028|B029
+GRM,2021-08-06,regulatory,"Canada found significant adverse effects unjustified, including effects on the physical and cultural heritage of three First Nations. It said the assessed project could not proceed.",B041|B042|B097
+GRM,2021-08-13,judicial,"Benga applied in Federal Court for judicial review, T-1270-21.",B047
+GRM,2021-09-03,judicial,"Piikani Nation and Stoney Nakoda Nations filed separate federal review applications, T-1367-21 and T-1369-21.",B049|B050
+GRM,2022,judicial,ABlawg reports that the Alberta Court of Appeal denied leave to appeal on questions of law and that Supreme Court leave was refused on this track.,B053
+GRM,2023-08-31,regulatory,Northback’s separate exploration application bears this date. It was revised on 21 November 2023.,B118
+GRM,2024-02-12,judicial,The Federal Court granted both Nations’ review applications and dismissed Benga’s. A university legal account reports an order to reconsider the federal decision.,B046|B049|B050|B055
+GRM,2024-03-12,judicial,"Northback appealed the federal judgment on the sponsor’s file, A-98-24.",B051
+GRM,2025-01-14,regulatory,Full participants presented exploration evidence at a hearing running through 16 January.,B061|B062|B063
+GRM,2025-05-15,regulatory,"Alberta approved exploration, deep drilling and a temporary diversion subject to conditions. The decision expressly excludes mine approval.",B056|B057|B078
+GRM,2025-10-02,judicial,ABlawg reports refusal of Supreme Court leave on the second provincial track after the Alberta Court of Appeal affirmed dismissal in King’s Bench.,B054|B096
+GRM,2025-11-26,design,Northback opened comments on proposed terms for a revised project. The notice put product coal at 2.0 to 3.75 million tonnes per year.,B084|B080
+GRM,2026-01-08,judicial,Northback discontinued A-98-24 with the respondent’s consent.,B052
+GRM,2026-03-13,regulatory,AWA records this submission date for Northback’s water term licence application 33861750.,B086
+GRM,2026-03-19,regulatory,The Alberta Energy Regulator issued final environmental assessment terms. They require revenue sensitivity analysis.,B081|B116
+GRM,2026-04-27,design,"Northback described a redesign after the panel decision, projecting average annual production of 2.5 million clean tonnes over 26 years. Its water response described a future integrated application.",B082|B083|B088|B089
+GRM,2026-06-01,regulatory,AWA challenged the completeness of Northback’s water licence information after the sponsor responded.,B088|B090
+GRM,2026-11-30,judicial,The federal docket records corrections to the 2024 reasons or decision. Their substance is unverified here.,B048
+GRM,2026-12-02,judicial,"The court recorded acknowledgment of receipt of corrections, an administrative entry only.",B117
+KIG,1989,design,AREVA’s account identifies an earlier mine proposal by Urangesellschaft Canada.,B317
+KIG,1990-07,regulatory,The previous owner sought indefinite hearing deferral. AREVA’s history also reports local plebiscite opposition in that earlier process.,B318|B319
+KIG,1998,commercial,AREVA’s history dates care and maintenance to 1998–2002 after unfavourable economics.,B320
+KIG,2007,design,"Field, engineering and environmental studies resumed.",B316
+KIG,2008-11-25,regulatory,AREVA submitted the proposed Kiggavik and Sissons development. The November document described a 17-year operating life.,B310|B312|B313|B340|B343
+KIG,2009-01-16,regulatory,The review board received the planning commission’s positive conformity determination.,B341
+KIG,2010-03-02,regulatory,The minister referred the development to the Nunavut Impact Review Board for review under the land claim.,B342
+KIG,2011-11,commercial,"An initial feasibility study estimated $2.1 billion in capital costs, as later reported by AREVA. Currency is unlabelled in that passage.",B321|B322
+KIG,2011-12-22,regulatory,The Board received the draft impact statement. After review it sought a new submission to address deficiencies.,B591|B376
+KIG,2012-04-25,regulatory,The Board received the revised draft impact statement.,B592
+KIG,2012-05-04,regulatory,The Board found the revised draft complied with the guidelines.,B377
+KIG,2014-09,design,The final assessment fact sheet presented a 12-year production plan with four open pits and one underground mine. The summary elsewhere retained a 14-year life.,B324|B325|B327|B328
+KIG,2014-09,commercial,"AREVA reported the market below the advancement threshold and identified engineering, approvals and market conditions as determinants of timing.",B323|B604
+KIG,2014-10-01,regulatory,The Board received the final impact statement. Its review covered air shipment to Saskatchewan. An earlier marine product transport option had been dropped.,B378|B593|B594
+KIG,2015-03,commercial,At hearing AREVA reiterated that the uranium price made the mine uneconomic and could not provide a definite start date.,B365|B366|B379
+KIG,2015-03-03,regulatory,Final hearings opened in Baker Lake. The Board allowed time for the hunters’ organization but denied its motion to suspend review.,B540|B541|B542|B543|B544|B545
+KIG,2015-03-14,regulatory,The Board dismissed Baker Lake Hamlet Council’s request to keep the record open for a plebiscite. The vote question was uncertain.,B546|B547|B550|B606|B375
+KIG,2015-05-08,regulatory,"The Board submitted its report against proceeding at that time. Uncertain timing compounded weak baseline data for caribou, fish and marine wildlife.",B539|B600|B373|B374
+KIG,2015-07-03,regulatory,AREVA sought rejection of the report and a return to the Board to consider conditions.,B561|B562
+KIG,2016-07-14,regulatory,"Responsible federal ministers accepted the adverse determination under section 12.5.7(a), allowing resubmission with better start-date information. The registry filename reflects July 25.",B571|B572|B573|B574|B577|B578|B583
+KIG,2017-05-12,commercial,AREVA contested the ministerial reasoning in a letter and reported that late-2016 prices remained far below viable levels. Further water and nuclear licences would have been needed.,B579|B580|B581|B582
+KIG,2024,commercial,"The joint federal, territorial and Inuit geoscience overview described Orano Canada’s Kiggavik as remaining in care and maintenance.",B586
+KIG,2026-03-10,commercial,Denison’s 2026 outlook expected JCU to fund its share of expenditures across a portfolio including Kiggavik. No mine-specific amount is isolated there.,B587
+KIG,2026-11-04,commercial,Denison’s third-quarter report identified JCU’s 33.8118% interest alongside Orano Canada’s 66.1882%. The ownership entry records continuing exposure.,B588|B589|B590
+MOR,2003-07-30,design,Pacific Booker disclosed feasibility work at Morrison and Hearne Hill northeast of Smithers.,B380
+MOR,2003-09-30,regulatory,British Columbia required an assessment for Pacific Booker’s proposed open pit at Morrison. The company had begun work toward a certificate in 2002.,B381|B382|B796
+MOR,2004-08-11,design,"The preliminary study moved from an earlier 18,000 tonnes a day to 25,000, with estimated capital of CAD 175.2 million.",B383|B384
+MOR,2008-11-06,commercial,The company reported an agreement to finance Lake Babine Nation’s participation in the environmental assessment.,B739
+MOR,2009-02-27,design,"Pacific Booker announced a 30,000 tonne per day mill and CAD 516.68 million feasibility estimate, including CAD 59.92 million for contingencies.",B385|B386
+MOR,2009-07-14,regulatory,"The federal agency began a comprehensive study, later held pending provincial resolution, according to the provincial office.",B680|B681
+MOR,2009-09-28,regulatory,Pacific Booker submitted its initial provincial application.,B391
+MOR,2009-10-22,judicial,The company announced discontinuance of a separate proceeding filed in late 2008 against Lake Babine Nation and its former Chief.,B420|B740|B810
+MOR,2009-10-27,regulatory,The provincial office found information missing under the terms of reference.,B392
+MOR,2010-05-28,regulatory,Pacific Booker resubmitted its provincial application.,B393
+MOR,2010-06-28,regulatory,The provincial office accepted the application. The 180-day review began on July 12.,B394
+MOR,2010-10-28,regulatory,"At the sponsor’s request, the province stopped the review clock to allow responses to technical concerns.",B395|B400|B807
+MOR,2011-07-13,design,The review response included a proposed move of the overburden stockpile off Morrison Point at Lake Babine Nation’s request. The revised location was 700 metres inland.,B419|B403|B402|B401|B791
+MOR,2011-07-27,regulatory,Review resumed on day 109 following supplemental information.,B396
+MOR,2011-08-25,regulatory,The province paused the review again until September 1 at the sponsor’s request.,B397
+MOR,2011-09-29,regulatory,The provincial office stopped the clock on day 176 because water and sockeye effects remained unresolved.,B398|B399
+MOR,2012-07-23,commercial,Pacific Booker reported receiving a memorandum of understanding with Lake Babine Nation. The Nation explicitly disputed that any agreement was made.,B428|B429
+MOR,2012-08-21,regulatory,The assessment report anticipated no significant adverse effects if mitigation worked. The proposed measures included a geomembrane over 96% of the tailings facility.,B417|B418
+MOR,2012-09-24,regulatory,"Ministers refused the provincial certificate following an executive recommendation that weighed environmental risks, Indigenous opposition and expected economic benefits.",B650|B431|B432|B433|B442|B443
+MOR,2012-10-01,regulatory,The public announcement emphasized sockeye and potential long-term provincial liability.,B651|B444|B445
+MOR,2013-04-03,judicial,Pacific Booker petitioned for judicial review.,B652
+MOR,2013-12-09,judicial,The Supreme Court of British Columbia quashed the refusal on procedural fairness grounds and remitted the application. It allowed the proponent and interveners to respond.,B438|B439|B440|B441
+MOR,2014-03-28,regulatory,"The provincial office granted the Ministry of Environment’s request for two additional weeks for working group submissions, to April 25.",B446|B447
+MOR,2014-05-20,regulatory,The office extended the proponent’s reply deadline by three days to May 23.,B448|B449
+MOR,2014-07-04,regulatory,The application returned to the ministers for reconsideration.,B653
+MOR,2014-08-18,regulatory,The Minister of Environment suspended review pending independent examination of the Mount Polley tailings dam breach.,B654|B663
+MOR,2015-06-09,regulatory,The minister lifted that suspension after receiving submissions on the Mount Polley findings.,B655|B665|B666|B667|B808
+MOR,2015-06-12,regulatory,The executive director referred the application again.,B664
+MOR,2015-07-07,regulatory,"Ministers ordered further work on water quality, salmon, tailings alternatives and potential effects on rights. The three-year period for information depended on approval of supplemental requirements.",B656|B657|B658|B659|B660|B661|B662|B670|B671
+MOR,2015-12-23,regulatory,"Pacific Booker submitted its first draft supplemental information requirements, later found inadequate.",B710|B711
+MOR,2019-04-04,regulatory,A second draft also failed the provincial review.,B710|B711
+MOR,2019-07-24,regulatory,Pacific Booker announced a one-year mining lease despite reported objections. The lease did not authorize production.,B741|B742|B743
+MOR,2019-08-13,regulatory,British Columbia reports that Canada notified the sponsor of termination of the federal assessment under transition provisions. The same proposal would require a new description and federal assessment.,B725|B682|B683
+MOR,2019-08-21,regulatory,The sponsor indicated interest in submitting a new federal description. Filing date unverified.,B684
+MOR,2019-08-29,regulatory,The third formal draft of supplemental requirements was also inadequate according to the province.,B710|B711
+MOR,2019-12-12,regulatory,"The office treated a fourth document as a discussion draft. Further meetings took place on February 12 and 26, 2020.",B678|B679
+MOR,2020-04-17,regulatory,The sponsor initially reported its mining lease extended to the end of 2021. It subsequently acknowledged a misunderstanding.,B744|B745
+MOR,2020-09-03,regulatory,Pacific Booker said it had missed a lease extension request because it misunderstood a COVID-19 order.,B745
+MOR,2020-10-15,regulatory,Pacific Booker linked another draft to resolution of a dispute about describing the project as in the Skeena headwaters.,B689
+MOR,2020-11-16,regulatory,The sponsor reported reinstatement of the mining lease.,B746
+MOR,2021-05-25,regulatory,The sponsor reported that the Chief Gold Commissioner declined to renew the lease but allowed retention of mineral rights.,B747|B748
+MOR,2021-07-19,regulatory,The sponsor said the three drafts and discussion document addressed the order and preferred rescission. The office concluded a clear work plan was still missing.,B799|B704|B705|B706|B795|B798
+MOR,2021-11-23,policy,"Lake Babine Nation and the province announced a section 41 collaboration agreement, a step toward negotiating a separate consent arrangement.",B749|B750|B751
+MOR,2021-12-02,regulatory,"Ministers rescinded the 2015 order, citing the low prospect of adequate further work and preferences of those responding. The signed order and later reasons support December 2 despite a December 1 reference.",B707|B708|B712|B718|B719|B722|B792
+MOR,2021-12-17,regulatory,"The office resubmitted the 2015 material, together with the earlier reasons, for a certificate decision.",B723|B724|B800|B809
+MOR,2022-02-07,regulatory,"A ministerial order extended the decision limit by seven days. Ministers refused the certificate the same day, citing unresolved risks to fish and water, diminished prospects of further assessment and an application over ten years old.",B731|B720|B726|B727|B728|B729
+MOR,2022-05-31,commercial,"Pacific Booker authorized financial statements recording CAD 29,836,916 in noncash impairment allowances for the January 31 year end, expressly attributed to the February refusal.",B752|B753|B754|B755|B756|B758
+MOR,2022-07,design,Pacific Booker reported approaching Lake Babine Nation through counsel with ideas for redesign. It reported continued opposition in November.,B765|B766|B767
+MOR,2023-05,commercial,The sponsor reported that Lake Babine’s Chief again raised cultural and environmental objections in correspondence.,B768
+MOR,2024-03,design,The sponsor offered design changes and priority employment in outreach to the Nation.,B769|B776
+MOR,2024-05-13,commercial,Pacific Booker publicly contemplated legal remedies. Management later reported postponement. No new filing established by those statements.,B778|B771
+MOR,2025-03,commercial,Pacific Booker reported a meeting between its chief executive and the Lake Babine Chief.,B772
+MOR,2025-10-22,design,Pacific Booker disclosed analysis of existing core samples.,B779
+MOR,2026-03,commercial,Management later reported losing contact with Lake Babine counterparts during February and March.,B773
+MOR,2026-04,commercial,"Management reported recording the Morrison claim through May 25, 2027.",B774
+MOR,2026-05-22,design,The sponsor retained Tetra Tech for technical review and data compilation.,B780
+MOR,2026-06-08,commercial,Pacific Booker confirmed termination of American Eagle Gold’s unsolicited bid.,B781
+MOR,2026-07-31,commercial,"The interim note showed CAD 173,957 in exploration and evaluation additions over six months and a CAD 741,358 closing balance, with a separate CAD 70,000 contiguous claim.",B761|B762|B763|B764
+MOR,2026-08-21,design,"Pacific Booker retained Tetra Tech for an updated pre-feasibility study covering tailings, water and costs. Completion in early 2027 was a forecast.",B782|B783|B784
+MOR,2026-11-09,commercial,"Pacific Booker announced a placement intended partly for Morrison and partly for general corporate purposes, subject to final exchange approval.",B785|B786
+MOR,2026-12-09,commercial,The new chief executive pledged to rebuild trust with Lake Babine Nation.,B787
+MOR,2026-12-14,commercial,In an officer appointment announcement the sponsor still described Morrison as undeveloped and a focus for advancement.,B788|B789
+MR2,2012-12-03,regulatory,Federal approval announcement for the original 18 million tonne per year proposal. This antedates Phase 2.,B120|B134|B194
+MR2,2014-05-28,regulatory,Certificate 005 amendment 001 reflected the Early Revenue Phase. Date follows the amendment schedule.,B121
+MR2,2014-10-29,design,Baffinland proposed a Phase 2 modification initially relying on more trucking.,B135|B137
+MR2,2015,commercial,Baffinland reports operations began under the Early Revenue Phase.,B461
+MR2,2015-08-27,regulatory,The Nunavut Impact Review Board treated Phase 2 as linked to certificate 005.,B136
+MR2,2016-02,design,Baffinland advised the Board of its preference for a new North Railway in place of expanded trucking.,B137
+MR2,2016-12-19,regulatory,The railway change led to further consideration by the Nunavut Planning Commission.,B138
+MR2,2018-05-29,regulatory,The Commission referred the railway proposal to the Board. The revised design included 110 km of railway to Milne Port.,B139|B141
+MR2,2018-06-11,regulatory,The Board confirmed reconsideration of certificate terms under section 12.8.2 of the Nunavut Agreement and federal legislation.,B140
+MR2,2018-08,design,The socio-economic assessment modelled a distinct Canadian capital component for the northern expansion to 12 million tonnes annually. Its scenario assumed 2018–2021 investment.,B199|B200|B201|B208
+MR2,2018-10-12,regulatory,The Board accepted the impact statement.,B150
+MR2,2018-10-30,regulatory,Certificate amendment 002 implemented the separate temporary production increase to 6 million tonnes per year through 2019.,B122|B132|B474
+MR2,2019-11,design,Baffinland confirmed Route 3 as its preferred deviation near km 67 after consideration of alternatives. It said community engagement changed the design.,B177|B178|B179|B145|B146
+MR2,2019-11-03,regulatory,The Board declined to admit a financing circular requested by Oceans North. It considered future expansion plans irrelevant to the defined proposal.,B462|B463|B471
+MR2,2019-11-05,regulatory,The Board granted the Igloolik Working Group motion to keep the record open for community submissions on a timetable proposed by Baffinland.,B464|B465
+MR2,2019-11-06,regulatory,Following NTI’s motion the Board adjourned the hearing and cancelled the Pond Inlet roundtable. It sought submissions on duration. This displaced the earlier timetable.,B466|B467|B172
+MR2,2019-12-16,regulatory,"The Board directed a suspension for at least several months, added a technical meeting and required a further pre-hearing conference. It set no fixed resumption date.",B171|B173|B174|B175|B176|B506
+MR2,2020,commercial,QIA and Baffinland notified the Board of the Inuit Certainty Agreement. QIA later distinguished the agreement from endorsement of the proposed expansion.,B158|B159
+MR2,2020-01-06,design,Baffinland documented preferred Route 3 and its rejection of Route 2 on technical grounds. The revised design also reduced Tote Road level crossings from ten to eight.,B178|B179|B143|B144
+MR2,2020-03-17,regulatory,The Board paused assessment because of public health constraints.,B151
+MR2,2020-06-18,regulatory,Amendment 003 extended the temporary production increase through 2021.,B123|B475
+MR2,2020-08-24,regulatory,The Board declined the sponsor’s request to resume on 30 October 2020.,B180
+MR2,2020-12-09,commercial,Nunavut Iron Ore agreed to a six-million wet tonne pre-sale with Glencore. Up to USD 300 million of prepayments depended on rail milestones.,B638|B641|B649|B481
+MR2,2021-01-15,regulatory,"The Board dismissed adjournment motions by the Mittimatalik hunters’ organization and Clyde River, keeping the January hearing schedule.",B156|B472|B504
+MR2,2021-01-25,regulatory,Public hearing resumed and ran through 6 February.,B152
+MR2,2021-04-15,regulatory,The Chief Public Health Officer suspended the April hearing session.,B153
+MR2,2021-11-01,regulatory,The final hearing session opened and ran through 6 November.,B154
+MR2,2021-11-30,regulatory,"The Board admitted employee statements from the union video, excluded narration and associated images, and adjusted the schedule for transboundary materials.",B226|B227|B228|B229
+MR2,2022-01-24,design,"The sponsor’s closing position specified 12 million tonnes per year north with limited make-up flexibility, and a cap of 168 ore carriers per season.",B209|B210|B148|B149
+MR2,2022-01-28,regulatory,The Board closed the public hearing record.,B182
+MR2,2022-02-04,regulatory,The Board advised of a 60-day extension for decision-making and reporting owing in part to the extent and complexity of the record.,B155|B502
+MR2,2022-05-13,regulatory,"The Board recommended against proceeding at that time. It lacked confidence in mitigation and identified risks to Inuit harvesting, culture, land use and food security.",B162|B163|B164
+MR2,2022-07-11,regulatory,"Responsible ministers extended their own decision timeline by 90 days, citing parallel review of the separate production renewal, summer capacity and consultation.",B183|B184|B185
+MR2,2022-10-04,regulatory,The separate production renewal was approved through 2022. Ministers varied three conditions and added five after further consultation.,B124|B197|B509
+MR2,2022-11-03,regulatory,"Amendment 004 implemented the production renewal, including conditions 185–189.",B125|B197
+MR2,2022-11-16,regulatory,Federal ministers accepted the recommendation against Phase 2 under paragraph 112(6)(a) and maintained the current certificate. A new assessment was contemplated for changes.,B186|B187|B190|B193
+MR2,2023-03,commercial,"Nunavut Iron Ore deferred delivery under the pre-sale agreement, triggering restrictions on additional debt and dividends.",B646|B647
+MR2,2023-10-17,regulatory,Federal ministers approved the separate Sustaining Operations Proposal.,B126
+MR2,2023-11-17,regulatory,Amendment 005 allowed 6 million tonnes per year through 2024 and limited additional shipping of stranded ore in 2023 and 2024.,B127|B128|B129
+MR2,2024,commercial,The debtors subsequently reported a workforce reduction of more than 20% as one of several cost measures. No specific cause isolated.,B497
+MR2,2024-06,regulatory,"Baffinland proposed continuing 6 million tonnes per year of northern transport up to 2030 under Sustaining Operations Proposal 2, with possible extension to 2032 if Steensby was delayed.",B617|B624|B625|B626
+MR2,2024-08-19,regulatory,The Board commenced technical review of the Sustaining Operations Proposal 2 addendum.,B627
+MR2,2024-10-02,regulatory,Baffinland filed responses to information requests on the separate sustaining application.,B637|B635|B636
+MR2,2024-10-03,regulatory,At Baffinland’s request the Board suspended assessment of Sustaining Operations Proposal 2. It specified 3 October 2027 as the deadline to request resumption before statutory termination.,B628|B629|B630
+MR2,2025-01-01,regulatory,Amendment 005 provided for reversion to 4.2 million tonnes annually for both trucking and shipping after 2024 unless further modified. The 2026 affidavit confirms that limit.,B130|B131|B487|B618
+MR2,2025-10-09,commercial,"Baffinland reports the end of the 2025 shipping season, 49 ore carriers and 4.34 million dry metric tonnes shipped.",B451|B452|B453|B610
+MR2,2025-12-31,commercial,Consolidated notes show USD 50 million advanced and rail milestones unmet for the remaining USD 250 million. The 2026 affidavit attributes cancellation of that tranche to rejection.,B641|B642|B643|B639|B640|B481
+MR2,2026-01-29,commercial,"Baffinland announced key authorizations for the separate Steensby development, with construction intent conditional on finance, plans and contracts.",B454|B455
+MR2,2026-05-14,commercial,"In sworn evidence the debtors attributed distress to pre-approval Milne commitments and refusal among several causes, and reported insufficient committed capital for the revived southern plan.",B485|B488|B489|B491|B493|B494|B495|B496|B499|B500
+MR2,2026-05-15,judicial,The Ontario court granted creditor protection and appointed FTI as monitor.,B456|B476|B501
+MR2,2026-05-29,commercial,Baffinland reported 4.2 million dry metric tonnes hauled and 4.34 million shipped. It marked both conditions compliant despite the apparent difference from the 4.2 million shipping limit. No regulator determination inferred.,B450|B451|B452|B453|B609|B610|B611|B612|B130|B131|B618
+MR2,2026-06-30,commercial,Baffinland confirmed debtor-in-possession financing and reported continued mine and Milne Port operations.,B457
+MR2,2026-10-14,judicial,The court noted that an agreement with QIA and NTI would require changes to the sale and investment solicitation process.,B479
+MR2,2026-10-26,judicial,"The court signed the order approving the sale and investment solicitation process, according to the monitor.",B478
+MR2,2026-10-29,judicial,The court authorized execution of a participation agreement. The monitor describes participation and information rights for QIA and NTI.,B477|B480
+MR2,2026-11-27,commercial,The court-appointed monitor reported that the debtors had reduced Steensby spending to necessary asset preservation.,B458
+MR2,2026-12-04,judicial,The court extended the creditor stay through 31 March 2027. It found funding sufficient for operations and proceedings over that period. No transaction completion inferred.,B459|B460
+MR2,2026-12-09,regulatory,The Board’s report of its September visit described northern mining and haulage in operation. It described the proposed Steensby infrastructure as still in pre-construction.,B620|B621|B622|B623

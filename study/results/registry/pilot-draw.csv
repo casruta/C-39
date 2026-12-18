@@ -1,0 +1,13 @@
+slot,position,source_id,disposition,study_id,reason,pool_size,sha256
+9,1,12020,ineligible,,Telecommunications network outside manufacturing and transport,11,05ff8857261e96b2cae284ccc3e3d8df6038b3f6c9c7b9428e711d6268b100af
+9,2,12192,ineligible,,Data centre outside manufacturing and transport,11,46b92be8f6f5676d91fb26a0979d8572512d406c0a9725663e59d354236a9f9f
+9,3,12183,ineligible,,Data centre outside manufacturing and transport,11,4f813ddbecbb290d353b2dab0fbbda3595657276b233e2741bf79ef53b8f93c7
+9,4,12118,selected,ACE,New rail terminal with post-transition sanction. Original announcement unresolved,11,4fd2ff70cc61434a2d02dd7d062abf0c9b513d09e63c3eaf5162f0a92f22e256
+9,5–11,,not reviewed,,Review ended after recorded candidates. No inference about later ranks,11,
+10,1,7014,selected,EWC,Ontario peaking plant addition. Prior public meetings and later operating evidence,42,015a2218039b7dc8eec8aee606d11f4e4e2714e15c41f64777698660ca656d60
+10,2–42,,not reviewed,,Review ended after recorded candidates. No inference about later ranks,42,
+11,1,3656,selected,TRV,System operator confirms service. Organized action search remains incomplete,160,02c7c95f37fed47a116d693c612d49968401ead3e89c057d8faf5428b4e8cda5
+11,2–160,,not reviewed,,Review ended after recorded candidates. No inference about later ranks,160,
+12,1,2003,retained,MGP,Actual commercial stop and strong evidence of organized opposition. Fails negative comparison,37,17afd8732be78ac75fb7c8893c17665ccb9fd29eecffe0c5523b2c22e6fd9bce
+12,2,644,reserve,GEN,Both partners discontinued development. Earlier organized participation unresolved,37,18e0528749d9ce4b76256af6097df49483989ba0c2ac8facfa93cf39f42ae215
+12,3–37,,not reviewed,,Review ended after recorded candidates. No inference about later ranks,37,

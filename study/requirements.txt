@@ -1,0 +1,8 @@
+# Python 3.12.14. Pandoc 3.1.11.1 is separate and needed only for the offline reader.
+matplotlib==3.10.8
+numpy==2.3.5
+pillow==13.0.0
+reportlab==4.4.9
+PyMuPDF==1.26.6
+openpyxl==3.1.5
+fonttools==4.61.1

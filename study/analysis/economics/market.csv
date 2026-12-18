@@ -1,0 +1,28 @@
+year,series,unit,annual_daily_mean,change_from_2023,sources
+2023,"Canadian crude exports, all modes",m³/day,635075.58,0.00,E110|E111|E112|E113
+2023,"Canadian crude exports, rail",m³/day,15619.13,0.00,E114|E115
+2023,"Canadian crude exports, all modes",bbl/day,3996439.80,0.00,E110|E111|E112|E113
+2023,"Canadian crude exports, rail",bbl/day,98288.96,0.00,E114|E115
+2023,"Canadian crude exports, PADD II",bbl/day,2446464.60,0.00,E110|E112|E113|E128
+2023,"Canadian crude exports, PADD III",bbl/day,757011.50,0.00,E110|E112|E113|E128
+2023,"Canadian crude exports, PADD V",bbl/day,285462.10,0.00,E110|E112|E113|E128
+2023,"Canadian crude exports, Other",bbl/day,126511.10,0.00,E110|E112|E113|E128
+2023,Sumas and Westridge crude deliveries labelled export,m³/day,43222.56,0.00,E100|E101|E102|E116|E123|E133
+2024,"Canadian crude exports, all modes",m³/day,673813.89,38738.31,E110|E111|E112|E113
+2024,"Canadian crude exports, rail",m³/day,14089.69,-1529.44,E114|E115
+2024,"Canadian crude exports, all modes",bbl/day,4240214.42,243774.62,E110|E111|E112|E113
+2024,"Canadian crude exports, rail",bbl/day,88664.42,-9624.55,E114|E115
+2024,"Canadian crude exports, PADD II",bbl/day,2555093.00,108628.40,E110|E112|E113|E128
+2024,"Canadian crude exports, PADD III",bbl/day,714594.30,-42417.20,E110|E112|E113|E128
+2024,"Canadian crude exports, PADD V",bbl/day,389113.00,103650.90,E110|E112|E113|E128
+2024,"Canadian crude exports, Other",bbl/day,178468.90,51957.80,E110|E112|E113|E128
+2024,Sumas and Westridge crude deliveries labelled export,m³/day,75536.81,32314.26,E100|E101|E102|E116|E123|E133
+2025,"Canadian crude exports, all modes",m³/day,698335.22,63259.64,E110|E111|E112|E113
+2025,"Canadian crude exports, rail",m³/day,12275.24,-3343.89,E114|E115
+2025,"Canadian crude exports, all modes",bbl/day,4394523.69,398083.89,E110|E111|E112|E113
+2025,"Canadian crude exports, rail",bbl/day,77246.31,-21042.65,E114|E115
+2025,"Canadian crude exports, PADD II",bbl/day,2647721.30,201256.70,E110|E112|E113|E128
+2025,"Canadian crude exports, PADD III",bbl/day,564370.30,-192641.20,E110|E112|E113|E128
+2025,"Canadian crude exports, PADD V",bbl/day,381947.80,96485.70,E110|E112|E113|E128
+2025,"Canadian crude exports, Other",bbl/day,445697.10,319186.00,E110|E112|E113|E128
+2025,Sumas and Westridge crude deliveries labelled export,m³/day,106105.72,62883.17,E100|E101|E102|E116|E123|E133

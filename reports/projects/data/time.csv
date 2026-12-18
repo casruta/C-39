@@ -1,0 +1,5 @@
+group,request,n,application_notice_n,application_notice_median_days
+all,yes,24,21,322.0
+all,no,26,23,134.0
+both notice types,yes,20,20,322.5
+both notice types,no,5,5,312.0

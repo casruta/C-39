@@ -1,0 +1,86 @@
+data/charts/01-inventory.csv 5a98c09a584fa5cd2157d4349ebcf547127daea86b032efeb29975be7c8c480d
+data/charts/02-positions.csv 5e7449e19fbfad4ed1883cf68684689be046b79f20aa89b03e74ed589c970e6c
+data/charts/03-time.csv f3daa1f6e87084ac4f2c960b38427b17bd945c0550ef163c71335e0fc0f19df8
+data/charts/04-coal.csv 85441f8267521f712b74bd25d88e5f3ddec381c7b3456d9eafb851637d826672
+results/cases/actions.csv eebfd64299c8ddcb39263498e9c1463a65b5662f774d74ff2784557c51d72b4e
+data/design/families.csv 0c2f60a6767da8599ccdb8bf48c9f58da44800e7f40ff4de7be3918482e2b150
+MPI 2025 Data Cost 2025 (CAD) {$M} 474 Counter({'Energy': 318, 'Mining': 132, 'Forest': 24})
+Total CAD millions 636589.064640250000002
+100 359 12 630226.310 75.7 99.0
+250 262 4 614014.844 55.3 96.5
+500 185 5 585271.787 39.0 91.9
+1000 106 8 526680.887 22.4 82.7
+5000 25 2 345413.6 5.3 54.3
+Données IGP 2025 Coût 2025 (CAD) {M$} 474 Counter({'Énergie': 318, 'Minier': 132, 'Forêt': 24})
+Total CAD millions 636589.064640250000002
+100 359 12 630226.310 75.7 99.0
+250 262 4 614014.844 55.3 96.5
+500 185 5 585271.787 39.0 91.9
+1000 106 8 526680.887 22.4 82.7
+5000 25 2 345413.6 5.3 54.3
+Selected 210 2015-11-09 2026-10-14
+Indigenous opposition 10 AJX CGL EAS FRO KIN KXL MOR MR2 PNW SAG
+Indigenous objection 13 AJX CGL CLY EAS FRO GRM MOR MR2 NG NPU PNW SAG TMX
+Indigenous support 6 CGL FRO GRM KXL MR2 NG
+Indigenous conditional_support 5 FRO GRM MR2 PNW TMX
+Indigenous mixed 5 FRO MOR MR2 NG TMX
+Indigenous neutral 3 GRM MR2 TMX
+Indigenous unknown 3 CGL EAS PNW
+Indigenous adverse 15 AJX CGL CLY EAS FRO GRM KIN KXL MOR MR2 NG NPU PNW SAG TMX
+Indigenous favourable 8 CGL FRO GRM KXL MR2 NG PNW TMX
+Indigenous both 8 CGL FRO GRM KXL MR2 NG PNW TMX
+environmental opposition 12 CGL EAS FRO GRM KIN KXL MR2 NG NPU OST PNW SAG
+environmental objection 10 AJX EAS FRO GRM KIG KXL MR2 NG NPU TMX
+environmental support 0
+environmental conditional_support 0
+environmental mixed 0
+environmental neutral 1 MR2
+environmental unknown 0
+environmental adverse 15 AJX CGL EAS FRO GRM KIG KIN KXL MR2 NG NPU OST PNW SAG TMX
+environmental favourable 0
+environmental both 0
+labour opposition 3 CGL SAG TMX
+labour objection 1 EAS
+labour support 7 EAS FRO GRM KXL MR2 NPU SAG
+labour conditional_support 1 SAG
+labour mixed 0
+labour neutral 2 MR2 NPU
+labour unknown 3 CGL FRO PNW
+labour adverse 4 CGL EAS SAG TMX
+labour favourable 7 EAS FRO GRM KXL MR2 NPU SAG
+labour both 2 EAS SAG
+Labour before new evidence 27 {'opposition': {'CGL', 'TMX', 'SAG'}, 'objection': {'EAS'}, 'support': {'KXL', 'EAS', 'FRO', 'NPU', 'MR2'}, 'conditional_support': set(), 'mixed': set(), 'neutral': {'MR2', 'NPU'}, 'unknown': {'PNW', 'CGL', 'FRO'}, 'adverse': {'CGL', 'TMX', 'SAG', 'EAS'}, 'favourable': {'KXL', 'EAS', 'MR2', 'NPU', 'FRO'}, 'both': {'EAS'}}
+Labour positions after new evidence Counter({'support': 22, 'opposition': 4, 'unknown': 3, 'neutral': 2, 'objection': 1, 'conditional_support': 1})
+Any target opposition 15
+Any target objection 15
+Any target support 9
+Any target conditional_support 6
+Any target mixed 5
+Any target neutral 4
+Any target unknown 4
+Any target adverse 17
+Any target favourable 11
+Any target both 11
+KXL [('Indigenous', 'opposition', 'D115|D116|D128|D120|D121|D122|D123|D124|D125|D114|D127'), ('environmental', 'opposition', 'D115|D116|D128|D120|D121|D122|D123|D124|D125|D114|D127'), ('environmental', 'opposition', 'D117|D120|D121|D122|D123|D124|D125|D114|D127'), ('labour', 'support', 'D118'), ('Indigenous', 'opposition', 'D129|D130|D131'), ('environmental', 'objection', 'D132|D133|D134|D135|D137|D175|D138|D139'), ('labour', 'support', 'D146'), ('Indigenous', 'support', 'D147|D148|D149'), ('labour', 'support', 'D150|D153|D177'), ('labour', 'support', 'D151|D152|D153|D177')]
+R002 8 passage and hash confirmed
+R003 6 passage and hash confirmed
+R004 5 passage and hash confirmed
+R005 5 passage and hash confirmed
+R006 2 passage and hash confirmed
+R007 2 passage and hash confirmed
+R008 11 passage and hash confirmed
+R009 18 passage and hash confirmed
+B813 38 passage and hash confirmed
+AUC 309 Counter({'no': 26, 'yes': 24, 'unclear': 1}) 2022-04-11 2025-05-14 2023-02-08 2025-10-27
+all yes 24 21 322 [244, 245, 245, 246, 250, 261, 286, 302, 303, 312, 322, 323, 348, 428, 432, 462, 485, 532, 541, 553, 844]
+all no 26 23 134 [56, 58, 65, 77, 77, 85, 90, 100, 106, 121, 126, 134, 140, 142, 151, 161, 163, 258, 295, 312, 329, 408, 436]
+both notice types yes 20 20 322.5 [244, 245, 246, 250, 261, 286, 302, 303, 312, 322, 323, 348, 428, 432, 462, 485, 532, 541, 553, 844]
+both notice types no 5 5 312 [258, 295, 312, 329, 408]
+Unclear [('29156', 'unclear', '2024-08-01', '2024-10-31', False, 91)]
+Exclude hearing year conflict, both notices, yes 323
+CPI {'2019': Decimal('136.0'), '2025': Decimal('164.2')}
+['Met Coal Price (USD/Tonne) 100 140 200', 'Provincial Tax Avg/yr (2019) ($ Million) $6 $19 $38', 'Provincial Tax NPV8 (2019) ($ Million) $33 $126 $274', 'Federal Tax Avg/yr (2019) ($ Million) $10 $28 $57', 'Federal Tax NPV8 (2019) ($ Million) $49 $190 $411', 'Royalties Tax Avg/yr (2019) ($ Million) $3 $30 $65', 'Royalties NPV8 (2019) ($ Million) $26 $187 $452']
+low 100 19 108 22.9
+reference 140 77 503 93.0
+high 200 160 1137 193.2
+All four checks passed.

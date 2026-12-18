@@ -1,0 +1,8 @@
+project_id,date,axis,event,sources
+STC,2016-09-15,judicial,2016 BCCA 377 dismissed the landowner association’s statutory challenge to the provincial certificate.,Q090
+TMX,2017-01-10,regulatory,B.C. ministers issued environmental assessment certificate E17-01. The signed instrument and later ministerial reasons agree on this date.,Q103|Q101|Q108
+TMX,2018-05-24,judicial,2018 BCSC 844 upheld the reasonableness of B.C.’s consultation finding and dismissed the Squamish Nation petition.,Q093
+TMX,2018-05-24,judicial,2018 BCSC 843 dismissed Vancouver’s separate statutory and procedural fairness challenge.,Q094
+TMX,2019-09-17,judicial,2019 BCCA 321 upheld provincial consultation. A changed federal assessment prompted reconsideration of certificate conditions alone.,Q091|Q105|Q107
+TMX,2019-09-17,judicial,"2019 BCCA 322 remitted conditions on the same certificate in the City’s separate appeal, solely because the federal report had changed.",Q092|Q109|Q103|Q100
+TMX,2022-02-24,regulatory,"After both appeals, B.C. ministers revised condition 35, added conditions 38 and 39 and amended the definitions in a single order.",Q096|Q100|Q101|Q110|Q111

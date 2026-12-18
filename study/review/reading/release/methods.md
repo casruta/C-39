@@ -1,0 +1,9 @@
+# Independent calculation record
+
+The task was to recover each chart’s comparison, denominator, date basis, participant scope and limits from source records before reviewing any publication or response. The verification covered source meaning and arithmetic, including changes from the new union evidence. I did not independently adjudicate every original actor position or regulatory request.
+
+Python 3.12.14 with openpyxl 3.1.5 allowed direct comparisons with the English and French active workbooks. The standard library handled CSV, index JSON, dates, decimal values and the zipped Statistics Canada source. I used Poppler pdftotext 25.03.0 in layout mode to check the new union passages and panel evidence, and pdfplumber 0.11.9 to distinguish annual from discounted rows by position in Benga’s original table. The script checks original file hashes before reading the workbooks, official indexes, CPI table and selected PDF evidence. The primary question can be answered with these sources and required no new downloads. Run the checks with `python -B /workspace/activity/key-last/recheck.py`.
+
+I first detected a difference in the actor label for the excluded personal statement DM1567 while the integrated files were changing. The coordinator received the discrepancy. I reran the complete comparison after integration and verified all 430 action records against their collection files, including that corrected label. The chart inputs were unchanged. The conflict in the hearing notice year and the ambiguity about Local 144’s endorsement are disclosed in the key. An unavailable optional HTML library was unnecessary because Python’s HTMLParser could read the NRCan summary.
+
+The input fingerprints and verified calculations are in `recheck.log`. The check stops on any numerical discrepancy, unresolved join, conflicting source hash or mismatched selected passage.

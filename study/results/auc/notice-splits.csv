@@ -1,0 +1,16 @@
+group,request,n,refused,hearing_notice,first_public_notice_n,first_public_notice_median_days,application_notice_n,application_notice_median_days,before_hearing_notice_n,before_hearing_notice_median_days,hearing_notice_n,hearing_notice_median_days
+all,yes,24,4,23,24,307.5,21,322.0,20,75.0,23,243.0
+all,no,26,3,5,23,134.0,23,134.0,5,69.0,5,230.0
+all,unclear,1,0,0,1,91.0,1,91.0,0,,0,
+hearing notice,yes,23,4,23,23,312.0,20,322.5,20,75.0,23,243.0
+hearing notice,no,5,2,5,5,312.0,5,312.0,5,69.0,5,230.0
+hearing notice,unclear,0,0,0,0,,0,,0,,0,
+both notice types,yes,20,2,20,20,322.5,20,322.5,20,75.0,20,239.0
+both notice types,no,5,2,5,5,312.0,5,312.0,5,69.0,5,230.0
+both notice types,unclear,0,0,0,0,,0,,0,,0,
+hearing notice excluding year conflict,yes,22,4,22,22,312.5,19,323.0,19,76.0,22,252.0
+hearing notice excluding year conflict,no,5,2,5,5,312.0,5,312.0,5,69.0,5,230.0
+hearing notice excluding year conflict,unclear,0,0,0,0,,0,,0,,0,
+no hearing notice identified,yes,1,0,0,1,245.0,1,245.0,0,,0,
+no hearing notice identified,no,21,1,0,18,113.5,18,113.5,0,,0,
+no hearing notice identified,unclear,1,0,0,1,91.0,1,91.0,0,,0,

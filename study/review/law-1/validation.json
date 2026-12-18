@@ -1,0 +1,23 @@
+{
+  "ratings": {
+    "records": 34,
+    "groups": {
+      "contributory": 2,
+      "substantial": 8,
+      "uncertain": 5,
+      "none": 11,
+      "direct": 7,
+      "unassessed": 1
+    },
+    "sources": 180
+  },
+  "eligibility": {
+    "records": 15,
+    "groups": {
+      "indeterminate": 13,
+      "context": 1,
+      "eligible": 1
+    },
+    "sources": 90
+  }
+}

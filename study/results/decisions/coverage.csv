@@ -1,0 +1,38 @@
+dimension,group,all_files,lead_files,linked_files,linked_decisions,file_ids,linked_ids
+province,AB,6,2,2,3,ACE|FRO|GEN|GRM|SUN|TRV,FRO|GRM
+province,BC,5,4,2,2,AJX|CGL|MOR|PNW|STC,AJX|PNW
+province,MB,1,0,0,0,MMT,
+province,NS,1,1,1,1,NPU,NPU
+province,NU,3,3,2,5,CLY|KIG|MR2,CLY|MR2
+province,ON,4,2,2,2,EWC|HYO|KIN|OST,KIN|OST
+province,QC,1,1,0,0,SAG,
+province,multi-region,6,4,4,7,CHP|EAS|KXL|MGP|NG|TMX,EAS|KXL|NG|TMX
+sector,Exploration,1,1,1,1,CLY,CLY
+sector,Gas generation,2,0,0,0,EWC|GEN,
+sector,Hydroelectricity,1,0,0,0,STC,
+sector,LNG,2,2,1,1,PNW|SAG,PNW
+sector,Manufacturing and processing,1,0,0,0,SUN,
+sector,Mining,5,5,3,7,AJX|GRM|KIG|MOR|MR2,AJX|GRM|MR2
+sector,Nuclear waste,1,1,1,1,KIN,KIN
+sector,Oil sands,1,1,1,1,FRO,FRO
+sector,Ownership,1,0,0,0,HYO,
+sector,Pipeline,7,5,4,7,CGL|CHP|EAS|KXL|MGP|NG|TMX,EAS|KXL|NG|TMX
+sector,Pulp,1,1,1,1,NPU,NPU
+sector,Rail and terminals,1,0,0,0,ACE,
+sector,Renewables,2,1,1,1,OST|TRV,OST
+sector,Transmission,1,0,0,0,MMT,
+kind,expansion,6,3,3,8,CHP|EWC|GEN|KXL|MR2|TMX,KXL|MR2|TMX
+kind,exploration,1,1,1,1,CLY,CLY
+kind,mixed,3,2,2,2,EAS|MGP|NPU,EAS|NPU
+kind,new,16,11,7,9,ACE|AJX|CGL|FRO|GRM|KIG|KIN|MMT|MOR|NG|OST|PNW|SAG|STC|SUN|TRV,AJX|FRO|GRM|KIN|NG|OST|PNW
+kind,privatization,1,0,0,0,HYO,
+case_status,construction,1,0,0,0,ACE,
+case_status,construction halted,1,0,0,0,SUN,
+case_status,facility closure,1,1,1,1,NPU,NPU
+case_status,operating,7,2,1,2,CGL|CHP|EWC|MMT|STC|TMX|TRV,TMX
+case_status,ownership transaction,1,0,0,0,HYO,
+case_status,regulator stopped,9,9,6,11,AJX|CLY|GRM|KIG|MOR|MR2|NG|OST|SAG,AJX|CLY|GRM|MR2|NG|OST
+case_status,sponsor stopped,7,5,5,6,EAS|FRO|GEN|KIN|KXL|MGP|PNW,EAS|FRO|KIN|KXL|PNW
+cohort,context,4,2,2,2,CHP|CLY|HYO|NPU,CLY|NPU
+cohort,continuing,19,15,11,18,AJX|CGL|EAS|FRO|GEN|GRM|KIG|KIN|KXL|MGP|MMT|MOR|MR2|NG|OST|PNW|SAG|STC|TMX,AJX|EAS|FRO|GRM|KIN|KXL|MR2|NG|OST|PNW|TMX
+cohort,new,4,0,0,0,ACE|EWC|SUN|TRV,

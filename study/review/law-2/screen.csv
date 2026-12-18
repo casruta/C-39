@@ -1,0 +1,10 @@
+project_id,name,proponent,sources
+CLY,Clyde River offshore seismic survey,"TGS-NOPEC Geophysical Company ASA, Multi Klient Invest AS and Petroleum Geo-Services Inc.",A201|A202|A205|A213|A214|A215|A245|A247|A248|A249|A250|A251|A252
+CHP,Chippewas of the Thames and Line 9B,Enbridge Pipelines Inc.,A221|A222|A224|A225|A234|A235|A261|A262|A264
+NG,Northern Gateway,"Northern Gateway Pipelines Limited Partnership, with Northern Gateway Pipelines Inc. as general partner",A001|A002|A003|A004|A005|A006|A007|A008|A009|A017|A023|A024|A037|A063|A083|A085|A086|A089|A095
+TMX,Trans Mountain Expansion,Trans Mountain Pipeline ULC as general partner of Trans Mountain Pipeline L.P.,A100|A101|A102|A103|A104|A105|A106|A110|A159|A170|A173|A180|A182|A306|A308|A310|A311|A315
+CGL,Coastal GasLink,Coastal GasLink Pipeline Ltd.,D001|D002|D003|D020|D042|D045|D046|D047
+KXL,Keystone XL,TransCanada Keystone Pipeline GP Ltd. and US affiliates,D101|D102|D103|D104|D123|D135|D153|D156|D157|D169|D171
+EAS,Energy East Pipeline,Energy East Pipeline Ltd. and TransCanada PipeLines Limited,D201|D202|D203|D206|D209|D210|D267|D268|D276|D277|D281
+PNW,Pacific NorthWest LNG,"Pacific NorthWest LNG Limited Partnership, led by PETRONAS",D301|D302|D303|D312|D352|D358|D359|D360|D362|D363
+FRO,Teck Frontier Oil Sands Mine,Teck Resources Limited,D401|D403|D406|D442|D499|D503|D512|D517|D519|D521|D522|D528|D529

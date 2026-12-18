@@ -1,0 +1,13 @@
+Screened 102 event rows in 16 of 27 files
+Judicial event dispositions {'injunction': 6, 'non_consultation': 1, 'pre_window': 22, 'leave': 10, 'hearing': 2, 'core': 5, 'correction': 3, 'suspension': 1, 'filing': 8, 'refusal': 1, 'discontinuance': 2, 'civil': 5, 'foreign': 13, 'directive': 1, 'creditor': 8, 'agreement': 1, 'release': 1, 'settlement': 5, 'status': 1, 'arbitration': 5, 'expanded': 1}
+All referenced source hashes checked 313
+Challenge and decision sensitivity
+four direct 3 3 3 5 5 5
+four and agreement 3 3 4 6 6 6
+captured direct 3 3 3 6 6 6
+captured and agreement 3 3 4 7 7 7
+extra permit 3 3 3 7 7 7
+extra permit and agreement 3 3 4 8 8 8
+events 749 7d2eec22dca7c08ad98c9c6d1150f6a8fafc5b1cf9e9f4fc66b878a637f03259
+sources 2919 208b946935d24dc55adbeac7860a844b91da0548875e269e15762b3b5be7417c
+cases 27 752e3ee0455292111a83ba0045adcb721dbfdab304c64b7116a57a5af07e37f7

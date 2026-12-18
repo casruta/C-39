@@ -1,0 +1,104 @@
+project_id,date,axis,event,sources
+MMT,2011,commercial,"Minnesota Power signed a long-term purchase agreement, later identified as an early driver of the proposed interconnection.",J151|J159|J199
+MMT,2013-04-17,policy,"Manitoba directed a provincial review of the preferred plan, including the proposed Dorsey line and two generating projects.",J152
+MMT,2013-06,design,Public engagement began before formal route open houses.,J282
+MMT,2013-08-16,regulatory,Manitoba Hydro filed its development plan business case with the Manitoba Public Utilities Board.,J153
+MMT,2013-11,design,"The utility presented possible border crossings, an estimated CAD 350 million cost and 2020 service target. The provincial designation order was issued November 6.",J154|J155|J170
+MMT,2014-06-20,regulatory,"The Manitoba Public Utilities Board recommended the interconnection and Keeyask, while recommending against Conawapa. It separated the two national segments.",J156|J157|J269
+MMT,2014-11-21,regulatory,Manitoba Hydro filed an Environment Act proposal.,J270
+MMT,2015-05-13,regulatory,SaskPower signalled support after reviewing potential network impacts.,J158
+MMT,2015-07,regulatory,Provincial Crown consultation began.,J272
+MMT,2015-09-22,regulatory,Manitoba Hydro filed the provincial impact statement including construction employment estimates.,J271|J163|J164|J165
+MMT,2015-10-08,regulatory,"The federal project description forecast summer 2017 construction and May 31, 2020 service.",J159|J160|J161
+MMT,2016-12-16,regulatory,The utility applied to the National Energy Board for approval of the new line and associated changes.,J161|J286
+MMT,2017-01-19,regulatory,The Manitoba Métis Federation filed concerns with the National Energy Board.,J161
+MMT,2017-09,regulatory,The Manitoba Clean Environment Commission recommended a Class 3 licence with conditions.,J169|J204
+MMT,2017-12-15,regulatory,Federal Cabinet designated the project for a certificate process.,J170
+MMT,2018-02-16,regulatory,"Shoal Lake #40 sought additional time, citing consultation with members, technical preparation and unresolved participant funding.",J171|J289
+MMT,2018-03-05,regulatory,Ruling 5 revised information-request deadlines. Oral traditional evidence moved from May 23 to June 4 and the oral hearing from May 28 to June 18.,J173|J174|J289
+MMT,2018-03-21,policy,Manitoba authorized a directive telling the utility to refrain from proceeding with the agreement with the Manitoba Métis Federation at that time. Procurement and specified mitigation arrangements were excepted.,J304|J182|J305
+MMT,2018-04-18,regulatory,Ruling 6 denied a separate coalition adjournment motion after four First Nations supported postponement and Peguis argued for continuing.,J175|J176|J177|J178|J179
+MMT,2018-06,regulatory,The Board heard evidence and arguments. Shoal Lake sought refusal or deferral and the Manitoba Métis Federation sought implementation or comparable accommodation before approval.,J181|J182|J183|J266
+MMT,2018-11-15,regulatory,"The National Energy Board found economic need and approved subject to 28 conditions and federal Cabinet approval. Its record scheduled commissioning for May 29, 2020.",J184|J185|J186|J195|J196|J200
+MMT,2019-04-04,regulatory,Manitoba issued Environment Act Licence 3288. The minister declined a proposed visual screening condition on feasibility grounds.,J203|J204
+MMT,2019-06-05,regulatory,The regulator dates the Natural Resources Canada proposal to June 5. Its June 4 letter cited Indigenous consultation and Federal Court of Appeal guidance in Tsleil-Waututh Nation in proposing five amendments.,J301|J302
+MMT,2019-06-13,regulatory,Federal Cabinet approved issuance and changed conditions in P.C. 2019-784.,J205
+MMT,2019-06-18,regulatory,Certificate EC-059 authorized construction and operation with conditions including implementation and tracking of Indigenous commitments.,J206|J207|J208|J266
+MMT,2019-07-23,regulatory,The Manitoba Métis Federation raised non-compliance allegations about commitments and the tracking table.,J208|J222
+MMT,2019-08,construction,The monitoring committee hired four Indigenous monitors. The August 23–31 progress report records foundation installation and tower work before the September start used in a later summary.,J209|J211|J213
+MMT,2019-09-05,regulatory,The Manitoba Métis Federation sought a halt pending an answer to compliance concerns.,J215
+MMT,2019-09-06,commercial,The updated commitment table specified separate First Nation and Métis components within the Indigenous tender requirement.,J216
+MMT,2019-10-10,regulatory,The new federal regulator accepted two additional submissions outside the initial process and gave Manitoba Hydro a final right of reply.,J217
+MMT,2020-01-08,regulatory,Community representatives sought additional time to review Crown land offsets with leadership.,J219
+MMT,2020-01-24,regulatory,Manitoba Hydro requested more time for the land plan while retaining the service target.,J219|J220
+MMT,2020-03-30,policy,The utility described a provincial pandemic priority designation and changes to consultation methods while retaining June 1 service plans.,J275
+MMT,2020-04-15,construction,Manitoba Hydro’s monitoring report dates construction completion to April 15.,J211
+MMT,2020-05-07,regulatory,The commission moved the land plan deadline from before operations to August 31 to permit more consultation while allowing the proposed service start.,J220|J221
+MMT,2020-05-21,judicial,"Following a Manitoba court ruling on review of the provincial directive, the commission invited submissions on the implications for certificate compliance.",J305|J226
+MMT,2020-06-01,commercial,The line entered partial service. The US transmission rights fee period also began in June.,J212|J265
+MMT,2020-06-04,regulatory,The Manitoba Métis Federation applied for enforcement or suspension of the certificate.,J222
+MMT,2020-07-15,regulatory,"Sagkeeng Anicinabe First Nation questioned the revised offset area, trust funding and process for selecting land.",J223
+MMT,2020-08-11,regulatory,The commission found compliance with conditions 3 and 15. The table addressed the tender issue. The disputed agreements fell outside those conditions and suspension was denied.,J225|J226|J227|J268
+MMT,2020-08-31,regulatory,The utility filed its Crown Land Offset Measures Plan.,J229
+MMT,2020-10-01,regulatory,The Manitoba Métis Federation disputed the adequacy of the Crown land and wetland plans.,J228
+MMT,2020-11-01,commercial,"The project, including station upgrades, entered full service.",J212|J290
+MMT,2020-12-02,regulatory,Manitoba Hydro filed an updated land plan in response to an information request.,J229
+MMT,2021-05-28,regulatory,"The commission accepted compliance with both offset plan conditions. Indigenous feedback had influenced land selection, compensation methodology and review funding.",J230|J231|J232|J233|J234|J235|J288
+MMT,2021-09-23,commercial,Manitoba Hydro linked higher export revenue to contracts enabled by both Keeyask and the line and identified offsetting costs of the line entering service.,J236|J276
+MMT,2022,commercial,Manitoba Hydro established the Crown land trust and transferred initial funding.,J260|J278
+MMT,2023-01-13,commercial,"An employment and economy memorandum reported construction labour, purchases and estimated taxes for January 2019 through October 2020.",J239|J241|J246|J249|J253|J255
+MMT,2023-03-31,commercial,The utility reported further capital expenditures on the project during fiscal 2022/23.,J238
+MMT,2023-08-03,commercial,The Manitoba Métis Federation and Manitoba Hydro announced a wider Revitalization Agreement on existing development effects and future processes.,J256|J257|J281
+MMT,2026-01-31,regulatory,"The fifth environmental monitoring report confirmed continued operation, described issues raised by monitors and documented seasonal follow-up.",J214|J277|J290
+MMT,2026-03-31,commercial,The financial statements continued to identify transmission rights obligations for the US Great Northern line through May 2040.,J265
+MMT,2026-07-31,regulatory,The monitoring committee report recorded trust purchases and a conditional third offer. Closing that purchase and transfer to Crown land were unverified.,J261|J262|J279|J280
+MMT,2026-08-07,regulatory,"The utility filed the July 31 commitment update, including the tender content split and the reference to the Revitalization Agreement.",J257|J258|J259|J281
+STC,1958,design,The potential third Peace River dam site was identified.,J001
+STC,1983,regulatory,The B.C. Utilities Commission rejected the energy project certificate application because need at that time was unproven.,J001
+STC,2004,design,BC Hydro renewed its interest around this year after removing the project from its plan in the early 1990s.,J002
+STC,2007,regulatory,Consultation started with eleven affected First Nations.,J003
+STC,2007-12,design,The initial feasibility review of existing work reported a nominal cost range.,J004
+STC,2010,policy,The Clean Energy Act exempted Site C from the usual provincial public convenience and necessity certificate requirement.,J007
+STC,2010-04-19,policy,The province advanced Site C to review with an anticipated 2020 supply date.,J005|J006
+STC,2010-09-17,policy,West Moberly and other First Nations signed a declaration of opposition.,J008
+STC,2011-05,regulatory,BC Hydro filed the project description for joint assessment.,J009
+STC,2013-11,policy,Cabinet approved the resource plan recommending a fiscal 2024 service date.,J010
+STC,2014,judicial,Prophet River and West Moberly promptly sought judicial review of the federal and provincial decisions.,J103
+STC,2014-02-03,regulatory,The Treaty 8 Tribal Association urged an adverse public interest finding.,J089|J093
+STC,2014-05-01,regulatory,The joint panel described long-term power benefits and concentrated social and environmental costs without recommending a disposition.,J011|J012|J028
+STC,2014-08-19,regulatory,Prophet River and West Moberly submitted separate treaty and alternatives concerns for ministers.,J090|J091
+STC,2014-09,design,"Further discussions on alternatives ran from September through December, with dedicated funding. BC Hydro retained Site C as its preference.",J014|J015
+STC,2014-10-14,regulatory,"B.C. issued the environmental certificate subject to 77 conditions, including agricultural compensation. Investment approval remained outstanding.",J016|J017|J018|J100
+STC,2014-10-14,regulatory,Federal Cabinet found the likely adverse effects justified on the same day that the provincial certificate was issued.,J016|J019|J101
+STC,2014-11-25,regulatory,The federal decision statement followed the federal justification finding. The court records 17 federal conditions.,J018|J019
+STC,2014-12-16,commercial,"B.C. approved proceeding on anticipated reliability and affordability grounds, with a separate provincial reserve.",J020|J021|J022|J023
+STC,2015,judicial,The First Nations and landowners also lost their respective initial federal reviews.,J031
+STC,2015-05-27,commercial,A joint labour framework changed bid evaluation and set work rules.,J024|J025|J026|J111
+STC,2015-07,construction,Construction began.,J027
+STC,2015-07-02,judicial,"The provincial court dismissed the Peace Valley Landowner Association petition, treating the economic choice as policy for ministers.",J028|J029
+STC,2015-09-18,judicial,The B.C. Supreme Court dismissed the First Nations’ provincial petition. Earlier proposed accommodations had not been accepted.,J030|J092
+STC,2015-12,construction,Participants established a camp at Rocky Mountain Fort that impeded clearing work.,J032|J033
+STC,2016-02-29,judicial,BC Hydro obtained an injunction and enforcement provision. The judge considered a delay risk and potential waste-rock handling costs.,J033|J034|J035|J036
+STC,2016-07-20,commercial,Dene Tha’ First Nation and BC Hydro announced terms on payment and construction opportunity information.,J037
+STC,2017,construction,Construction problems included a major north bank crack. Deferring river diversion from 2019 to 2020 used one year of schedule flexibility.,J048
+STC,2017-02-02,judicial,The provincial appeal court upheld the adequacy of consultation and dismissed the appeal. The federal appeal was also dismissed in 2017.,J038|J039
+STC,2017-06-29,judicial,The Supreme Court of Canada denied leave on both First Nations approval appeals.,J040
+STC,2017-11-01,regulatory,The commission found suspension the most expensive and risky of three options. It left termination versus completion open.,J041|J042
+STC,2017-12-11,policy,"The new government chose completion, citing debt and remediation and announcing oversight and community benefits.",J044|J045|J095
+STC,2018-01,commercial,The province approved the revised CAD 10.7 billion budget including its reserve.,J049
+STC,2018-10-24,judicial,The court refused West Moberly’s interim injunction despite a risk of irreparable harm and directed trial scheduling. McLeod Lake opposed a halt.,J051|J052|J053|J054|J055|J094|J105|J106|J107|J108|J109|J110|J112
+STC,2019-02-26,judicial,"The two claimant Nations, province and BC Hydro announced confidential discussions alongside preparation for a Treaty 8 trial.",J056
+STC,2020-08-05,judicial,"The Prophet River settlement provided for discontinuance of its civil claim, payments and land arrangements.",J057|J058
+STC,2021-02-26,policy,"B.C. chose to complete Site C, accepted the Milburn recommendations and forecast completion in 2025 after pandemic and foundation pressures.",J050|J059|J060|J061|J062
+STC,2021-06,commercial,The revised CAD 16 billion budget received approval.,J098
+STC,2022-06-24,judicial,"West Moberly announced a partial settlement, expressly maintaining its position that the project proceeded without its consent.",J063|J064|J065
+STC,2022-06-27,judicial,Government described the Site C releases. Litigation on earlier dams and cumulative effects was paused.,J066|J067|J099
+STC,2024-08-25,construction,BC Hydro announced reservoir filling had begun.,J068
+STC,2024-09,construction,"The sponsor reported 2,542 workers for September across contractor and project teams.",J069|J070|J071
+STC,2024-10-28,commercial,Unit one came into operation after testing.,J074|J076
+STC,2024-11-07,construction,Reservoir filling finished.,J075
+STC,2025-08-08,commercial,"Unit six entered service, bringing the plant into full operation. Other work remained.",J076|J077
+STC,2026-03-31,commercial,"BC Hydro reported 3,574 GWh from Site C in fiscal 2025/26 and CAD 14.917 billion of project costs to date.",J078|J079|J082
+STC,2026-05-21,policy,B.C. announced the John Horgan Dam and Generating Station name and the First Nations proposal of Nááchę mege for the reservoir.,J083|J084
+STC,2026-06-30,construction,BC Hydro reported further capital work including diversion tunnel backfill in the June quarter.,J085|J086
+STC,2026-11-20,regulatory,BC Hydro reported on downstream monitoring through August 2026. The Town of Peace River reported no infrastructure impacts to the utility following filling.,J087|J088

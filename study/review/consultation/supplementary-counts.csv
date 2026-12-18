@@ -1,0 +1,13 @@
+scope,consultation_scope,unit,consultation_defects,consultation_decisions,adverse_with_defect,adverse_findings,adverse_including_partial,adverse_including_partial_by_instrument,consultation_citations
+four_files,issued_only,controlling,3,6,3,3,5,4,2016 FCA 187|2017 SCC 40|2017 SCC 41|2018 FCA 153|2020 FCA 34|2019 BCCA 321
+four_files,issued_only,court_decision,3,7,3,3,5,4,2016 FCA 187|2017 SCC 40|2017 SCC 41|2018 FCA 153|2020 FCA 34|2018 BCSC 844|2019 BCCA 321
+four_files,with_agreement,controlling,4,7,3,3,5,4,2016 FCA 187|2017 SCC 40|2017 SCC 41|2018 FCA 153|2020 FCA 34|2016 BCSC 34|2019 BCCA 321
+four_files,with_agreement,court_decision,4,8,3,3,5,4,2016 FCA 187|2017 SCC 40|2017 SCC 41|2018 FCA 153|2020 FCA 34|2016 BCSC 34|2018 BCSC 844|2019 BCCA 321
+captured_27,issued_only,controlling,3,7,3,3,5,4,2016 FCA 187|2017 SCC 40|2017 SCC 41|2018 FCA 153|2020 FCA 34|2017 BCCA 58|2019 BCCA 321
+captured_27,issued_only,court_decision,3,8,3,3,5,4,2016 FCA 187|2017 SCC 40|2017 SCC 41|2018 FCA 153|2020 FCA 34|2017 BCCA 58|2018 BCSC 844|2019 BCCA 321
+captured_27,with_agreement,controlling,4,8,3,3,5,4,2016 FCA 187|2017 SCC 40|2017 SCC 41|2018 FCA 153|2020 FCA 34|2016 BCSC 34|2017 BCCA 58|2019 BCCA 321
+captured_27,with_agreement,court_decision,4,9,3,3,5,4,2016 FCA 187|2017 SCC 40|2017 SCC 41|2018 FCA 153|2020 FCA 34|2016 BCSC 34|2017 BCCA 58|2018 BCSC 844|2019 BCCA 321
+captured_27_plus_permits,issued_only,controlling,3,8,3,3,5,4,2016 FCA 187|2017 SCC 40|2017 SCC 41|2018 FCA 153|2020 FCA 34|2017 BCCA 58|2016 BCSC 2007|2019 BCCA 321
+captured_27_plus_permits,issued_only,court_decision,3,9,3,3,5,4,2016 FCA 187|2017 SCC 40|2017 SCC 41|2018 FCA 153|2020 FCA 34|2017 BCCA 58|2016 BCSC 2007|2018 BCSC 844|2019 BCCA 321
+captured_27_plus_permits,with_agreement,controlling,4,9,3,3,5,4,2016 FCA 187|2017 SCC 40|2017 SCC 41|2018 FCA 153|2020 FCA 34|2016 BCSC 34|2017 BCCA 58|2016 BCSC 2007|2019 BCCA 321
+captured_27_plus_permits,with_agreement,court_decision,4,10,3,3,5,4,2016 FCA 187|2017 SCC 40|2017 SCC 41|2018 FCA 153|2020 FCA 34|2016 BCSC 34|2017 BCCA 58|2016 BCSC 2007|2018 BCSC 844|2019 BCCA 321

@@ -1,0 +1,93 @@
+test,first,second,items
+six grades,direct,direct,15
+six grades,direct,substantial,0
+six grades,direct,contributory,2
+six grades,direct,none,0
+six grades,direct,uncertain,0
+six grades,direct,unassessed,0
+six grades,substantial,direct,1
+six grades,substantial,substantial,9
+six grades,substantial,contributory,0
+six grades,substantial,none,0
+six grades,substantial,uncertain,1
+six grades,substantial,unassessed,0
+six grades,contributory,direct,0
+six grades,contributory,substantial,2
+six grades,contributory,contributory,4
+six grades,contributory,none,0
+six grades,contributory,uncertain,0
+six grades,contributory,unassessed,0
+six grades,none,direct,0
+six grades,none,substantial,0
+six grades,none,contributory,0
+six grades,none,none,20
+six grades,none,uncertain,0
+six grades,none,unassessed,0
+six grades,uncertain,direct,3
+six grades,uncertain,substantial,0
+six grades,uncertain,contributory,0
+six grades,uncertain,none,2
+six grades,uncertain,uncertain,7
+six grades,uncertain,unassessed,2
+six grades,unassessed,direct,0
+six grades,unassessed,substantial,0
+six grades,unassessed,contributory,0
+six grades,unassessed,none,0
+six grades,unassessed,uncertain,0
+six grades,unassessed,unassessed,0
+documented change,1,1,33
+documented change,1,0,1
+documented change,0,1,3
+documented change,0,0,31
+in-period actions,direct,direct,13
+in-period actions,direct,substantial,0
+in-period actions,direct,contributory,1
+in-period actions,direct,none,0
+in-period actions,direct,uncertain,0
+in-period actions,direct,unassessed,0
+in-period actions,substantial,direct,1
+in-period actions,substantial,substantial,7
+in-period actions,substantial,contributory,0
+in-period actions,substantial,none,0
+in-period actions,substantial,uncertain,1
+in-period actions,substantial,unassessed,0
+in-period actions,contributory,direct,0
+in-period actions,contributory,substantial,1
+in-period actions,contributory,contributory,4
+in-period actions,contributory,none,0
+in-period actions,contributory,uncertain,0
+in-period actions,contributory,unassessed,0
+in-period actions,none,direct,0
+in-period actions,none,substantial,0
+in-period actions,none,contributory,0
+in-period actions,none,none,18
+in-period actions,none,uncertain,0
+in-period actions,none,unassessed,0
+in-period actions,uncertain,direct,0
+in-period actions,uncertain,substantial,0
+in-period actions,uncertain,contributory,0
+in-period actions,uncertain,none,2
+in-period actions,uncertain,uncertain,6
+in-period actions,uncertain,unassessed,2
+in-period actions,unassessed,direct,0
+in-period actions,unassessed,substantial,0
+in-period actions,unassessed,contributory,0
+in-period actions,unassessed,none,0
+in-period actions,unassessed,uncertain,0
+in-period actions,unassessed,unassessed,0
+eligibility,eligible,eligible,2
+eligibility,eligible,indeterminate,0
+eligibility,eligible,context,0
+eligibility,eligible,excluded,0
+eligibility,indeterminate,eligible,1
+eligibility,indeterminate,indeterminate,18
+eligibility,indeterminate,context,0
+eligibility,indeterminate,excluded,0
+eligibility,context,eligible,0
+eligibility,context,indeterminate,0
+eligibility,context,context,3
+eligibility,context,excluded,0
+eligibility,excluded,eligible,0
+eligibility,excluded,indeterminate,0
+eligibility,excluded,context,0
+eligibility,excluded,excluded,0

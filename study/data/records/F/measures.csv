@@ -1,0 +1,37 @@
+project_id,measure,value,unit,currency,basis,as_of,geography,scope,sources
+ACE,Initial Keyera investment estimate,240,million CAD,CAD,May 2026 estimate confirmed in August MD&A in Canadian dollars,2026-05-20,AB,Terminal only. Original cost at first public proposal unverified.,F003|L027|L028|L029
+ACE,Increment over earlier 2026 guidance,100,million dollars,,Nominal. Dollar symbol only,2026-05-20,AB,Part of the 240 million investment,F003
+ACE,Expected loading capacity,45000,barrels per day,,Proposed,2026-05-20,AB,Propane and butane combined. No utilization observation,F004
+EWC,Proposed expansion cost,200,million dollars,,Nominal. Dollar symbol in municipal presentation,2023-01-16,ON,Approximate. Two new units. Initial estimate unverified,F011
+EWC,Construction jobs lower threshold,200,jobs,,Forecast strictly more than this number,2023-01-16,ON,Duration and residency absent,F012
+EWC,Expected additional skilled operations job,1,position,,Forecast,2023-01-16,ON,Full time. Excludes existing site jobs,F012
+EWC,Nameplate in IESO bid selection,106,MW,,Technical rating,2023-09-18,ON,Expansion only,F025
+EWC,Summer contracted capacity,81,MW,,IESO results,2023-09-18,ON,Expansion only,F024|F025
+EWC,Winter contracted capacity,100,MW,,IESO results,2023-09-18,ON,Expansion only,F024|F025
+EWC,Fixed capacity payment in procurement table,894.75,dollars per MW business day,,Published bid result. Dollar symbol only,2023-09-18,ON,No assumed dispatch hours or actual payments,F025
+EWC,Capacity added per sponsor,100,MW,,Commercial operation announcement,2026-11-10,ON,Additional peaking unit. Distinguish bid nameplate and seasonal capacity,F029|F030|F031
+TRV,Construction stage capital forecast,700,million CAD,CAD,Nominal,2021-06-23,AB,Approximate. No evidence of final expenditure,F037
+TRV,AC rating,465,MWac,,Developer estimate corroborated by AESO scale,2021-06-23,AB,Alternating current at grid interface,F037|F042
+TRV,DC rating,691,MWdc,,Developer estimate,2021-06-23,AB,Same plant as AC observation,F037
+TRV,Power purchase agreement ceiling,400,MWac,,Up to the reported limit,2021-06-23,AB,A capacity reference. No energy volume or revenue guarantee,F039
+TRV,Full-time construction jobs,500,jobs,,Approximate forecast,2021-06-23,AB,No conversion into person-years,F038
+MGP,Imperial pretax impairment,379,million CAD,CAD,2017 income statement impact before tax,2017,CA,Sponsor share of MGP assets. Excludes Horn River,F067|F068|F071
+MGP,Imperial earnings impact,277,million CAD,CAD,2017 amount charged against net income,2017,CA,After-tax measure of the same item. Excludes Horn River,F070|F071
+GEN,Joint venture capacity ceiling,1050,MW,,Initial joint venture release,2013-12-05,AB,Up to this figure,F075
+GEN,Commercial design capacity,1060,MW,,2015 nominal engineering capacity,2015-01-08,AB,Two units of 530 MW. The permitted capacity was 1050 MW.,F077|N139|N140
+GEN,Project estimate after approvals,1.4,billion CAD,CAD,Nominal. Currency confirmed by the annual filing.,2015-01-08,AB,Both partners. Excludes construction interest and refundable transmission contributions,F078|N143|N144
+GEN,Projected capital spending in 2019 report,700,million CAD,CAD,Capital Power estimate,2019,AB,Company figure. Facility interest is 530 of 1060 MW. Excludes construction interest and refundable contributions,F129|F130|F131|F132
+GEN,Pre-2018 actual spending,18,million CAD,CAD,"Capital Power report, capital table",2019,AB,Reported pre-2018 amount. Overlaps projected spending and possible later write-offs,F129|F131|F132
+GEN,Specific capital costs impaired,13,million CAD,CAD,Pre-tax,2020,AB,Capital Power only. Distinct from joint venture construction estimate,F084|F087|F088|F091
+GEN,Net settlement impairment,6,million CAD,CAD,Pre-tax,2021,AB,Capital Power only. Includes the 2 million reversal,F085|F087
+GEN,Impairment reversal,2,million CAD,CAD,Pre-tax credit,2021,AB,Within 6 million net. Expected asset reuse in repowering,F085|F086|F087
+SUN,First announced floor space,1200000,square feet,,Proposed,2018-04-16,AB,Initial plan. Later sizes differ,F094|F106
+SUN,Impairment,220.8,million CAD,CAD,Year ended June 30 2021,2021-06-30,AB,Asset write-down on halted construction. Valuation by appraisal,F099|F100|F101|F107
+SUN,First contingent payment ceiling,15,million CAD,CAD,Subject to milestones,2023-07-21,AB,Controlled subsidiary transfer. Separate additional 1 million tranche. Both contingent,F102|F103|F108|F121|F123
+SUN,Second conditional payment ceiling,1,million CAD,CAD,Additional operational and financial milestones,2023-07-21,AB,Controlled subsidiary. Distinct from 15 million,F108|F121|F123
+SUN,Non-controlling interest adjustment,12.2,million CAD,CAD,Accounting adjustment,2023-07-21,AB,Transfer at cost. No automatic cash impact,F108|F124|F125
+SUN,Onerous contract provision,2.1,million CAD,CAD,Provision as at year end,2021-06-30,AB,Separate utility contract provision,F107|F126|F128
+SUN,Deposit impairment,10.3,million CAD,CAD,Year ended June 30 2021,2021-06-30,AB,Separate impairment of deposits,F107|F127|F128
+SUN,Issuer-reported annual carrying cost reduction,2,million CAD per year,CAD,Approximate,2024-06-20,AB,Effect of no longer maintaining an idle asset as reported by Aurora,F104|F109
+ACE,Spending first half of 2026,14,million CAD,CAD,"Nominal, rounded",2026-06-30,AB,Overlapping periods. Do not add.,L027|L030
+ACE,Spending since inception through June 2026,19,million CAD,CAD,"Nominal, rounded",2026-06-30,AB,Overlapping periods. Do not add.,L027|L031

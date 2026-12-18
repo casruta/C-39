@@ -1,0 +1,11 @@
+status,involvement,public_statement_field,records,missing,gt_100,gt_250,gt_500,gt_1000,gt_5000
+Completed,FALSE,0,18,0,5,3,3,2,0
+Construction started,FALSE,0,233,5,75,45,26,15,1
+Construction started,TRUE,0,5,1,2,1,1,1,1
+Construction started,TRUE,1,3,0,2,1,1,1,1
+On hold,FALSE,0,40,8,14,9,9,3,0
+On hold,TRUE,0,4,0,4,4,3,3,0
+On hold,TRUE,1,4,0,4,4,3,0,0
+Proposed,FALSE,0,314,27,74,44,22,12,2
+Proposed,TRUE,0,14,3,11,10,9,5,2
+Proposed,TRUE,1,13,0,9,8,5,4,0

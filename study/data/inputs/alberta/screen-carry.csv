@@ -1,0 +1,61 @@
+scope,entry,basis,gt_m,total,missing,at_boundary,above,proposed,under_construction,completed,cancelled,unlinked,earlier_name,absent_shorter_feed,changed_sector,changed_name,internal_gaps
+broad,Proposed,first,100,396,4,10,86,1,3,48,19,15,2,24,4,11,49
+broad,Proposed,first,250,396,4,1,61,1,3,30,15,12,0,16,1,9,36
+broad,Proposed,first,500,396,4,3,44,1,3,19,13,8,0,11,1,9,25
+broad,Proposed,first,1000,396,4,2,30,1,1,14,9,5,0,7,1,5,15
+broad,Proposed,first,5000,396,4,1,7,1,0,2,4,0,0,0,0,2,5
+broad,Proposed,last,100,396,4,7,96,1,5,55,19,16,2,25,4,15,53
+broad,Proposed,last,250,396,4,3,66,1,4,33,15,13,0,17,2,11,37
+broad,Proposed,last,500,396,4,3,49,1,3,22,14,9,0,12,2,10,29
+broad,Proposed,last,1000,396,4,2,35,1,2,17,9,6,0,8,1,8,18
+broad,Proposed,last,5000,396,4,0,10,0,1,4,4,1,0,1,0,2,7
+broad,Under Construction,first,100,264,0,2,31,0,0,29,1,1,0,9,1,3,21
+broad,Under Construction,first,250,264,0,0,20,0,0,18,1,1,0,6,1,2,16
+broad,Under Construction,first,500,264,0,1,15,0,0,13,1,1,0,3,0,2,12
+broad,Under Construction,first,1000,264,0,2,9,0,0,9,0,0,0,2,0,2,6
+broad,Under Construction,first,5000,264,0,0,0,0,0,0,0,0,0,0,0,0,0
+broad,Under Construction,last,100,264,0,2,30,0,0,28,1,1,0,9,1,2,21
+broad,Under Construction,last,250,264,0,0,20,0,0,18,1,1,0,6,1,2,16
+broad,Under Construction,last,500,264,0,1,16,0,0,14,1,1,0,3,0,2,12
+broad,Under Construction,last,1000,264,0,2,9,0,0,9,0,0,0,2,0,2,6
+broad,Under Construction,last,5000,264,0,0,1,0,0,1,0,0,0,0,0,1,1
+narrow,Proposed,first,100,96,1,8,67,1,0,32,19,15,2,20,3,6,39
+narrow,Proposed,first,250,96,1,1,53,1,0,25,15,12,0,15,1,6,34
+narrow,Proposed,first,500,96,1,3,36,1,0,14,13,8,0,10,1,6,23
+narrow,Proposed,first,1000,96,1,1,25,1,0,10,9,5,0,6,1,4,14
+narrow,Proposed,first,5000,96,1,1,7,1,0,2,4,0,0,0,0,2,5
+narrow,Proposed,last,100,96,1,7,70,1,0,34,19,16,2,21,3,7,40
+narrow,Proposed,last,250,96,1,2,55,1,0,26,15,13,0,16,2,7,35
+narrow,Proposed,last,500,96,1,3,41,1,0,17,14,9,0,11,2,7,27
+narrow,Proposed,last,1000,96,1,2,29,1,0,13,9,6,0,7,1,6,17
+narrow,Proposed,last,5000,96,1,0,9,0,0,4,4,1,0,1,0,1,7
+narrow,Under Construction,first,100,29,0,0,21,0,0,19,1,1,0,6,1,1,15
+narrow,Under Construction,first,250,29,0,0,17,0,0,15,1,1,0,5,1,1,14
+narrow,Under Construction,first,500,29,0,1,12,0,0,10,1,1,0,2,0,1,10
+narrow,Under Construction,first,1000,29,0,2,7,0,0,7,0,0,0,1,0,1,5
+narrow,Under Construction,first,5000,29,0,0,0,0,0,0,0,0,0,0,0,0,0
+narrow,Under Construction,last,100,29,0,0,21,0,0,19,1,1,0,6,1,1,15
+narrow,Under Construction,last,250,29,0,0,17,0,0,15,1,1,0,5,1,1,14
+narrow,Under Construction,last,500,29,0,1,13,0,0,11,1,1,0,2,0,1,10
+narrow,Under Construction,last,1000,29,0,2,7,0,0,7,0,0,0,1,0,1,5
+narrow,Under Construction,last,5000,29,0,0,1,0,0,1,0,0,0,0,0,1,1
+all,Proposed,first,100,567,4,15,108,1,3,61,23,20,5,30,5,15,58
+all,Proposed,first,250,567,4,1,70,1,3,34,17,15,1,20,2,10,41
+all,Proposed,first,500,567,4,4,48,1,3,20,15,9,0,12,1,9,26
+all,Proposed,first,1000,567,4,2,31,1,1,14,9,6,0,8,1,5,15
+all,Proposed,first,5000,567,4,1,7,1,0,2,4,0,0,0,0,2,5
+all,Proposed,last,100,567,4,10,123,1,8,70,23,21,5,31,6,21,63
+all,Proposed,last,250,567,4,3,76,1,5,37,17,16,1,21,3,13,42
+all,Proposed,last,500,567,4,5,53,1,3,24,16,9,0,12,2,10,31
+all,Proposed,last,1000,567,4,3,36,1,2,17,10,6,0,8,1,8,18
+all,Proposed,last,5000,567,4,0,10,0,1,4,4,1,0,1,0,2,7
+all,Under Construction,first,100,415,0,4,44,0,0,42,1,1,0,15,1,5,29
+all,Under Construction,first,250,415,0,1,25,0,0,23,1,1,0,7,1,3,17
+all,Under Construction,first,500,415,0,1,16,0,0,14,1,1,0,3,0,2,13
+all,Under Construction,first,1000,415,0,3,9,0,0,9,0,0,0,2,0,2,6
+all,Under Construction,first,5000,415,0,0,0,0,0,0,0,0,0,0,0,0,0
+all,Under Construction,last,100,415,0,4,44,0,0,42,1,1,0,15,1,4,30
+all,Under Construction,last,250,415,0,1,25,0,0,23,1,1,0,7,1,3,17
+all,Under Construction,last,500,415,0,1,17,0,0,15,1,1,0,3,0,2,13
+all,Under Construction,last,1000,415,0,3,9,0,0,9,0,0,0,2,0,2,6
+all,Under Construction,last,5000,415,0,0,1,0,0,1,0,0,0,0,0,1,1

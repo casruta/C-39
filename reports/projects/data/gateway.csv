@@ -1,0 +1,9 @@
+scenario,rate,npv_2012_million_cad,assumptions,sources
+Base,8%,23533,Base price response extends through 2048. Entire proposed system. Includes fiscal and spill components.,G013|G014|G034|G005|G006|G007|G008|G024|G025|G026|G027|G028
+No higher oil price,8%,-209,"Sensitivity 1 removes producer, government and refinery price changes together. Other components unchanged.",G013|G014|G015|G041|G024|G025
+Half price effect for five years,8%,3651,Sensitivity 2 applies half the oil price effect in 2019–23 only.,G013|G014|G015|G037
+Higher costs and lower benefits,8%,2582,Sensitivity 3 adds stresses to sensitivity 2. Tax rows stay unchanged. The net project line is approximately doubled.,G013|G014|G015|G016|G021|G022|G038
+Excess capacity to 2024,8%,-29,Sensitivity 4 also removes early oil toll receipts. Authors warn the adjustment overlaps with mainline displacement. No change in construction dates.,G013|G014|G016|G017|G018|G039|G087|G096
+Spill cost threshold,8%,0,Sensitivity 5 sets expected spill costs to exhaust the base net benefit. A break-even condition by design.,G013|G014|G019|G040|G088
+No higher oil price,5%,1632,Sensitivity 1 only. Same real cash flows discounted at another rate.,G013|G015|G035
+No higher oil price,10%,-888,Sensitivity 1 only. Same real cash flows discounted at another rate.,G013|G015|G036

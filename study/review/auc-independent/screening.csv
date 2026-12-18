@@ -1,0 +1,310 @@
+decision,source,when,exclude_rule,stage,include,basis,mixed_title
+30446-D01-2025,849159,2025-12-23,Costs Award,title only,no,Costs only,no
+30453-D01-2025,848883,2025-12-18,Sharing,title only,no,Market records,no
+30505-D01-2025,848914,2025-12-18,Connection,title only,no,"Connection, transmission or interconnection only",no
+30424-D01-2025,847756,2025-11-27,Extension,title only,no,Time extension,no
+30273-D01-2025,847395,2025-11-24,connection,title only,no,Costs only,no
+30271-D01-2025,846458,2025-11-13,Extension,title only,no,Time extension,no
+30321-D01-2025,846373,2025-11-12,Sharing,title only,no,Market records,no
+30207-D01-2025,845497,2025-10-30,Review of,title only,no,Review or redetermination,no
+30228-D01-2025,845544,2025-10-30,Connection,title only,no,"Connection, transmission or interconnection only",no
+29712-D01-2025,845279,2025-10-27,,PDF review,yes,New generation ruling,no
+30220-D01-2025,845145,2025-10-24,Costs Award,title only,no,Costs only,no
+30307-D01-2025,845087,2025-10-23,Extension,title only,no,Time extension,no
+30308-D01-2025,845096,2025-10-23,Extension,title only,no,Time extension,no
+29377-D01-2025,844878,2025-10-20,,PDF review,yes,New generation ruling,no
+30277-D01-2025,844409,2025-10-10,Review of,title only,no,Costs only,no
+30248-D01-2025,844391,2025-10-09,Extension,title only,no,Time extension,no
+30221-D01-2025,844069,2025-10-01,Extension,title only,no,Time extension,no
+30247-D01-2025,844070,2025-10-01,Extension,title only,no,Time extension,no
+30250-D01-2025,844071,2025-10-01,,PDF review,no,Community qualification only,no
+29916-D01-2025,843840,2025-09-26,,PDF review,yes,New generation ruling,no
+30167-D01-2025,843488,2025-09-22,Costs Award,title only,no,Costs only,no
+30237-D01-2025,843507,2025-09-22,Extension,title only,no,Time extension,no
+30278-D01-2025,843194,2025-09-18,Connection,title only,no,"Connection, transmission or interconnection only",no
+29985-D01-2025,842818,2025-09-12,connection,PDF review,yes,Generation and distribution connection,yes
+30115-D01-2025,842630,2025-09-10,Costs Award,title only,no,Costs only,no
+30086-D01-2025,842360,2025-09-09,Review of,title only,no,Review or redetermination,no
+29372-D01-2025,842273,2025-09-05,,PDF review,yes,New generation ruling,no
+29924-D01-2025,841724,2025-08-27,Review of,title only,no,Review or redetermination,no
+30185-D01-2025,841727,2025-08-27,Transfer,title only,no,Ownership or transfer,no
+29976-D01-2025,841746,2025-08-27,Review of,title only,no,Costs only,no
+30096-D01-2025,840965,2025-08-12,Costs Award,title only,no,Costs only,no
+29312-D02-2025,840835,2025-08-08,,PDF review,no,Reasons for prior decision,no
+30122-D01-2025,840416,2025-07-29,Extension,title only,no,Time extension,no
+30060-D01-2025,840243,2025-07-25,sharing,title only,no,Market records,no
+30072-D01-2025,840152,2025-07-23,Sharing,title only,no,Market records,no
+30053-D01-2025,840053,2025-07-22,Extension,title only,no,Time extension,no
+30019-D01-2025,838677,2025-07-04,Costs Award,title only,no,Costs only,no
+29312-D01-2025,838299,2025-06-27,,PDF review,yes,New generation ruling,no
+29925-D01-2025,837948,2025-06-23,,PDF review,no,Intervener costs,no
+30027-D01-2025,837965,2025-06-23,Extension,title only,no,Time extension,no
+29226-D01-2025,837930,2025-06-20,,PDF review,yes,New generation ruling,no
+29951-D01-2025,840821,2025-06-20,Costs Award,title only,no,Costs only,no
+29945-D01-2025,837812,2025-06-19,Connection,PDF review,no,Transmission and needs only,yes
+29274-D01-2025,836993,2025-06-06,,PDF review,yes,New generation ruling,no
+30033-D01-2025,836825,2025-06-05,Transfer,title only,no,Ownership or transfer,no
+30069-D01-2025,836772,2025-06-04,Connection,title only,no,"Connection, transmission or interconnection only",no
+29896-D01-2025,836516,2025-05-30,Costs Award,title only,no,Costs only,no
+29947-D01-2025,835243,2025-05-13,Amend,title only,no,Amendment,no
+29834-D01-2025,835213,2025-05-12,Extension,title only,no,Time extension,no
+27837-D01-2025,841520,2025-05-05,,PDF review,yes,New generation ruling,no
+28828-D01-2025,834499,2025-04-28,,PDF review,yes,New generation ruling,no
+29593-D01-2025,834218,2025-04-22,,PDF review,no,Turbine additions and time extension,no
+29711-D01-2025,834123,2025-04-17,,PDF review,yes,New generation ruling,no
+29592-D01-2025,833861,2025-04-11,,PDF review,no,Redesigned reapplication after refusal,no
+29668-D01-2025,833801,2025-04-10,,PDF review,yes,New generation ruling,no
+29844-D01-2025,833816,2025-04-10,Extension,title only,no,Time extension,no
+29875-D01-2025,833622,2025-04-08,connection,title only,no,Costs only,no
+29872-D01-2025,833413,2025-04-03,Sharing,title only,no,Market records,no
+29923-D01-2025,833427,2025-04-03,Extension,title only,no,Time extension,no
+29905-D01-2025,833137,2025-03-28,Extension,title only,no,Time extension,no
+29777-D01-2025,832864,2025-03-25,Extension,title only,no,Time extension,no
+29873-D01-2025,832644,2025-03-19,Transfer,title only,no,Ownership or transfer,no
+28876-D01-2025,832657,2025-03-19,Connection,title only,no,"Connection, transmission or interconnection only",no
+29854-D01-2025,832593,2025-03-18,Transfer,title only,no,Ownership or transfer,no
+29855-D01-2025,832599,2025-03-18,Transfer,title only,no,Ownership or transfer,no
+29724-D01-2025,832454,2025-03-14,Costs Award,title only,no,Costs only,no
+29738-D01-2025,831915,2025-03-06,Variance,title only,no,Review or variance,no
+29782-D01-2025,831916,2025-03-06,Variance,title only,no,Review or variance,no
+29127-D01-2025,831378,2025-02-28,Connection,title only,no,"Connection, transmission or interconnection only",no
+28295-D01-2025,831534,2025-02-28,,PDF review,yes,New generation ruling,no
+29741-D01-2025,831228,2025-02-26,Sharing,title only,no,Market records,no
+29791-D01-2025,831230,2025-02-26,Extension,title only,no,Time extension,no
+29678-D01-2025,831112,2025-02-25,Costs Award,title only,no,Costs only,no
+29665-D01-2025,830957,2025-02-20,Costs Award,title only,no,Costs only,no
+28643-D01-2025,830963,2025-02-20,,PDF review,yes,New generation ruling,no
+28847-D01-2025,830952,2025-02-19,,PDF review,yes,New generation ruling,no
+29679-D01-2025,830651,2025-02-13,Extension,title only,no,Time extension,no
+29689-D01-2025,830582,2025-02-12,Letter of Enquir,title only,no,Existing facility enquiry or amendment,no
+29044-D01-2025,830616,2025-02-12,,PDF review,yes,New generation ruling,no
+29273-D01-2025,830216,2025-02-04,Transfer,title only,no,Ownership or transfer,no
+29766-D01-2025,830072,2025-01-31,Extension,title only,no,Time extension,no
+29645-D01-2025,829173,2025-01-16,Extension,title only,no,Time extension,no
+29618-D01-2025,828979,2025-01-13,Costs Award,title only,no,Costs only,no
+29694-D01-2024,828339,2024-12-20,Extension,title only,no,Time extension,no
+29582-D01-2024,828178,2024-12-18,Extension,title only,no,Time extension,no
+29376-D01-2024,827500,2024-12-04,Costs Award,title only,no,Costs only,no
+28866-D01-2024,827399,2024-12-03,,PDF review,yes,Initial combined generation ruling,no
+29595-D01-2024,826771,2024-11-22,Transfer,title only,no,Ownership or transfer,no
+29082-D01-2024,826434,2024-11-15,,PDF review,yes,New generation ruling,no
+28606-D01-2024,826237,2024-11-13,Connection,title only,no,"Connection, transmission or interconnection only",no
+29142-D01-2024,826003,2024-11-08,,PDF review,yes,New generation ruling,no
+29295-D01-2024,825783,2024-11-05,Amend,title only,no,Amendment,no
+29306-D01-2024,825662,2024-11-01,Sharing,title only,no,Market records,no
+29156-D01-2024,825521,2024-10-31,,PDF review,yes,New generation ruling,no
+29542-D01-2024,825527,2024-10-31,Transfer,title only,no,Ownership or transfer,no
+29373-D01-2024,824967,2024-10-25,Transfer,title only,no,Ownership or transfer,no
+29212-D01-2024,824823,2024-10-24,Amend,title only,no,Amendment,no
+29378-D01-2024,824851,2024-10-24,Letter of Enquir,title only,no,Existing facility enquiry or amendment,no
+29220-D01-2024,824592,2024-10-23,Costs Award,title only,no,Costs only,no
+29283-D01-2024,824453,2024-10-21,Extension,title only,no,Time extension,no
+29219-D01-2024,824043,2024-10-17,Costs Award,title only,no,Costs only,no
+29511-D01-2024,824094,2024-10-17,Connection,title only,no,"Connection, transmission or interconnection only",no
+29141-D01-2024,824099,2024-10-17,,PDF review,yes,New generation ruling,no
+29260-D01-2024,823849,2024-10-15,Extension,title only,no,Time extension,no
+29259-D01-2024,823850,2024-10-15,Extension,title only,no,Time extension,no
+28587-D01-2024,813746,2024-10-11,,PDF review,yes,New generation ruling,no
+29304-D01-2024,813617,2024-10-09,Extension,title only,no,Time extension,no
+29228-D01-2024,813044,2024-09-27,,PDF review,no,Preferential sharing of records,no
+29230-D01-2024,813046,2024-09-27,,PDF review,no,Preferential sharing of records,no
+29229-D01-2024,813049,2024-09-27,Sharing,title only,no,Market records,no
+29232-D01-2024,813054,2024-09-27,,PDF review,no,Preferential sharing of records,no
+29281-D01-2024,812866,2024-09-25,Sharing,title only,no,Market records,no
+29146-D01-2024,812889,2024-09-25,Costs Award,title only,no,Costs only,no
+29136-D01-2024,812644,2024-09-20,Connection,title only,no,"Connection, transmission or interconnection only",no
+29099-D01-2024,812319,2024-09-13,,PDF review,yes,New generation ruling,no
+28723-D01-2024,812219,2024-09-12,,PDF review,yes,New generation ruling,no
+29173-D01-2024,812224,2024-09-12,Extension,title only,no,Time extension,no
+29195-D01-2024,811722,2024-09-05,Extension,title only,no,Time extension,no
+29224-D01-2024,811727,2024-09-05,Extension,title only,no,Time extension,no
+29241-D01-2024,811659,2024-09-04,Extension,title only,no,Time extension,no
+29218-D01-2024,811376,2024-08-28,Extension,title only,no,Time extension,no
+29101-D01-2024,811389,2024-08-28,Connection,PDF review,no,Transmission and needs only,yes
+28961-D01-2024,811067,2024-08-22,,PDF review,yes,New generation ruling,no
+28641-D01-2024,810892,2024-08-16,,PDF review,yes,New generation ruling,no
+29123-D01-2024,810611,2024-08-13,Sharing,title only,no,Market records,no
+29069-D01-2024,810288,2024-08-08,Costs Award,title only,no,Costs only,no
+29199-D01-2024,810292,2024-08-08,Review of,title only,no,Review or redetermination,no
+29105-D01-2024,810249,2024-08-07,,PDF review,no,Community qualification amendment,no
+28985-D01-2024,809665,2024-07-25,Connection,title only,no,"Connection, transmission or interconnection only",no
+27788-D01-2024,809450,2024-07-18,,PDF review,yes,New generation ruling,no
+29015-D01-2024,809369,2024-07-17,Final Project Update,title only,no,Costs only,no
+28858-D01-2024,809215,2024-07-16,Amend,title only,no,Costs only,no
+29055-D01-2024,809085,2024-07-12,Extension,title only,no,Time extension,no
+29048-D01-2024,808776,2024-07-05,,PDF review,yes,New 3 MW plant plus existing facilities,no
+27729-D01-2024,808798,2024-07-05,Amend,title only,no,Amendment,no
+29021-D01-2024,808501,2024-06-28,Sharing,title only,no,Market records,no
+28689-D01-2024,808412,2024-06-27,Compliance,title only,no,Approval compliance,no
+28980-D01-2024,808355,2024-06-26,Costs Award,title only,no,Costs only,no
+29032-D01-2024,808271,2024-06-24,Alterations,title only,no,Alteration,no
+29022-D01-2024,808130,2024-06-21,Extension,title only,no,Time extension,no
+29060-D01-2024,808073,2024-06-20,Extension,title only,no,Time extension,no
+29059-D01-2024,808078,2024-06-20,,PDF review,no,Capacity revision,no
+29019-D01-2024,808046,2024-06-19,Extension,title only,no,Time extension,no
+28325-D01-2024,808011,2024-06-18,,PDF review,yes,Initial combined generation ruling,no
+28752-D01-2024,807826,2024-06-13,Costs Award,title only,no,Costs only,no
+28568-D01-2024,807833,2024-06-13,Connection,title only,no,"Connection, transmission or interconnection only",no
+28086-D01-2024,807792,2024-06-12,,PDF review,yes,New generation ruling,no
+28949-D01-2024,807721,2024-06-11,Sharing,title only,no,Market records,no
+27906-D01-2024,807064,2024-05-29,,PDF review,yes,New generation ruling,no
+28938-D01-2024,807067,2024-05-29,Connection,title only,no,"Connection, transmission or interconnection only",no
+28926-D01-2024,807025,2024-05-28,Costs Award,title only,no,Costs only,no
+28341-D02-2024,806850,2024-05-24,Costs Award,title only,no,Costs only,no
+27769-D01-2024,806812,2024-05-23,,PDF review,yes,New generation ruling,no
+29013-D01-2024,806723,2024-05-21,Extension,title only,no,Time extension,no
+29014-D01-2024,806726,2024-05-21,Extension,title only,no,Time extension,no
+29008-D01-2024,806584,2024-05-15,Extension,title only,no,Time extension,no
+28366-D02-2024,805551,2024-04-24,Costs Award,title only,no,Costs only,no
+28965-D01-2024,805406,2024-04-23,Connection,title only,no,"Connection, transmission or interconnection only",no
+28865-D01-2024,805385,2024-04-22,Sharing,title only,no,Market records,no
+27838-D01-2024,805252,2024-04-17,,PDF review,yes,New generation ruling,no
+27988-D01-2024,805140,2024-04-12,,PDF review,yes,New generation ruling,no
+28806-D01-2024,804986,2024-04-11,Connection,title only,no,"Connection, transmission or interconnection only",no
+28930-D01-2024,805044,2024-04-11,Transfer,title only,no,Ownership or transfer,no
+28914-D01-2024,804804,2024-04-05,Transfer,title only,no,Ownership or transfer,no
+28915-D01-2024,804811,2024-04-05,Transfer,title only,no,Ownership or transfer,no
+28916-D01-2024,804816,2024-04-05,Transfer,title only,no,Ownership or transfer,no
+28895-D01-2024,804323,2024-03-28,Extension,title only,no,Time extension,no
+28893-D01-2024,804292,2024-03-27,Transfer,title only,no,Ownership or transfer,no
+28885-D01-2024,804233,2024-03-26,Amend,title only,no,Amendment,no
+28886-D01-2024,804235,2024-03-26,Amend,title only,no,Amendment,no
+28302-D01-2024,804096,2024-03-25,,PDF review,yes,New generation ruling,no
+28439-D01-2024,803965,2024-03-22,,PDF review,yes,New generation ruling,no
+27842-D01-2024,803937,2024-03-21,,PDF review,yes,New generation ruling,no
+27885-D01-2024,803914,2024-03-20,,PDF review,yes,New generation ruling,no
+28259-D01-2024,803849,2024-03-19,,PDF review,yes,New generation ruling,no
+28839-D01-2024,803732,2024-03-15,Extension,title only,no,Time extension,no
+28838-D01-2024,803735,2024-03-15,Extension,title only,no,Time extension,no
+28862-D01-2024,803497,2024-03-13,Extension,title only,no,Time extension,no
+28834-D01-2024,803320,2024-03-08,Alteration,title only,no,Alteration,no
+28835-D01-2024,803323,2024-03-08,Alteration,title only,no,Alteration,no
+28811-D01-2024,801906,2024-02-22,Extension,title only,no,Time extension,no
+28825-D01-2024,801856,2024-02-21,Connection,title only,no,"Connection, transmission or interconnection only",no
+28823-D01-2024,801874,2024-02-21,Connection,title only,no,"Connection, transmission or interconnection only",no
+28726-D01-2024,801070,2024-01-31,Alterations,title only,no,Alteration,no
+28761-D01-2024,800799,2024-01-26,Transfer,title only,no,Ownership or transfer,no
+28703-D01-2024,799807,2024-01-08,,PDF review,no,Community designation rescission,no
+28718-D01-2024,799608,2024-01-02,Connection,title only,no,"Connection, transmission or interconnection only",no
+28706-D01-2023,799511,2023-12-22,Transfer,title only,no,Ownership or transfer,no
+28673-D01-2023,799421,2023-12-21,Extension,title only,no,Time extension,no
+28683-D01-2023,799457,2023-12-21,Extension,title only,no,Time extension,no
+28701-D01-2023,799155,2023-12-18,Sharing,title only,no,Market records,no
+28668-D01-2023,799159,2023-12-18,Sharing,title only,no,Market records,no
+28667-D01-2023,799161,2023-12-18,Sharing,title only,no,Market records,no
+28702-D01-2023,799191,2023-12-18,Sharing,title only,no,Market records,no
+28366-D01-2023,799010,2023-12-15,Costs Award,title only,no,Costs only,no
+28672-D01-2023,799099,2023-12-15,Extension,title only,no,Time extension,no
+28666-D01-2023,798892,2023-12-13,Sharing,title only,no,Market records,no
+28620-D01-2023,798344,2023-12-05,Sharing,title only,no,Market records,no
+28602-D01-2023,798364,2023-12-05,Sharing,title only,no,Market records,no
+28601-D01-2023,798366,2023-12-05,Sharing,title only,no,Market records,no
+28634-D01-2023,798127,2023-11-30,Extension,title only,no,Time extension,no
+28594-D01-2023,798052,2023-11-29,Sharing,title only,no,Market records,no
+28603-D01-2023,798060,2023-11-29,Sharing,title only,no,Market records,no
+28586-D01-2023,797983,2023-11-28,Extension,title only,no,Time extension,no
+28534-D01-2023,797766,2023-11-24,Amend,title only,no,Amendment,no
+28462-D01-2023,796531,2023-11-09,Amend,title only,no,Costs only,no
+28455-D01-2023,796538,2023-11-09,Amend,title only,no,Costs only,no
+28506-D01-2023,796404,2023-11-08,Amend,title only,no,Amendment,no
+27561-D05-2023,796413,2023-11-08,Amend,title only,no,Amendment,no
+27916-D01-2023,796205,2023-11-06,Amend,title only,no,Amendment,no
+28523-D01-2023,795888,2023-11-03,Sharing,title only,no,Market records,no
+28524-D01-2023,795890,2023-11-03,Sharing,title only,no,Market records,no
+28124-D01-2023,795903,2023-11-03,Extension,title only,no,Time extension,no
+28327-D01-2023,795411,2023-10-26,Connection,title only,no,"Connection, transmission or interconnection only",no
+28446-D01-2023,795148,2023-10-24,Extension,title only,no,Time extension,no
+28435-D01-2023,794786,2023-10-13,Final Project Update,title only,no,Final design or equipment update,no
+28480-D01-2023,794790,2023-10-13,Transfer,title only,no,Ownership or transfer,no
+28440-D01-2023,794692,2023-10-12,Connection,title only,no,"Connection, transmission or interconnection only",no
+28481-D01-2023,794664,2023-10-11,Transfer,title only,no,Ownership or transfer,no
+28409-D01-2023,794515,2023-10-06,Review of,title only,no,Review or redetermination,no
+28468-D01-2023,794530,2023-10-06,Extension,title only,no,Time extension,no
+28469-D01-2023,794366,2023-10-03,Extension,title only,no,Time extension,no
+28017-D01-2023,794175,2023-09-28,Amend,title only,no,Amendment,no
+28433-D01-2023,794120,2023-09-27,Sharing,title only,no,Market records,no
+28341-D01-2023,793923,2023-09-22,Costs Award,title only,no,Costs only,no
+28411-D01-2023,793924,2023-09-22,Extension,title only,no,Time extension,no
+28438-D01-2023,793735,2023-09-18,Transfer,title only,no,Ownership or transfer,no
+28412-D01-2023,793552,2023-09-14,Sharing,title only,no,Market records,no
+28413-D01-2023,793554,2023-09-14,Sharing,title only,no,Market records,no
+28315-D01-2023,793518,2023-09-13,Amend,title only,no,Amendment,no
+28399-D01-2023,793528,2023-09-13,Sharing,title only,no,Market records,no
+28384-D01-2023,793316,2023-09-07,Transfer,title only,no,Ownership or transfer,no
+28225-D01-2023,792421,2023-08-18,Amend,title only,no,Costs only,no
+28359-D01-2023,792367,2023-08-17,Transfer,title only,no,Ownership or transfer,no
+28316-D01-2023,792299,2023-08-14,Amend,title only,no,Amendment,no
+28102-D01-2023,792102,2023-08-08,Connection,title only,no,Costs only,no
+27290-D01-2023,791982,2023-08-03,Connection,title only,no,"Connection, transmission or interconnection only",no
+28313-D01-2023,791912,2023-08-02,Transfer,title only,no,Ownership or transfer,no
+28335-D01-2023,794368,2023-08-01,Transfer,title only,no,Ownership or transfer,no
+27691-D01-2023,791719,2023-07-27,Amend,title only,no,Amendment,no
+28305-D01-2023,791676,2023-07-26,Sharing,title only,no,Market records,no
+28101-D01-2023,791504,2023-07-25,Costs Award,title only,no,Costs only,no
+28314-D01-2023,791311,2023-07-21,Extension,title only,no,Time extension,no
+28308-D01-2023,791317,2023-07-21,Transfer,title only,no,Ownership or transfer,no
+28309-D01-2023,791320,2023-07-21,Transfer,title only,no,Ownership or transfer,no
+27488-D01-2023,791273,2023-07-20,,PDF review,yes,New generation ruling,no
+28297-D01-2023,791277,2023-07-20,Amend,title only,no,Amendment,no
+27589-D01-2023,791225,2023-07-19,Connection,PDF review,yes,Combined ruling with initial generation and separate connection applications,yes
+28284-D01-2023,791112,2023-07-17,Sharing,title only,no,Market records,no
+27652-D01-2023,791106,2023-07-14,,PDF review,yes,New generation ruling,no
+28237-D01-2023,791001,2023-07-12,Alterations,title only,no,Alteration,no
+28261-D01-2023,790719,2023-07-05,Extension,title only,no,Time extension,no
+28143-D02-2023,790606,2023-06-30,Amend,title only,no,Amendment,no
+28198-D01-2023,790414,2023-06-28,connection,title only,no,"Connection, transmission or interconnection only",no
+28249-D01-2023,790419,2023-06-28,Extension,title only,no,Time extension,no
+28107-D01-2023,789637,2023-06-14,Amend,title only,no,Costs only,no
+28228-D01-2023,789704,2023-06-14,Sharing,title only,no,Market records,no
+28230-D01-2023,789710,2023-06-14,Sharing,title only,no,Market records,no
+27918-D01-2023,789711,2023-06-14,,PDF review,yes,New generation ruling,no
+27561-D01-2023,789438,2023-06-09,Amend,title only,no,Amendment,no
+28200-D01-2023,789391,2023-06-08,Extension,title only,no,Time extension,no
+27971-D01-2023,789205,2023-06-02,,PDF review,yes,New generation ruling,no
+27862-D01-2023,789150,2023-06-01,,PDF review,yes,New generation ruling,no
+28191-D01-2023,788710,2023-05-25,connection,title only,no,"Connection, transmission or interconnection only",no
+28181-D01-2023,788417,2023-05-18,Extension,title only,no,Time extension,no
+28143-D01-2023,788430,2023-05-18,Transfer,title only,no,Ownership or transfer,no
+28179-D01-2023,788387,2023-05-17,Extension,title only,no,Time extension,no
+28026-D01-2023,787894,2023-05-05,Costs Award,title only,no,Costs only,no
+28140-D01-2023,787614,2023-05-02,Extension,title only,no,Time extension,no
+27582-D01-2023,787626,2023-05-02,Connection,PDF review,yes,Combined ruling with initial generation and separate connection applications,yes
+27767-D01-2023,787214,2023-04-28,,PDF review,yes,New generation ruling,no
+28057-D01-2023,786851,2023-04-21,Review of,title only,no,Review or redetermination,no
+27486-D01-2023,786809,2023-04-20,,PDF review,yes,New generation ruling,no
+27843-D01-2023,786221,2023-04-05,,PDF review,yes,New generation ruling,no
+28083-D01-2023,785978,2023-03-30,Transfer,title only,no,Ownership or transfer,no
+28084-D01-2023,785885,2023-03-29,Extension,title only,no,Time extension,no
+28085-D01-2023,785889,2023-03-29,Extension,title only,no,Time extension,no
+27903-D01-2023,785952,2023-03-29,,PDF review,yes,New generation ruling,no
+28079-D01-2023,785562,2023-03-27,Extension,title only,no,Time extension,no
+28064-D01-2023,785510,2023-03-24,Connection,title only,no,"Connection, transmission or interconnection only",no
+27962-D01-2023,785336,2023-03-21,Amend,title only,no,Amendment,no
+28049-D01-2023,785289,2023-03-20,Connection,title only,no,"Connection, transmission or interconnection only",no
+28068-D01-2023,785223,2023-03-17,Extension,title only,no,Time extension,no
+28034-D01-2023,784867,2023-03-14,Transfer,title only,no,Ownership or transfer,no
+28024-D01-2023,784893,2023-03-14,Connection,title only,no,"Connection, transmission or interconnection only",no
+28019-D01-2023,784605,2023-03-08,Sharing,title only,no,Market records,no
+28042-D01-2023,784614,2023-03-08,Extension,title only,no,Time extension,no
+27946-D01-2023,784163,2023-03-02,Alterations,title only,no,Alteration,no
+27945-D01-2023,784165,2023-03-02,Alterations,title only,no,Alteration,no
+27865-D01-2023,784072,2023-03-01,Costs Award,title only,no,Costs only,no
+27933-D01-2023,783856,2023-02-27,Amend,title only,no,Amendment,no
+27874-D01-2023,783753,2023-02-24,Extension,title only,no,Time extension,no
+27991-D01-2023,783633,2023-02-22,Extension,title only,no,Time extension,no
+27979-D01-2023,783139,2023-02-15,,PDF review,no,Office trailer,no
+27961-D01-2023,782937,2023-02-10,Extension,title only,no,Time extension,no
+27240-D01-2023,782785,2023-02-08,,PDF review,yes,New generation ruling,no
+27966-D01-2023,782800,2023-02-08,Transfer,title only,no,Ownership or transfer,no
+27929-D01-2023,782512,2023-02-03,Transfer,title only,no,Ownership or transfer,no
+27937-D01-2023,782028,2023-01-31,Sharing,title only,no,Market records,no
+27960-D01-2023,782031,2023-01-31,Extension,title only,no,Time extension,no
+27952-D01-2023,782087,2023-01-31,Transfer,title only,no,Ownership or transfer,no
+27934-D01-2023,751681,2023-01-26,Sharing,title only,no,Market records,no
+27941-D01-2023,751603,2023-01-25,Extension,title only,no,Time extension,no
+27928-D01-2023,751538,2023-01-24,Transfer,title only,no,Ownership or transfer,no
+27905-D01-2023,741248,2023-01-20,Extension,title only,no,Time extension,no
+27893-D01-2023,731100,2023-01-18,Extension,title only,no,Time extension,no
+27855-D01-2023,730355,2023-01-06,Connection,title only,no,"Connection, transmission or interconnection only",no
+27867-D01-2023,730302,2023-01-05,Amend,title only,no,Amendment,no
+27858-D01-2023,730309,2023-01-05,Extension,title only,no,Time extension,no

@@ -1,0 +1,45 @@
+test,actor_class,action_records,actor_label_decision_pairs,decisions,files,file_ids
+all reviewed,union of classes,27,27,20,13,AJX|CLY|EAS|FRO|GRM|KIN|KXL|MR2|NG|NPU|OST|PNW|TMX
+all reviewed,Indigenous,16,16,15,11,AJX|CLY|FRO|GRM|KIN|KXL|MR2|NG|NPU|PNW|TMX
+all reviewed,environmental,9,9,7,7,EAS|GRM|KXL|MR2|NG|OST|TMX
+all reviewed,labour,2,2,2,2,MR2|NG
+Canadian authorities or sponsor,union of classes,25,25,18,12,AJX|CLY|EAS|FRO|GRM|KIN|MR2|NG|NPU|OST|PNW|TMX
+Canadian authorities or sponsor,Indigenous,15,15,14,10,AJX|CLY|FRO|GRM|KIN|MR2|NG|NPU|PNW|TMX
+Canadian authorities or sponsor,environmental,8,8,6,6,EAS|GRM|MR2|NG|OST|TMX
+Canadian authorities or sponsor,labour,2,2,2,2,MR2|NG
+scope resolved,union of classes,26,26,19,13,AJX|CLY|EAS|FRO|GRM|KIN|KXL|MR2|NG|NPU|OST|PNW|TMX
+scope resolved,Indigenous,15,15,14,10,AJX|CLY|FRO|KIN|KXL|MR2|NG|NPU|PNW|TMX
+scope resolved,environmental,9,9,7,7,EAS|GRM|KXL|MR2|NG|OST|TMX
+scope resolved,labour,2,2,2,2,MR2|NG
+initial agreement only,union of classes,21,21,17,10,AJX|CLY|EAS|GRM|KIN|KXL|MR2|NG|OST|TMX
+initial agreement only,Indigenous,12,12,12,8,AJX|CLY|GRM|KIN|KXL|MR2|NG|TMX
+initial agreement only,environmental,8,8,6,6,EAS|GRM|KXL|MR2|OST|TMX
+initial agreement only,labour,1,1,1,1,MR2
+direct only,union of classes,18,18,13,10,CLY|EAS|GRM|KIN|KXL|MR2|NG|NPU|OST|TMX
+direct only,Indigenous,10,10,9,8,CLY|GRM|KIN|KXL|MR2|NG|NPU|TMX
+direct only,environmental,6,6,5,5,EAS|KXL|NG|OST|TMX
+direct only,labour,2,2,2,2,MR2|NG
+adverse position,union of classes,24,24,17,12,AJX|CLY|EAS|GRM|KIN|KXL|MR2|NG|NPU|OST|PNW|TMX
+adverse position,Indigenous,14,14,13,10,AJX|CLY|GRM|KIN|KXL|MR2|NG|NPU|PNW|TMX
+adverse position,environmental,9,9,7,7,EAS|GRM|KXL|MR2|NG|OST|TMX
+adverse position,labour,1,1,1,1,NG
+adverse position in period,union of classes,19,19,15,11,AJX|CLY|EAS|GRM|KIN|KXL|MR2|NG|NPU|OST|TMX
+adverse position in period,Indigenous,11,11,11,9,AJX|CLY|GRM|KIN|KXL|MR2|NG|NPU|TMX
+adverse position in period,environmental,8,8,6,6,EAS|GRM|KXL|MR2|OST|TMX
+adverse position in period,labour,0,0,0,0,
+adverse in period Canadian scope resolved,union of classes,16,16,12,10,AJX|CLY|EAS|GRM|KIN|MR2|NG|NPU|OST|TMX
+adverse in period Canadian scope resolved,Indigenous,9,9,9,7,AJX|CLY|KIN|MR2|NG|NPU|TMX
+adverse in period Canadian scope resolved,environmental,7,7,5,5,EAS|GRM|MR2|OST|TMX
+adverse in period Canadian scope resolved,labour,0,0,0,0,
+adverse Canadian resolved and strict capital,union of classes,2,2,1,1,TMX
+adverse Canadian resolved and strict capital,Indigenous,1,1,1,1,TMX
+adverse Canadian resolved and strict capital,environmental,1,1,1,1,TMX
+adverse Canadian resolved and strict capital,labour,0,0,0,0,
+strict capital screen,union of classes,3,3,2,1,TMX
+strict capital screen,Indigenous,2,2,2,1,TMX
+strict capital screen,environmental,1,1,1,1,TMX
+strict capital screen,labour,0,0,0,0,
+excluding Mary River,union of classes,22,22,16,12,AJX|CLY|EAS|FRO|GRM|KIN|KXL|NG|NPU|OST|PNW|TMX
+excluding Mary River,Indigenous,13,13,12,10,AJX|CLY|FRO|GRM|KIN|KXL|NG|NPU|PNW|TMX
+excluding Mary River,environmental,8,8,6,6,EAS|GRM|KXL|NG|OST|TMX
+excluding Mary River,labour,1,1,1,1,NG

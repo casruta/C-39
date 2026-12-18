@@ -1,0 +1,13 @@
+project_id,measure,value,unit,currency,basis,as_of,geography,scope,sources
+HYO,Infrastructure earmark at announcement,4,billion CAD,CAD,Provincial policy target,2015-04-16,Ontario,Intended allocation. No measure of gross price or realized construction.,I002
+HYO,Proposed share sale ceiling,60,percent,,2015 budget as summarized by the Financial Accountability Office,2015,Ontario,"Maximum proposed sale, distinct from the actual fraction sold.",I004|I005
+HYO,Gross first offering proceeds,1.83,billion CAD,CAD,Rounded gross proceeds after over-allotment,2015-11-12,Ontario,Public offering only. The 5 November base offer is included.,I010|I013|I014|I056
+HYO,Third public offering gross proceeds,2.79,billion CAD,CAD,Rounded issuer disclosure corroborated by 120 million shares at CAD 23.25,2017-05-17,Ontario,"Existing provincial shares, before expenses. Included in cumulative estimates on a different basis.",I026|I029
+HYO,Provincial holding after third public offering,49.9,percent,,Province at closing,2017-05-17,Ontario,Share of Hydro One common shares outstanding.,I027
+HYO,Collective First Nations purchase,14,million shares,,Approximate share count in issuer filing,2017-12,Ontario,"OFN Power Holdings LP, separate transfer after public offerings.",I033|I034|I037
+HYO,Provincial holding after partnership purchase,47.4,percent,,Approximate issuer figure,2017-12,Ontario,Share of common shares outstanding.,I035
+HYO,Cumulative net cash sale proceeds,6817,million CAD,CAD,February 2018 Financial Accountability Office estimate net of estimated transaction costs,2017-12,Ontario,Four transfers through December. Includes shares sold on loan. Not equivalent to unencumbered cash or a gain.,I036|I037|I038|I039
+HYO,Proceeds including deferred tax benefit,9.2,billion CAD,CAD,"Financial Accountability Office estimate, rounded",2017-12,Ontario,Includes about CAD 6.8 billion of cash proceeds and CAD 2.4 billion of non-cash proceeds. Do not add to cash estimate.,I038|I040|I041
+HYO,Relative net present value of sale,-1.8,billion CAD,CAD,"Financial Accountability Office model, 2017 dollars, published February 2018",2018-02-12,Ontario,Provincial financial comparison against issuing debt to finance identical infrastructure. No estimate of a litigation effect or national income.,I042|I058
+HYO,Respondents’ appeal costs award,15000,CAD,CAD,Agreed amount including taxes and disbursements,2018-03-27,Ontario,Entitlement of respondents on appeal. No record of payment or complete litigation costs.,I047
+HYO,Provincial holding,47.1,percent,,Approximate issuer estimate at quarter end,2026-09-30,Ontario,Ownership reported at 30 September. A percentage change alone does not prove a further disposal.,I051|I052

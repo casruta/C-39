@@ -1,0 +1,175 @@
+project_id,date,axis,event,sources
+CGL,2012-06-05,commercial,TransCanada announced its selection for a gas pipeline from the Dawson Creek area to Kitimat.,D001|D002|D003
+CGL,2014-10-23,regulatory,"B.C. issued certificate E14-03 with 32 conditions. The signed certificate and court agree. The regulator’s timeline lists October 24, the announcement date.",D004|D048|D058|D060|D061|D062
+CGL,2016-05-05,regulatory,TransCanada reported receipt of the last two of ten provincial pipeline and facilities permits. Construction still depended on the terminal decision.,D006|D009
+CGL,2017-11-08,design,"Coastal GasLink applied for a certificate amendment to allow the South of Houston route as an alternative, citing concerns about culturally sensitive sites.",D063
+CGL,2017-11-09,design,The company applied for a Section 6 amendment to add an alternate segment.,D026|D057
+CGL,2018-05-15,regulatory,The Environmental Assessment Office approved the South of Houston option in Amendment 1. A separate pipeline permit amendment followed in 2019.,D059|D070|D071|D057
+CGL,2018-10-02,commercial,TransCanada committed to construction after LNG Canada sanctioned the terminal. It forecast service in 2023.,D007|D008|D009
+CGL,2018-11-26,judicial,The pipeline company applied for an injunction to prevent obstruction of access.,D017
+CGL,2018-12-14,judicial,The B.C. Supreme Court granted interim relief to the pipeline company.,D017
+CGL,2018-12-21,judicial,The judge extended the interim order to the whole forest service road after a second checkpoint appeared.,D017|D018
+CGL,2019-01,construction,Crews obtained survey access after missing the planned November or December window. They found that about five new bridges were necessary.,D019|D055
+CGL,2019-04-12,construction,An access protocol with individuals at Unist’ot’en Camp provided a framework for access under the interim injunction.,D023
+CGL,2019-05-01,design,A provincial permit amendment allowed an alternate pipeline segment in Section 6. This differs from the rejected McDonnell Lake proposal.,D011|D026|D057
+CGL,2019-06,construction,"By the June chambers hearing, crews had cleared about two kilometres of new access road in Section 8 against twelve scheduled.",D021|D022
+CGL,2019-07-26,regulatory,The National Energy Board found the project outside its jurisdiction and under B.C. regulation.,D027
+CGL,2019-10-15,regulatory,The Environmental Assessment Office extended the deadline for a substantial start by five years.,D028|D029
+CGL,2019-12-31,judicial,The B.C. Supreme Court granted an interlocutory injunction with enforcement provisions to the company and narrowed its wording.,D024
+CGL,2020-05-14,design,Amendment 2 extended the western corridor to the LNG Canada terminal.,D072
+CGL,2021-04-20,judicial,The B.C. Supreme Court dismissed the Wet’suwet’en Treaty Office Society’s challenge to the certificate extension.,D028|D030|D053
+CGL,2021-05-10,design,Amendment 3 allowed a connection from Wilde Lake to the gas transmission system.,D073
+CGL,2023-02-01,commercial,"TC Energy revised its estimated cost to approximately CAD 14.5 billion, excluding potential recoveries.",D039|D040
+CGL,2023-05-12,regulatory,"The BC Energy Regulator ordered construction to stop in two defined areas by May 15, allowing environmental mitigation and erosion control to continue.",D036
+CGL,2023-05-17,regulatory,The regulator extended the mitigation plan deadline to May 18.,D037
+CGL,2023-06-22,regulatory,The regulator ended General Order 2023-0055-01 after the company met its requirements.,D038
+CGL,2023-11-06,construction,The pipeline reached mechanical completion.,D005|D041
+CGL,2024-03-25,design,The company requested flexibility to use electric compressor units.,D074|D086
+CGL,2024-07,construction,Mount Bracey compressor construction began to serve the separate Cedar LNG project.,D082|D086
+CGL,2024-10-01,commercial,The commercial agreement later made toll collection effective from this date.,D042
+CGL,2024-10-29,design,Amendment 4 relocated the Raccoon Lake compressor station.,D074
+CGL,2024-11-19,commercial,The partnership announced commercial service and said final costs remained within the estimate.,D042|D043
+CGL,2025-05-06,regulatory,Amendment 5 permitted electric power as an option. A report on emissions reductions is due at least 30 days before electrification construction. Transmission lines require further review.,D076|D080|D081
+CGL,2025-06-30,commercial,LNG Canada announced its first export cargo at Kitimat. This was a downstream terminal milestone.,D044
+CGL,2026-08-06,regulatory,B.C. issued a warning on two post-construction wildlife monitoring conditions following a June inspection.,D085
+CGL,2026-09-29,commercial,TC Energy reported current throughput and announced that Phase 2 would proceed after LNG Canada’s expansion decision.,D045|D046
+CGL,2026-11-26,commercial,"TC Energy announced a second Indigenous investment through CGL First Nations Limited Partnership, representing 12 Nations.",D047
+EAS,2012-10-30,commercial,TransCanada described a technically and economically feasible mixed conversion and new line from Hardisty to eastern markets. It was testing demand.,D201
+EAS,2013-04-02,commercial,"Announced a binding open season after initial indications of interest. Early proposal contemplated up to 850,000 barrels a day.",D202|D203
+EAS,2013-06-17,commercial,"Open season ended. Sponsor subsequently reported firm long-term contracts for roughly 900,000 barrels a day.",D204|D205
+EAS,2013-08-01,commercial,"Sponsor committed to advance the proposal with greater design capacity, a Saint John marine terminal joint venture and staged delivery targets in 2017 and 2018.",D205|D206|D207|D208|D210
+EAS,2014-09-01,judicial,Québec Superior Court refused an interim safeguard order in the preliminary drilling dispute.,D211
+EAS,2014-09-23,judicial,Court suspended the provincial authorization and ordered a stop to preliminary geotechnical works at Cacouna until October 15.,D212|D213|D284
+EAS,2014-10-30,regulatory,Energy East application filed. A related Eastern Mainline gas application also entered review.,D214|D292
+EAS,2015-04-02,design,"TransCanada dropped the Cacouna terminal, promised earlier emergency plans and projected 2020 service after design and schedule revision.",D217|D218|D219
+EAS,2015-08-13,policy,Ontario Energy Board advised the minister to encourage federal respect for Aboriginal and treaty rights and the duty to consult.,D222|D223
+EAS,2015-08-24,commercial,TransCanada announced a gas transmission agreement with three distributors covering both project applications.,D225|D230
+EAS,2015-12-17,design,"The amended application reflected close to 700 route changes, a $15.7 billion forecast and the distributor agreement. Sponsor retained the 2020 service forecast.",D226|D227|D230
+EAS,2016-04-27,regulatory,Québec inquiry bureau confirmed the minister had suspended its work and explained how it would handle submitted briefs.,D286
+EAS,2016-05-06,judicial,Counsel agreed to suspend a separate Québec declaratory action after the companies offered voluntary provincial review while reserving their position on jurisdiction.,D287|D288|D289
+EAS,2016-05-17,regulatory,Sponsor refiled a consolidated Energy East application.,D292
+EAS,2016-06-16,regulatory,National Energy Board deemed applications complete. The determination and subsequent July 20 hearing order were later voided.,D240|D251
+EAS,2016-07-14,commercial,"Sponsor, four pipeline unions and the Pipe Line Contractors Association of Canada signed a construction labour memorandum.",D234|D235|D236|D237|D238
+EAS,2016-08-30,regulatory,Board announced suspension of panel sessions before the members recused themselves.,D240
+EAS,2016-09-09,regulatory,"After two motions, the panel adjourned the hearing and all three members recused themselves individually. An appellate referral was unnecessary.",D241|D242|D244|D245|D246|D247
+EAS,2017-01-09,regulatory,Acting chair appointed a new panel.,D248
+EAS,2017-01-27,regulatory,"Replacement panel voided previous decisions. The clock would restart on fresh completeness determinations. It preserved sponsor filings, rejecting a request to require resubmission.",D250|D251|D290|D292|D293
+EAS,2017-03-29,regulatory,"The applications would again share a record but each would have its own issues, assessment and report.",D252
+EAS,2017-05-10,regulatory,"Board invited comments on draft lists of issues and assessment scope, including potential additions.",D253|D259|D294
+EAS,2017-05-26,regulatory,Board granted the applicants an extra reply period through June 21 over Grand Council Treaty #3’s objection.,D253|D254
+EAS,2017-06-06,regulatory,Board declined to add a round of replies requested by Grand Council Treaty #3.,D255|D256
+EAS,2017-08-23,regulatory,"Board included incremental upstream, downstream and third-party electricity emissions in the review. It also clarified Indigenous considerations and consolidated accident issues.",D259|D260|D261|D262|D297|D298
+EAS,2017-09-07,commercial,Applicants sought a thirty-day pause to study the revised assessment. TransCanada announced it would stop recording an allowance for funds used during construction effective August 23.,D263|D264|D279
+EAS,2017-09-08,regulatory,Board granted the pause to October 8 and extended the filing deadline to October 27.,D265
+EAS,2017-10-05,commercial,"Applicants formally withdrew both applications, including plans for the New Brunswick terminal. They cited regulatory concerns and wider challenges. The hearing record closed.",D266|D267|D268|D269|D276
+EAS,2018-02-15,commercial,TransCanada reported a fourth-quarter 2017 after-tax non-cash charge for Energy East and related projects and no third-party recovery.,D280|D281|D282|D283
+FRO,2008-02-20,regulatory,Following a 2007 meeting Alberta required environmental assessment and a First Nations consultation plan for Frontier.,D401|D402
+FRO,2008-03,design,UTS and Teck Cominco outlined separate Frontier and Equinox projects. Initial Frontier bitumen production was projected between 2015 and 2017.,D403|D404|D405|D406
+FRO,2009-02-11,regulatory,Final terms of reference for the environmental impact assessment.,D442
+FRO,2010,design,"Engineering studies considered up to 240,000 barrels a day from Frontier, with Equinox as an additional option.",D407
+FRO,2011-11-24,regulatory,Teck and SilverBirch submitted an integrated application. The sponsor expected approximately three years of review and anticipated up to four production lines.,D408|D409|D410|D442|D529
+FRO,2012,regulatory,"The issuer’s 2012 report put the earliest approval and receipt of permits in 2015, allowing time to respond to information requests.",D413
+FRO,2012-01-12,regulatory,Federal assessment commenced.,D442
+FRO,2012-04,commercial,Teck acquired SilverBirch in a transaction that gave it full ownership of Frontier and Equinox plus other interests.,D411|D412
+FRO,2013,commercial,Teck announced a lease exchange with Shell to improve recovery and simplify boundaries.,D414
+FRO,2014,regulatory,After three rounds of supplemental requests Teck’s 2014 report moved its earliest approval forecast to 2016.,D416
+FRO,2015,commercial,Teck’s 2015 report attributed the revised 2026 earliest production date to a lease exchange and scope changes. Earliest expected approval was early 2017.,D424|D425
+FRO,2015-06-15,design,"Teck filed an update after four rounds of questions. It removed a development area, changed a mine pit and tailings plan, added a bridge and revised construction phasing.",D418|D419|D422|D423|D443|D529|D533
+FRO,2015-11-27,regulatory,A fifth round of pre-panel information requests followed the revision. Teck responded in April 2016.,D444
+FRO,2016,regulatory,Teck’s 2016 report projected 2018 as the earliest year for a federal decision and continued to evaluate capital priorities.,D428
+FRO,2016-04-15,regulatory,Teck answered Oil Sands Environmental Coalition concerns with its own oil price and construction cost assumptions.,D427
+FRO,2016-05-16,regulatory,The Alberta Energy Regulator deemed the provincial impact assessment complete.,D444
+FRO,2016-05-24,regulatory,Joint federal and provincial panel established.,D445
+FRO,2016-05-25,regulatory,Minister extended the decision statement deadline three months in response to the Fort McMurray wildfires.,D445
+FRO,2017,regulatory,Teck’s 2017 report moved the earliest anticipated federal decision to 2019.,D430
+FRO,2017-07-24,regulatory,Public requests moved the close of the comment period following nine panel information requests from July 20 to July 24.,D446
+FRO,2017-08,regulatory,The mandate expanded to cover Wood Buffalo National Park’s World Heritage values. The report gives two amendment dates. The panel requested more information August 24.,D447|D448
+FRO,2017-09-13,regulatory,"Panel requested eight more months, citing the substantial project update and revised terms of reference.",D449|D450
+FRO,2017-11-07,regulatory,Minister notified the panel its extension request had been granted.,D449
+FRO,2018,commercial,Teck’s 2018 report put the earliest federal decision in the second half of 2019. It limited spending to supporting review and still required a corporate decision to build.,D431|D433|D434
+FRO,2018-06-06,regulatory,Joint panel issued hearing notice after a commitment to provide more information.,D451
+FRO,2018-08-27,commercial,Athabasca Chipewyan First Nation advised the panel of agreement with Teck on project-specific issues.,D463
+FRO,2018-09-22,regulatory,Panel dismissed a joint constitutional notice because it lacked provincial jurisdiction to assess consultation adequacy and considered federal review premature.,D453|D454
+FRO,2018-09-25,regulatory,Public hearings began.,D451
+FRO,2018-12-12,regulatory,Joint panel closed the record after final argument.,D451
+FRO,2019-02-05,regulatory,"Panel sought more time for its report on account of the record, hearing length, concurrent work and quality requirements.",D452
+FRO,2019-03-28,regulatory,Minister granted the request for a report deadline of July 25.,D452
+FRO,2019-07-25,regulatory,Panel found the project in the public interest despite adverse effects. Its provincial mining decision required executive authorization. It excluded a flow splitter and limited water diversion.,D499|D500|D501|D502
+FRO,2019-10-30,regulatory,"Alberta authorized the regulator to grant Approval 12916 in the attached form, with north-pit engagement reporting and a revised development plan.",D503|D504|D505|D506
+FRO,2020,commercial,The subsequent annual report confirmed the non-cash nature of the 2019 charge and the 2020 withdrawal.,D528
+FRO,2020-02-20,commercial,Teck reported all major provincial approvals issued. It still anticipated further studies after any positive federal decision and reported no Frontier impairment indicator in its unaudited results.,D512|D513|D514
+FRO,2020-02-21,commercial,Teck’s chief executive described a possible future portfolio transaction and said he was awaiting Cabinet’s decision.,D515|D516
+FRO,2020-02-23,commercial,"Teck withdrew from federal review, citing investor expectations and unresolved policy questions.",D517|D518|D519|D520|D521
+FRO,2020-02-23,regulatory,Federal ministers acknowledged withdrawal and confirmed Cabinet would make no decision.,D522
+FRO,2020-02-26,commercial,Annual disclosure identified the leaseholding and recognized a full impairment of Frontier in 2019 accounts following withdrawal.,D523|D524|D525|D527
+KXL,2008-07-16,commercial,TransCanada announced an expansion from Hardisty to Port Arthur with one cross-border estimate.,D101
+KXL,2008-07-18,regulatory,Keystone filed its Canadian project description.,D102
+KXL,2009-02-27,regulatory,The NEB received the application for the Canadian portion from Hardisty to the border at Monchy.,D102|D104
+KXL,2009-09-18,regulatory,The Board denied the Sweetgrass and Moosomin adjournment request.,D106|D183
+KXL,2010-03-11,regulatory,"The Board issued reasons supporting the project, addressing domestic upgrading, consultation and environmental scope.",D105|D110|D111|D181
+KXL,2010-04-27,regulatory,The Board issued certificate OC-56 following an April 22 Governor in Council direction.,D105
+KXL,2012-02-27,design,TransCanada separated Cushing to the Gulf Coast from the cross-border permit process.,D112
+KXL,2015-11-06,policy,The White House announced a State Department finding against the project on US national interest grounds.,D113
+KXL,2017-03-23,regulatory,A US presidential permit was issued for border facilities.,D114
+KXL,2018-08-15,judicial,The Montana district court required supplemental environmental analysis of the alternative Nebraska route while leaving the presidential permit in place.,D120
+KXL,2018-11-08,judicial,The Montana court vacated the 2017 record of decision and enjoined project activities pending additional review and explanation.,D121|D122|D123
+KXL,2018-11-15,judicial,The court entered judgment incorporating the November orders.,D124
+KXL,2019-02-15,judicial,The court allowed limited off-route transport and storage by partially staying its injunction.,D125
+KXL,2019-03-04,construction,"Keystone completed Canadian winter clearing on part of the route, according to its March 18 filing.",D126
+KXL,2019-03-29,regulatory,A replacement US presidential permit expressly superseded the March 2017 permit.,D114
+KXL,2019-06-06,judicial,The Ninth Circuit found appeals moot and directed vacatur of the judgments and dissolution of injunctions in the earlier permit disputes.,D127
+KXL,2020-03-31,commercial,TC Energy committed to construction with Alberta funding and transportation agreements for the Hardisty to Steele City project.,D140|D141|D142|D143|D179
+KXL,2020-04,construction,"Construction began, according to the sponsor.",D144|D145
+KXL,2020-04-15,judicial,In separate US water-crossing litigation the district court vacated Nationwide Permit 12 pending consultation.,D132|D133
+KXL,2020-05-11,judicial,The court limited this remedy to construction of new oil and gas pipelines after considering the plaintiffs’ narrower proposal.,D134|D135
+KXL,2020-07-06,judicial,The US Supreme Court stayed the amended relief pending appeal with an express exception for Keystone XL.,D137|D175
+KXL,2020-07-30,regulatory,TC Energy reported plans to pursue other authorizations for US wetland and waterbody crossings.,D144
+KXL,2020-10-16,judicial,The court declined preliminary relief to Rosebud and Fort Belknap on the border segment. The applicants had not established irreparable harm.,D130
+KXL,2020-10-29,commercial,TC Energy continued to forecast service in 2023.,D145
+KXL,2020-11-17,commercial,TC Energy and Natural Law Energy announced an agreement to invest contingent on financing.,D147|D148|D149
+KXL,2020-12,construction,The CER later reported approximately 150 km installed in Canada by year end.,D158
+KXL,2021-01-20,policy,"US Executive Order 13990 revoked the 2019 permit on national interest grounds, citing climate leadership.",D177|D153|D154
+KXL,2021-01-20,commercial,TC Energy announced suspension in anticipation of revocation and subsequently confirmed the suspension and cessation of cost capitalization.,D155|D156
+KXL,2021-01-25,regulatory,The Canadian regulator confirmed its oversight would continue.,D159
+KXL,2021-05-07,commercial,By this reporting date TC Energy and Alberta had formally agreed to suspend the project.,D172
+KXL,2021-05-17,judicial,"Following a stipulation, the Montana court dismissed the Rosebud and Fort Belknap dispute without prejudice.",D131
+KXL,2021-06-09,commercial,TC Energy announced termination after consulting Alberta. The partners reached an exit agreement.,D157|D163
+KXL,2021-06-16,commercial,Alberta Petroleum Marketing Commission (APMC) funded debt guarantee cancellation payments in exchange for Class C interests.,D163|D174
+KXL,2021-08-11,judicial,The Ninth Circuit found the nationwide permit appeals moot after replacement of the underlying permit.,D138
+KXL,2022-07-15,judicial,The district court declined to vacate its April and May 2020 water-crossing rulings.,D139
+KXL,2022-09-27,judicial,The district court recorded moot dismissal and vacatur of the 2018 judgment in file 4:17-cv-00029.,D128
+KXL,2024-11-01,regulatory,The CER records the change of corporate name to South Bow.,D166
+KXL,2026-03-31,commercial,APMC reported continuing liquidation and financing costs for the former project at fiscal year end.,D164|D165|D178
+KXL,2026-04-30,regulatory,The White House granted a separate permit to Bridger Pipeline Expansion LLC for border facilities for the proposed new connection.,D167|D170
+KXL,2026-05-29,commercial,South Bow announced open season results and continued development of Prairie Connector toward an investment decision.,D168
+KXL,2026-06,design,Prairie Connector would combine new Canadian pipe with some formerly installed pipe and connect to Bridger downstream.,D169|D170|D186
+KXL,2026-11-04,commercial,South Bow reported Prairie Connector and Liberty Bridge advancing toward a targeted mid-2027 final investment decision.,D171
+PNW,2012-09,commercial,A preliminary project website appeared according to the later description. The Pacific NorthWest LNG name followed in December.,D301
+PNW,2013-02-19,regulatory,The first recorded federal comment period on the project description opened.,D305
+PNW,2013-04-29,commercial,PETRONAS and partners reported the JAPEX transaction closing and a 20-year minimum purchase agreement tied to a production share.,D306
+PNW,2013-07,design,The B.C. description defined a Lelu Island terminal separately from Prince Rupert Gas Transmission and estimated first-phase capital.,D302|D303|D365
+PNW,2013-12-16,regulatory,"B.C. reported NEB approval of the export application, with Governor in Council approval still required.",D308
+PNW,2014-03-07,commercial,The sponsors targeted a final investment decision by the end of 2014 and first exports in late 2018.,D309
+PNW,2014-04-29,commercial,PETRONAS announced a further partner and a long-term Sinopec purchase agreement.,D310
+PNW,2014-10-06,design,"The proponent documented a revised terminal and berth design to avoid placing infrastructure on Flora Bank, along with a change to worker accommodations.",D312|D366
+PNW,2014-11-05,regulatory,"B.C. completed its assessment report, including revised project cost and expected dredging.",D313|D317|D322
+PNW,2014-11-25,regulatory,"Provincial ministers issued certificate E14-04, noting design mitigation and a fish tissue monitoring requirement. The feeder pipeline had a separate assessment.",D323|D324|D325|D326|D372
+PNW,2015-05-20,commercial,B.C. and the sponsor announced agreements toward a possible US$36 billion investment in northern B.C. without a breakdown by asset.,D327
+PNW,2015-06-11,commercial,B.C. welcomed a preliminary investment decision. Federal assessment and further engagement remained outstanding.,D328
+PNW,2015-07-21,policy,Royal assent authorized B.C. to enter project agreements and allowed ratification of the first one with Pacific NorthWest LNG.,D329
+PNW,2016-01,regulatory,The federal agency expanded consultation to groups upriver because of concerns about effects on migratory salmon and fishing rights.,D332|D333
+PNW,2016-02-10,regulatory,Federal consultation on the draft assessment report and proposed conditions opened through March 11.,D305|D335|D369
+PNW,2016-03-09,commercial,PETRONAS described weighing condition costs and schedule alongside market outlook and commercial viability before any investment decision.,D337|D338
+PNW,2016-03-18,regulatory,Canada requested more information about effects of changes to the proponent’s construction methods and schedule.,D339
+PNW,2016-06-17,design,The proponent submitted the requested information and a further modification to trestle alignment.,D370
+PNW,2016-09,regulatory,The agency found likely significant adverse effects from greenhouse gas emissions and effects on harbour porpoise even with mitigation.,D345
+PNW,2016-09-27,regulatory,Canada approved the project with more than 190 legally binding conditions according to the subsequent joint release.,D348|D351|D371
+PNW,2016-09-28,commercial,PETRONAS announced that it would review the conditions and project before deciding how to proceed.,D349
+PNW,2016-10-14,regulatory,B.C. reported a 40-year NEB export licence.,D350
+PNW,2017-01-31,regulatory,"Local First Nation, provincial and federal representatives announced an additional environmental monitoring agreement for the proposed terminal.",D352|D353|D354|D371
+PNW,2017-02-15,commercial,B.C. announced separate benefits agreements with Lax Kw’alaams and Metlakatla. Several payment triggers still lay ahead.,D355|D356|D373|D374
+PNW,2017-07-25,commercial,"By July 25 in Canada the decision against proceeding was public. PETRONAS issued its Kuala Lumpur release dated July 26, citing depressed prices and shifts in the industry.",D357|D358|D359
+PNW,2017-09-26,regulatory,B.C. received notice of termination with the Prince Rupert Port Authority and intent to let the certificate expire.,D360
+PNW,2018-05-31,commercial,PETRONAS announced a conditional agreement to acquire an interest in the distinct LNG Canada project at Kitimat.,D361
+PNW,2019-11-25,regulatory,"The provincial certificate expired for lack of a substantial construction start, according to the EAO director’s April 2020 letter.",D362
+PNW,2025-07-07,commercial,Separate investment. PETRONAS reported its first cargo from LNG Canada and confirmed a 25% holding there.,D363|D364

@@ -1,0 +1,33 @@
+check,unit,calculated,reference,calculated_less_reference,tolerance,sources
+Table 5.1 vs Appendix C case 0,million 2012 CAD,23533,23533,0,0,G014|G034
+Rounded appendix components case 0,million 2012 CAD,23531,23533,-2,2,G034
+Table 5.1 vs Appendix C case 1,million 2012 CAD,-209,-209,0,0,G014|G041
+Rounded appendix components case 1,million 2012 CAD,-211,-209,-2,2,G041
+Table 5.1 vs Appendix C case 2,million 2012 CAD,3651,3651,0,0,G014|G037
+Rounded appendix components case 2,million 2012 CAD,3650,3651,-1,2,G037
+Table 5.1 vs Appendix C case 3,million 2012 CAD,2582,2582,0,0,G014|G038
+Rounded appendix components case 3,million 2012 CAD,2583,2582,1,2,G038
+Table 5.1 vs Appendix C case 4,million 2012 CAD,-29,-29,0,0,G014|G039
+Rounded appendix components case 4,million 2012 CAD,-28,-29,1,2,G039
+Table 5.1 vs Appendix C case 5,million 2012 CAD,0,0,0,0,G014|G040
+Rounded appendix components case 5,million 2012 CAD,-1,0,-1,2,G040
+No price change at 5 percent,million 2012 CAD,1632,1632,0,0,G035
+No price change at 10 percent,million 2012 CAD,-888,-888,0,0,G036
+Price effect net of Canadian refinery costs vs difference between cases 0 and 1,million 2012 CAD,23742,23742,0,0,G014|G034|G041
+CFN change in treatment of taxes and labour,million 2012 CAD,-1064,-1064,0,0,G014|G022|G023|G068|G069
+Net price effect without discount vs operations price line,million 2012 CAD,114804,114804,0,0,G042|G049|G054|G055
+Canada macroeconomic components for Canadian GDP,million 2012 CAD,311514,311514,0,0,G047|G048|G049|G051|G052|G044|G045|G046
+Canada macroeconomic components for Government revenue,million 2012 CAD,98319,98319,0,0,G047|G048|G049|G051|G052|G044|G045|G046
+Canada macroeconomic components for Labour income,million 2012 CAD,69948,69948,0,0,G047|G048|G049|G051|G052|G044|G045|G046
+Canada macroeconomic components for Federal government revenue,million 2012 CAD,44314,44314,0,0,G047|G048|G049|G051|G052|G044|G045|G046
+Canada macroeconomic components for Provincial government revenue,million 2012 CAD,54005,54005,0,0,G047|G048|G049|G051|G052|G044|G045|G046
+Canada macroeconomic components for Cumulative employment,person-years,907068,907067,1,1,G047|G048|G049|G051|G052|G044|G045|G046
+Federal plus provincial revenue,million 2012 CAD,98319,98319,0,0,G045|G046
+"GDP labelled as price, reinvestment and subsequent production",million 2012 CAD,277505,,,,G049|G051|G052
+Share of macroeconomic GDP projection in these three rows,percent,89.082674,,,,G044|G049|G051|G052
+Construction and operations GDP rows,million 2012 CAD,34009,,,,G047|G048
+Rounded annual flows for base_mainline,million 2012 CAD,-415.316297,-416,0.683703,1,G034
+Rounded annual flows for sensitivity_2_net_price,million 2012 CAD,3860.793431,3860,0.793431,1,G037|G041
+Rounded annual flows for sensitivity_4_excess_capacity,million 2012 CAD,-2611.052146,-2611,-0.052146,1,G038|G039
+Annual greenhouse gas cost schedule,million 2012 CAD,-31.533780,-32,0.466220,0.500000,G026|G029|G030|G032
+Annual spill expectations as positive cost,million 2012 CAD,81.584601,82,-0.415399,0.500000,G033|G101|G102|G103

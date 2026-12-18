@@ -1,0 +1,24 @@
+project_id,measure,value,unit,currency,basis,as_of,geography,scope,sources
+MR2,Exports forecast total,27123.2,million CAD,CAD,2018 model for 2017–40 as labelled,2018-08,CA,Integrated project including existing and southern operations,B199|B200|B208|H006
+MR2,Imports forecast total,9366.9,million CAD,CAD,2018 model for 2017–40 as labelled,2018-08,CA,Integrated project with financing and indirect effects,H007|B199
+MR2,Model GDP aggregate,30667.2,million CAD,CAD,2018 model for 2017–49,2018-08,CA,Integrated project excluding its profits and depreciation. Do not add Nunavut,H012|H013|B199|B203
+MR2,Model GDP aggregate,19320.7,million CAD,CAD,2018 model for 2017–49,2018-08,NU,Subset of the national estimate,H008|B199|B203
+MR2,Model GDP in 2025,1053.9,million CAD,CAD,2018 integrated model,2018-08,CA,Includes investment on a southern route. Conditional,H011|H013|B199|B208
+MR2,Model employment aggregate,136745,FTE-years,,2018 model for 2017–49,2018-08,CA,Sum of employment including indirect and induced effects,H014|H001|H002|B203
+MR2,Model employment in 2025,5903,FTE,,2018 integrated model,2018-08,CA,Direct plus wider conditional effects,H046|H002
+MR2,Federal fiscal forecast,1679.1,million CAD,CAD,2018 integrated model for 2017–49,2018-08,CA,Includes fiscal effects across the economy,H017|H016|B199
+MR2,Territorial fiscal forecast,679.9,million CAD,CAD,2018 integrated model for 2017–49,2018-08,NU,Includes fiscal effects across the economy,H015|B199
+MR2,Inuit association receipts forecast,1984.1,million CAD,CAD,2018 integrated model through closure,2018-08,NU,Separate from federal and territorial fiscal receipts,H003|H016|B199
+MR2,Federal mineral royalty component,1421.7,million CAD,CAD,2018 integrated model for 2030–37,2018-08,NU,Part of Inuit association receipts in this model,H003|H016|H050|B199
+MR2,Federal fiscal forecast in 2025,65.5,million CAD,CAD,2018 integrated model,2018-08,CA,Includes fiscal effects across the economy,H048|B199
+MR2,Territorial fiscal forecast in 2025,14.7,million CAD,CAD,2018 integrated model,2018-08,NU,Includes fiscal effects across the economy,H047|B199
+MR2,Inuit association receipts in 2025 forecast,22.3,million CAD,CAD,2018 integrated model,2018-08,NU,Separate from fiscal receipts,H049|B199
+MR2,Sale of ore,595.6,million USD,USD,Consolidated actual,2025-12-31,CA,Nunavut Iron Ore before hedge. European customers,H023|H027|H037|H043
+MR2,Net revenue,587.1,million USD,USD,Consolidated actual,2025-12-31,CA,Nunavut Iron Ore after hedge. European customers,H023|H027|H037|H043
+MR2,Gross loss,-2.6,million USD,USD,Consolidated actual,2025-12-31,CA,Nunavut Iron Ore,H024|H025|H043
+MR2,Net loss,-545.1,million USD,USD,Consolidated actual,2025-12-31,CA,Nunavut Iron Ore including goodwill charge. Distinct perimeter from B498,H026|H027|H043|H044|B498
+MR2,Goodwill impairment,423.0,million USD,USD,Consolidated actual,2025-12-31,CA,Nunavut Iron Ore. Higher discount rate and timing including Steensby,H028|H029|H030|H033|H044|H043
+MR2,Valuation benchmark for 62% ore,114,USD per tonne,USD,Long-term assumption,2025-12-31,CA,Nunavut Iron Ore. Approximate benchmark before specific adjustments,H031|H043
+MR2,Real post-tax rate,9,percent,,Company valuation,2025-12-31,CA,Nunavut Iron Ore. Mary River cash-generating unit,H032|H028
+MR2,Price sensitivity of recoverable amount,-147,million USD,USD,Company sensitivity,2025-12-31,CA,Approximately USD 10 per tonne price decrease in isolation,H035|H028|H043
+MR2,Discount sensitivity of recoverable amount,-1270,million USD,USD,Company sensitivity,2025-12-31,CA,1% rate increase as worded in note 11 in isolation,H034|H028|H043

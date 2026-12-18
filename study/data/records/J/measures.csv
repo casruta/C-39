@@ -1,0 +1,80 @@
+project_id,measure,value,unit,currency,basis,as_of,geography,scope,sources
+MMT,Manitoba project estimate,350,million CAD,CAD,"Round 1 public estimate, domestic dollars assumed",2013-11,MB,Provincial review confirms Manitoba portion. Earlier planning and outreach predate the recovered estimate.,J154|J156
+MMT,Modelled incremental net present value,385,million CAD,CAD,"2014 dollars, sponsor development-plan comparison reported in 2018",2014,MB and US,"Includes both lines and associated contracts relative to a plan without them. Financial model, distinct from GDP. Later estimate redacted.",J202|J267|J283
+MMT,US counterpart estimate,507,million USD,USD,2013 US dollars as reported to the provincial board,2014-06-20,US,"Great Northern Transmission Line, entire US segment. Separate from Manitoba spending.",J157
+MMT,Modelled on-site construction expenditures,211.8,million CAD,CAD,"2014 dollars, economic impact study",2015-09,MB project,"Excludes planning, interest, escalation and other categories included in gross estimates.",J162
+MMT,Forecast project direct employment,124,person-years,,"Impact statement, approximately 2,000 hours each",2015-09,MB,On-site Manitoba Hydro and contractor employment. Excludes suppliers.,J163|J164|J293|J298|J309|J310
+MMT,Forecast other direct employment,121,person-years,,Impact statement supplier category,2015-09,MB,"Manitoba suppliers. Together with 124 on site, explains the 245 highlighted in the plain-language summary.",J163|J164|J166
+MMT,Forecast total construction employment,504,person-years,,Impact statement Table 14-13,2015-09,MB,"Project direct, other direct, indirect and induced. Subset of Canada.",J164|J165
+MMT,Forecast total construction employment,951,person-years,,Impact statement Table 14-13,2015-09,CA,"124 project direct plus 241 other direct and 586 indirect and induced, including Manitoba.",J164|J165
+MMT,Forecast labour income,53.7,million CAD,CAD,"2014 dollars, construction phase model",2015-09,CA,Includes supplementary income and unincorporated business income across direct and wider effects.,J292|J284|J299
+MMT,Forecast GDP at market prices,78.4,million CAD,CAD,"2014 dollars, modelled construction impacts",2015-09,CA,Total Canadian market-price forecast. Distinct from basic-price value added and observed production.,J167|J168|J299
+MMT,Forecast tax revenue,46.3,million CAD,CAD,"2014 dollars, construction model",2015-09,CA,Three levels of government. Includes wider impacts. Overlaps direct tax categories in later monitoring.,J291|J299
+MMT,Forecast construction spending within Manitoba,101.1,million CAD,CAD,"2014 dollars, input-output assessment",2015-09,MB,Part of the on-site construction budget expected to be spent in Manitoba. This is a model input.,J162|J312|J315
+MMT,Forecast construction spending elsewhere in Canada,10.0,million CAD,CAD,"2014 dollars, input-output assessment",2015-09,CA excluding MB,Canadian share outside the province. Included in the national estimate.,J162|J313|J315
+MMT,Forecast construction spending within Canada,111.1,million CAD,CAD,"2014 dollars, input-output assessment",2015-09,CA,Includes Manitoba and other provinces. Expected spending location differs from the location of construction.,J162|J312|J313|J314|J315
+MMT,Canadian route length,213,km,,"Proposed, approximate, subsequently confirmed",2015-10-08,MB,"Dorsey to international boundary, excluding Great Northern in Minnesota.",J160|J210|J286
+MMT,Canadian line voltage,500,kV,,Alternating current line,2015-10-08,MB,"Design voltage, subsequently confirmed by monitoring report.",J160|J210
+MMT,Proposed interconnection rating,750,MW,,Single-circuit project description,2015-10-08,MB–US,Economic assessment summary instead lists 700 MW. Neither figure establishes metered energy.,J160|J269|J311
+MMT,Total contracted capacity,383,MW,,Two Minnesota Power sales agreements,2018-11-15,MB–US,250 MW for 15 years and 133 MW for 20. Contract quantity does not measure delivered energy.,J199
+MMT,Expected export capability increment,883,MW,,Long-term interface assessment including reliability margin,2018-11-15,MB–US,"Prospective increase from 2,175 MW to 3,058 MW across the interface.",J197
+MMT,Expected import capability increment,698,MW,,Long-term interface assessment,2018-11-15,US–MB,"Prospective increase from 775 MW to 1,473 MW subject to US constraints.",J198
+MMT,Approved Manitoba budget,453,million CAD,CAD,Utility submission reported by the Board,2018-11-15,MB,Manitoba project only. Excludes US line obligations.,J200|J201
+MMT,Estimated annual line operations and maintenance,136000,CAD,CAD,Annual average projected for first fifteen years,2018-11-15,MB,Transmission line only. US sharing arrangements are separate.,J296
+MMT,US line revised cost lower bound,560,million USD,USD,Public estimate reported in federal reasons,2018-11-15,US,Great Northern Transmission Line full cost. Distinct from the utility’s share.,J201|J287
+MMT,US line revised cost upper bound,710,million USD,USD,Public estimate reported in federal reasons,2018-11-15,US,Same Great Northern range. Keep separate from domestic project figures.,J201|J287
+MMT,Minimum Indigenous tender content,20,per cent,,Construction tender undertaking,2019-09-06,MB,"Content includes goods, subcontracts and direct employment. Ten percentage points each for First Nation and Métis content. Actual performance unresolved.",J194|J216|J258
+MMT,Budget reported for March 2020,490,million CAD,CAD,"Utility completion profile, local dollars assumed",2020-03,MB,The sponsor reports completion below this estimate. No exact out-turn inferred.,J263|J264
+MMT,Construction hires,2059,hires,,January 2019–October 2020 monitoring,2020-10-31,MB project,Hiring occasions. An individual may be hired more than once.,J239|J245|J246
+MMT,Construction workers,1691,individuals,,January 2019–October 2020 monitoring,2020-10-31,MB project,Individuals across line and station work. Includes residents outside Manitoba.,J239|J246
+MMT,Construction workers residing in Manitoba,1043,individuals,,Monitoring Table 3,2020-10-31,MB,"Subset of project workers, may overlap Indigenous category.",J248
+MMT,Indigenous construction workers,571,individuals,,Monitoring Table 3,2020-10-31,MB project,Employee self-declaration. Not equivalent to tender content.,J239|J247
+MMT,Direct construction employment,597,person-years,,"Monitoring, 2,000-hour convention",2020-10-31,MB project,"All monitored project employment, including workers resident elsewhere. Same hours as the 398-equivalent measure.",J239|J240|J241
+MMT,Direct construction employment,398,person-years,,"Monitoring, 3,000-hour convention",2020-10-31,MB project,Alternative construction planning convention. Do not add to 597.,J240|J242
+MMT,Indigenous direct employment,224,person-years,,"Monitoring, 2,000-hour convention",2020-10-31,MB project,Subset of 597 based on reported hours. May overlap Manitoba residents.,J243
+MMT,Manitoba resident direct employment,362,person-years,,"Monitoring, 2,000-hour convention",2020-10-31,MB,Subset of 597 based on reported hours.,J244
+MMT,Direct purchases,282.4,million CAD,CAD,"Construction monitoring, reported dollars",2020-10-31,MB project,Goods and services for line and stations. Scope differs from total project budget. Indigenous column arithmetic unresolved.,J239|J249|J251
+MMT,Direct purchases in Manitoba,233.4,million CAD,CAD,Monitoring Table 5,2020-10-31,MB,Manitoba subset of project purchases. No domestic value-added inference.,J250
+MMT,Direct labour income,55.3,million CAD,CAD,"Monitoring estimate, all workers",2020-10-31,MB project,Direct wages and salaries. Scope differs from economy-wide model. Reported total used despite rounding.,J239|J253
+MMT,Manitoba worker direct labour income,30.3,million CAD,CAD,Monitoring estimate,2020-10-31,MB,Subset of reported direct labour income.,J252
+MMT,Indigenous worker direct labour income,17.9,million CAD,CAD,Monitoring Table 6,2020-10-31,MB project,Subset of labour income. May overlap Manitoba-based workers.,J254
+MMT,Estimated construction tax impacts,27.64,million CAD,CAD,Monitoring memorandum estimate,2020-10-31,Federal and provincial,"Payroll, personal income, capital, fuel and provincial sales tax. Excludes municipal, indirect and induced taxes. Not verified collections.",J255|J285|J294|J308
+MMT,Annual project capital expenditures,81,million CAD,CAD,"Fiscal year ended, includes capitalized interest",2021-03-31,MB project,Comparative column of 2021/22 financial report. Annual flow only.,J237
+MMT,Crown land footprint counted,24.1,hectares,,"Accepted plan, basis for compensation",2021-05-28,MB,Area beneath tower structures. Wider effects disputed by Sagkeeng.,J223|J230
+MMT,Crown land offset purchase target,96.4,hectares,,Minimum fourfold land offset,2021-05-28,MB,Acquisition target. Conversion to Crown tenure and traditional use are separate outcomes.,J230|J231|J232|J260
+MMT,Initial land trust transfer,815219,CAD,CAD,Crown Land Offset Measures Trust,2022,MB,Initial funding only. Includes review and acquisition purposes.,J278|J261
+MMT,Annual project capital expenditures,1,million CAD,CAD,"Fiscal year ended, includes capitalized interest",2022-03-31,MB project,Expenditure following full service. Annual flow only.,J237
+MMT,Annual project capital expenditures,4,million CAD,CAD,"Fiscal year ended, includes capitalized interest",2023-03-31,MB project,Expenditure following full service. Annual flow only.,J238
+MMT,Land purchases charged to trust,343797,CAD,CAD,Cumulative trust outflow from May 2022,2026-07-31,MB,Reported purchase charges before confirmation of a proposed additional parcel.,J261|J279
+MMT,Land trust equity,504220,CAD,CAD,Trust balance per Table 1,2026-07-31,MB,"Includes interest, investigation expenses and land purchases. Separate from the land target.",J261|J295
+MMT,Conditional offer for additional land,250000,CAD,CAD,Proposed third acquisition,2026-07-31,MB,Subject to environmental review. Unconfirmed at reporting date and not withdrawn from the trust.,J262|J280
+STC,Feasibility cost lower bound,5,billion CAD,CAD,Stage 1 nominal estimate,2007-12,BC,Renewed proposal. CAD assumed throughout local dollar statements unless explicit.,J004
+STC,Feasibility cost upper bound,6.6,billion CAD,CAD,Stage 1 nominal estimate,2007-12,BC,Same range as lower bound. Earliest historical budget unresolved.,J004
+STC,Early nameplate proposal,900,MW,,Regulatory review announcement,2010-04-19,BC,Original reviewed design at this stage.,J006
+STC,Early estimated annual generation,4600,GWh/year,,Regulatory review announcement,2010-04-19,BC,Proposed annual energy before later design updates.,J006
+STC,Agricultural compensation fund commitment,20,million CAD,CAD,Certificate condition,2014-10-14,BC,Obligation to establish a fund. Expenditure unverified.,J017
+STC,Alternatives consultation funding,58250,CAD,CAD,Court record of funding to Treaty 8 Tribal Association,2014-12,BC,September–December 2014 review alone. Neither total consultation spending nor damages.,J014
+STC,Approved capital estimate,8.335,billion CAD,CAD,Investment decision,2014-12-16,BC,Excludes separate government reserve.,J021
+STC,Additional reserve,440,million CAD,CAD,Investment decision,2014-12-16,BC,Subject to Treasury Board approval.,J021
+STC,Project estimate including reserve,8.775,billion CAD,CAD,Maximum at investment approval,2014-12-16,BC,Includes the preceding estimate and reserve.,J021|J022
+STC,Direct construction jobs forecast,10000,jobs,,Approximate announcement forecast,2014-12-16,BC,Source does not specify duration or simultaneous employment.,J023
+STC,Potential waste-rock handling saving at issue,8,million CAD,CAD,"Injunction proceeding, conditional alternative",2016-02-29,BC,One handling instead of two. Work sequence and continued obstruction were contingencies. No realized protest cost inferred.,J035|J034
+STC,Costs already incurred in continuation rationale,2.1,billion CAD,CAD,B.C. decision rationale,2017-12-11,BC,Province’s sunk estimate within a CAD 3.9 billion debt scenario.,J044
+STC,Additional remediation estimate if cancelled,1.8,billion CAD,CAD,B.C. cancellation scenario,2017-12-11,BC,Separate from sunk costs. Hypothetical.,J044
+STC,Revised project budget,10.7,billion CAD,CAD,Approved including reserve,2018-01,BC,Announced in December 2017 and approved in January 2018.,J045|J049
+STC,Contracting work promised to Duz Cho Construction L.P.,50,million CAD,CAD,Approximate value in court record,2018-10-24,BC,"McLeod Lake Indian Band company. Value of commitment, separate from realized revenue or net benefit.",J097
+STC,Cancellation scenario lower bound,10,billion CAD,CAD,Provincial estimate,2021-02-26,BC,"Includes sunk and remediation costs, excludes replacement electricity and capacity. Different decision date from 2017.",J061
+STC,Approved revised budget,16,billion CAD,CAD,Budget approved following February update,2021-06,BC,"Includes capital, charges subject to regulatory deferral and some operating expenditures.",J059|J079|J098
+STC,Reported monthly workers,2542,workers,,BC Hydro employment snapshot,2024-09,BC,"Includes on-site and off-site workers, contractor and project teams. Headcount over a month.",J069|J070
+STC,Reported B.C. workers,1955,workers,,BC Hydro employment snapshot,2024-09,BC,B.C. primary residence subset of monthly workforce.,J071
+STC,Reported apprentices,134,apprentices,,BC Hydro employment snapshot,2024-09,BC,Subset. No completion or additionality claim.,J072
+STC,Reported Indigenous workers,127,workers,,Contractor workforce inclusion reports,2024-09,BC,On-site contractors required to report. Voluntary self-identification. Subsets may overlap.,J073
+STC,Capital expenditures,1244,million CAD,CAD,Fiscal year then ended,2025-03-31,BC,Annual capital investments before contributions in aid of construction.,J081
+STC,Hydroelectric supply,1308,GWh,,Reported for fiscal year then ended,2025-03-31,BC,Generation during commissioning. The utility table lists 767 MW for this year.,J082
+STC,Capital expenditures,536,million CAD,CAD,Fiscal year then ended,2026-03-31,BC,Annual capital investments before contributions in aid of construction.,J081
+STC,Project cost to date,14917,million CAD,CAD,Major capital projects schedule,2026-03-31,BC,"Wider than capital spending, includes deferred charges and certain operating costs.",J078|J079
+STC,Estimated remaining project cost,1083,million CAD,CAD,Major capital projects schedule,2026-03-31,BC,Wrap-up still estimated. Together with costs to date this equals CAD 16 billion.,J078|J079
+STC,Reported generating capacity,1230,MW,,Fiscal 2025/26 supply table,2026-03-31,BC,"Single table value. Project description gives range of 1,150–1,230 MW.",J080|J082
+STC,Approximate annual generation capability,5100,GWh/year,,Major capital projects description,2026-03-31,BC,Estimated capability under full operations.,J080
+STC,Hydroelectric supply,3574,GWh,,Reported for fiscal year then ended,2026-03-31,BC,Includes months before all six units entered service. No annual shortfall inferred.,J076|J082
+STC,Capital expenditures,108,million CAD,CAD,"Quarter ended June 30, 2026",2026-06-30,BC,"Three months only, before contributions, including backfill. Incomparable with cumulative broad project cost.",J085|J086

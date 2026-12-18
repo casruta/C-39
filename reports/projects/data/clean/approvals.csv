@@ -1,0 +1,68 @@
+id,project_id,project,date,stage,decision_maker,decision,sources,classification
+P01,OST,Ostrander Point,2012-12-20,Approval,Ontario Ministry of the Environment,Authorized nine wind turbines with a combined capacity of 22.5 megawatts.,C308,Documented
+P02,OST,Ostrander Point,2015-04-20,Court ruling,Court of Appeal for Ontario,Restored the finding of serious and irreversible harm to Blanding’s turtles. Sent the choice of remedy back to the tribunal.,C332|C334|C335,Documented
+P03,OST,Ostrander Point,2016-06-06,Revocation,Ontario Environmental Review Tribunal,Revoked the wind farm approval after finding the proposed safeguards inadequate.,C343|C344|C345|C365,Documented
+P04,CLY,Clyde River,2014-06-26,Authorization,National Energy Board,"Authorized offshore seismic surveys covering about 16,173 km of survey lines.",A245,Documented
+P05,CLY,Clyde River,2015-08-17,Court ruling,Federal Court of Appeal,Dismissed the challenge to the survey authorization.,A206,Documented
+P06,CLY,Clyde River,2017-07-26,Revocation,Supreme Court of Canada,Allowed the appeal and cancelled the survey authorization because Canada had consulted Inuit inadequately.,A212|A213|A214|A215,Documented
+P07,NG,Northern Gateway,2014-06-17,Approval,Federal Cabinet,Directed the National Energy Board to issue certificates for the two pipelines.,A017,Documented
+P08,NG,Northern Gateway,2016-01-13,Provincial review,Supreme Court of British Columbia,Required the province to exercise its own certificate powers and consult Gitga’at.,A093|A094|A095,Documented
+P09,NG,Northern Gateway,2016-06-23,Court ruling,Federal Court of Appeal,Set aside the federal approval and both certificates because consultation was inadequate. Cabinet could decide again.,A036|A037|A039|A041|A077,Documented
+P10,NG,Northern Gateway,2016-11-25,Direction to refuse,Federal Cabinet,"Directed dismissal of the application, citing wildlife and tanker risks.",A080|A081,Documented
+P11,NG,Northern Gateway,2016-12-06,Dismissal,National Energy Board,Confirmed dismissal of the application and ended further work on the project.,A083|A084,Documented
+P12,AJX,Ajax,2017-12-13,Provincial refusal,British Columbia ministers,Refused the environmental assessment certificate after weighing cultural harm at Pípsell and other risks near Kamloops.,B305|B306|B307|B511|B512,Documented
+P13,AJX,Ajax,2018-06-27,Federal refusal,Government of Canada,Announced that the likely significant adverse effects of the mine were unjustified.,B520,Documented
+P14,MOR,Morrison,2012-09,Initial refusal,British Columbia ministers,Refused an environmental assessment certificate for the copper and gold mine.,B438,Documented
+P15,MOR,Morrison,2013-12-09,Court ruling,Supreme Court of British Columbia,Set aside the refusal on procedural fairness grounds after a challenge from Pacific Booker Minerals.,B438,Documented
+P16,MOR,Morrison,2021-12-02,Reconsideration,British Columbia ministers,Rescinded the order requiring further assessment. A decision on the certificate still remained.,B707|B718|B719,Documented
+P17,MOR,Morrison,2022-02-07,Renewed refusal,British Columbia ministers,"Again refused the certificate, citing risks to fish and water quality.",B720|B726|B727|B728|B729,Documented
+P18,GRM,Grassy Mountain,2021-06-17,Provincial refusal,Joint review panel acting as the Alberta Energy Regulator,"Denied the mine applications, citing water quality and westslope cutthroat trout.",B027|B028|B029,Documented
+P19,GRM,Grassy Mountain,2021-08-06,Federal decision,Government of Canada,Found that significant adverse environmental effects were unjustified. The federal decision later faced judicial review.,B041|B046,Documented
+P20,GRM,Grassy Mountain,2024-02-12,Court ruling,Federal Court,Granted the Piikani and Stoney Nakoda Nations’ applications for review and dismissed Benga’s application. The order did not authorize mining.,B046|B049|B050|B055|B028,Documented
+P21,GRM,Grassy Mountain,2025-05-15,Exploration approval,Alberta Energy Regulator,"Allowed exploration, drilling and temporary water diversion subject to conditions. Mining still required separate approval.",B056|B057,Documented
+P22,KIG,Kiggavik,2015-05-08,Recommendation,Nunavut Impact Review Board,Recommended against proceeding because an uncertain start date compounded doubts about project effects.,B539|B373|B374,Documented
+P23,KIG,Kiggavik,2016-07-14,Federal decision,Federal ministers,Accepted the recommendation against proceeding at that time. A new proposal with a clearer schedule remained possible.,B572|B573|B577|B578,Documented
+P24,MR2,Mary River Phase 2,2019-11-06,Hearing postponed,Nunavut Impact Review Board,Adjourned the hearing following a motion from Nunavut Tunngavik Incorporated.,B466|B467|B172,Documented
+P25,MR2,Mary River Phase 2,2022-05-13,Recommendation,Nunavut Impact Review Board,"Recommended against the proposed expansion over risks to harvesting, culture and food security.",B162|B163|B164,Documented
+P26,MR2,Mary River Phase 2,2022-11-16,Federal refusal,Federal ministers,Declined the northern expansion and retained the existing certificate. Mining continued.,B187|B190|B621,Documented
+P27,SAG,Énergie Saguenay,2021-07-21,Provincial refusal,Quebec cabinet,Refused the liquefied natural gas terminal under decree 1071-2021.,C024|C025,Documented
+P28,SAG,Énergie Saguenay,2022-02-07,Federal refusal,Government of Canada,"Announced rejection over significant adverse effects, including risks to marine mammals.",C029|C031,Documented
+P29,KIN,Kincardine repository,2020-01-31,Community vote,Saugeen Ojibway Nation members,"Voted against the proposed repository by 1,058 votes to 170.",C223|C224|C226,Documented
+P30,KIN,Kincardine repository,2020-02-20,Withdrawal notice,Ontario Power Generation,Notified Kincardine it would terminate the hosting agreement effective 30 March 2020.,C228|C229,Documented
+P31,KIN,Kincardine repository,2020-06,Assessment closed,Federal environment minister,Accepted Ontario Power Generation’s request to end the environmental assessment.,C231|C232,Documented
+P32,EAS,Energy East,2016-05-17,Consolidated application,Energy East Pipeline Ltd.,Refiled the Energy East application in a consolidated version.,D292,Documented
+P33,EAS,Energy East,2016-09-09,Panel withdrawal,National Energy Board hearing panel,All three members stepped aside following objections about possible bias. The hearing stopped.,D241|D244|D245|D247,Documented
+P34,EAS,Energy East,2017-01-27,Review restarted,National Energy Board replacement panel,Set aside earlier decisions and restarted review. The applications stayed open.,D247|D250|D292|D293,Documented
+P35,EAS,Energy East,2017-10-05,Withdrawal,Energy East Pipeline Ltd. and TransCanada PipeLines Limited,"Withdrew the applications, citing uncertainty about the review’s scope, timing and cost.",D267|D268|D270,Documented
+P36,KXL,Keystone XL,2017-03-23,Border permit,US president,Issued a presidential permit for cross-border facilities.,D114,Documented
+P37,KXL,Keystone XL,2018-11-08,Injunction,US District Court for the District of Montana,Halted work pending additional environmental review.,D121|D122|D123,Documented
+P38,KXL,Keystone XL,2019-03-29,Replacement permit,US president,Issued a new presidential permit replacing the 2017 permit.,D114,Documented
+P39,KXL,Keystone XL,2019-06-06,Injunction lifted,US Court of Appeals for the Ninth Circuit,Dissolved the earlier injunction after the permit changed.,D127,Documented
+P40,KXL,Keystone XL,2020-04-15,Permit challenge,US District Court for the District of Montana,Set aside Nationwide Permit 12 for water crossings pending consultation. The court later narrowed the order.,D132|D133|D134,Documented
+P41,KXL,Keystone XL,2020-12,Construction,TC Energy,Crews had installed about 150 km of pipe in Canada by year-end.,D158,Documented
+P42,KXL,Keystone XL,2021-01-20,Permit revoked,US president Joe Biden,Revoked the border permit. TC Energy suspended construction that month.,D153|D156,Documented
+P43,KXL,Keystone XL,2021-06-09,Termination,TC Energy,"Announced the end of the project after consulting its partner, the Government of Alberta.",D157,Documented
+P44,FRO,Frontier,2019-10-30,Provincial authorization,Alberta cabinet,Authorized the provincial regulator to grant approval subject to conditions. Federal review continued.,D503|D504|D505|D506|D512,Documented
+P45,FRO,Frontier,2020-02-23,Withdrawal,Teck,"Withdrew before federal Cabinet decided, citing investor expectations and uncertainty over resource and climate policy.",D517|D519|D520|D521|D522,Documented
+P46,PNW,Pacific NorthWest LNG,2016-01,Consultation expanded,Canadian Environmental Assessment Agency,Included additional Indigenous communities upriver over concerns about migratory salmon.,D332|D333,Documented
+P47,PNW,Pacific NorthWest LNG,2016-09-27,Federal approval,Government of Canada,Approved the terminal subject to conditions.,D348|D349,Documented
+P48,PNW,Pacific NorthWest LNG,2017-07,Cancellation,PETRONAS and partners,"Decided against construction, citing prolonged low prices and industry changes.",D358|D359,Documented
+P49,TMX,Trans Mountain Expansion,2016-11-29,Federal approval,Federal Cabinet,Approved the Trans Mountain expansion and directed issuance of a certificate.,A175,Documented
+P50,TMX,Trans Mountain Expansion,2018-08-30,Court ruling,Federal Court of Appeal,Set approval aside over marine shipping and inadequate Indigenous consultation.,A142|A158|A159|A160|A161|A163,Documented
+P51,TMX,Trans Mountain Expansion,2018-10-05,Consultation resumed,Government of Canada,Resumed consultation while the Board reconsidered marine shipping.,A175,Documented
+P52,TMX,Trans Mountain Expansion,2019-06-18,Renewed approval,Federal Cabinet,Directed issuance of a new certificate following further consultation and review.,A175|A177,Documented
+P53,TMX,Trans Mountain Expansion,2019-06-21,New certificate,National Energy Board,Issued certificate OC-065 and related orders.,A180|A324,Documented
+P54,TMX,Trans Mountain Expansion,2020-02-04,Court ruling,Federal Court of Appeal,Dismissed the remaining challenges to the renewed approval.,A184|A185|A186,Documented
+P55,TMX,Trans Mountain Expansion,2021-07-19,Route change,Canada Energy Regulator,Announced approval of the western route near Coldwater.,A193|A194|A195|A196,Documented
+P56,TMX,Trans Mountain Expansion,2024-05-01,Commercial service,Trans Mountain,Opened the expanded system for commercial service.,A306|E001|E002,Documented
+P57,CGL,Coastal GasLink,2014-10-23,Provincial approval,British Columbia ministers,Issued the pipeline’s environmental assessment certificate.,D028,Documented
+P58,CGL,Coastal GasLink,2019-10-15,Certificate extension,British Columbia Environmental Assessment Office,Extended the deadline to make a substantial start by five years.,D028|D029,Documented
+P59,CGL,Coastal GasLink,2021-04-20,Court ruling,Supreme Court of British Columbia,Dismissed the challenge to the certificate extension.,D028|D030|D053,Documented
+P60,CGL,Coastal GasLink,2023-05-12,Local work restrictions,BC Energy Regulator,"Ordered construction to stop in two defined areas by 15 May, with exceptions for mitigation.",D036,Documented
+P61,CGL,Coastal GasLink,2023-06-22,Restrictions lifted,BC Energy Regulator,Ended the local order after the company met its requirements.,D038,Documented
+P62,CGL,Coastal GasLink,2023-11-06,Construction,Coastal GasLink,Reached mechanical completion.,D041,Documented
+P63,CGL,Coastal GasLink,2024-10-01,Toll date,Coastal GasLink,The commercial agreement made toll collection effective from this date.,D042,Documented
+P64,CGL,Coastal GasLink,2024-11-19,Commercial service,Coastal GasLink,Announced entry into commercial service with tolls retroactive to 1 October.,D042,Documented
+P65,NPU,Northern Pulp,2019-12-17,Further assessment,Nova Scotia environment minister,Required a full environmental assessment report for the replacement wastewater facility.,C120|C121|C122,Documented
+P66,NPU,Northern Pulp,2020-01-12,Production stopped,Northern Pulp,Stopped producing kraft pulp before the legal deadline for ending treatment at Boat Harbour.,C102|C123|C125,Documented
+P67,NPU,Northern Pulp,2021-05-05,Withdrawal,Northern Pulp,Withdrew the separate wastewater treatment proposal from assessment.,C133,Documented

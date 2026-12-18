@@ -1,0 +1,5 @@
+initial_file,order,date,role,locator,beneficiary,signed_cad,source
+27885,28366-D01-2023,2023-12-15,interim,¶17(1),local_group,149395.96,https://prd-api-efiling20.auc.ab.ca/Anonymous/DownloadPublicDocumentAsync/799010
+27885,28366-D01-2023,2023-12-15,interim,¶17(2),Indigenous,55151.35,https://prd-api-efiling20.auc.ab.ca/Anonymous/DownloadPublicDocumentAsync/799010
+27885,28366-D02-2024,2024-04-24,initial_balance,¶46(1),local_group,49471.41,https://prd-api-efiling20.auc.ab.ca/Anonymous/DownloadPublicDocumentAsync/805551
+27885,28366-D02-2024,2024-04-24,initial_balance,¶46(2),Indigenous,31290.04,https://prd-api-efiling20.auc.ab.ca/Anonymous/DownloadPublicDocumentAsync/805551

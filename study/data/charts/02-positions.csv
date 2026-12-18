@@ -1,0 +1,4 @@
+frame,window,actor_class,files,records,opposition_files,objection_files,support_files,conditional_support_files,mixed_files,neutral_files,unknown_files,adverse_files,favourable_files,both_files,adverse_ids,opposition_ids,favourable_ids
+original leads,in period,Indigenous,17,126,10,13,6,5,5,3,3,15,8,8,AJX|CGL|CLY|EAS|FRO|GRM|KIN|KXL|MOR|MR2|NG|NPU|PNW|SAG|TMX,AJX|CGL|EAS|FRO|KIN|KXL|MOR|MR2|PNW|SAG,CGL|FRO|GRM|KXL|MR2|NG|PNW|TMX
+original leads,in period,environmental,17,51,12,10,0,0,0,1,0,15,0,0,AJX|CGL|EAS|FRO|GRM|KIG|KIN|KXL|MR2|NG|NPU|OST|PNW|SAG|TMX,CGL|EAS|FRO|GRM|KIN|KXL|MR2|NG|NPU|OST|PNW|SAG,
+original leads,in period,labour,17,33,3,1,7,1,0,2,3,4,7,2,CGL|EAS|SAG|TMX,CGL|SAG|TMX,EAS|FRO|GRM|KXL|MR2|NPU|SAG

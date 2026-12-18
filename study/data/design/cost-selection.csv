@@ -1,0 +1,15 @@
+project_id,source_key,other_endpoint,tier,basis_year,basis_note
+TMX,A102,,inception,2011,October 2011 open season. Year of announcement proxies price year.
+CGL,D001,,inception,2012,June 2012 pipeline announcement. Year of announcement proxies price year.
+NG,A007,,subsequent,2005,First verified combined proposal. Earlier lines had separate budgets.
+EAS,D206,,subsequent,2013,Canadian proposal after the initial description. Excludes transfer value.
+SAG,C001,,subsequent,2015,Terminal only after public launch. Separate pipeline excluded.
+PNW,D302,D303,subsequent,2013,Two-train range from the first phase description. Separate pipeline excluded.
+TRV,F037,,subsequent,2021,Construction forecast used as a distinct later sensitivity. No original budget assumed.
+ACE,L029,,subsequent,2026,2026 investment announcement confirmed in second-quarter MD&A. No full-year deflator.
+GEN,F078,,subsequent,2015,Commercial design after permitting. Annual information form supplies CAD convention.
+MR2,B201,,component,2018,Canadian spending on northern capital only. Purchase location may include imports. Unresolved price year.
+KXL,D102,,contextual,2010,Later Canadian segment cost with domestic currency inferred.
+FRO,D442,,contextual,2010,2011 filing estimate as reported in a 2015 table. 2010 dollars. Domestic currency inferred.
+MOR,B384,,contextual,2004,Earlier study includes Hearne Hill. Canadian cost differs in scope from later mine design.
+KIN,C206,,contextual,2015,Panel quotes expected cost. Currency inferred and construction share unresolved.

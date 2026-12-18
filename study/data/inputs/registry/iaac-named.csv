@@ -1,0 +1,14 @@
+project_id,assessment,inventory_title,label,start,updated,url,context
+KIN,17520,Deep Geologic Repository Project for Low and Intermediate Level Radioactive Waste,Terminated,2007-06-29,2021-09-15,https://www.iaac-aeic.gc.ca/050/evaluations/proj/17520?culture=en-CA,OPG low and intermediate level waste. Exclude NWMO used fuel file 88774
+NG,21799,Enbridge Northern Gateway Project,Completed,2006-09-29,2025-09-19,https://www.iaac-aeic.gc.ca/050/evaluations/proj/21799?culture=en-CA,Gateway pipeline. Confirmed sponsor and interprovincial scope
+MOR,48445,Morrison Copper-Gold Project,Terminated,2010-07-19,2019-08-28,https://www.iaac-aeic.gc.ca/050/evaluations/proj/48445?culture=en-CA,Pacific Booker proposal
+AJX,62225,Ajax Mine Project,Completed,2012-01-10,2018-06-27,https://www.iaac-aeic.gc.ca/050/evaluations/proj/62225?culture=en-CA,KGHM Ajax in British Columbia
+FRO,65505,Frontier Oil Sands Mine Project,Terminated,2012-01-19,2020-02-25,https://www.iaac-aeic.gc.ca/050/evaluations/proj/65505?culture=en-CA,Teck oil sands proposal
+CGL,80020,Coastal GasLink Pipeline Project,Terminated,2012-11-13,2015-08-19,https://www.iaac-aeic.gc.ca/050/evaluations/proj/80020?culture=en-CA,Federal entry closed before study. Project followed independently
+PNW,80032,Pacific NorthWest LNG Project,Completed,2013-02-19,2023-01-11,https://www.iaac-aeic.gc.ca/050/evaluations/proj/80032?culture=en-CA,Facility and marine terminal in British Columbia
+TMX,80061,Trans Mountain Expansion Project,Completed,2013-12-20,2019-06-24,https://www.iaac-aeic.gc.ca/050/evaluations/proj/80061?culture=en-CA,Expansion including reconsideration
+EAS,80073,Energy East Project,Terminated,2014-06-24,2017-10-10,https://www.iaac-aeic.gc.ca/050/evaluations/proj/80073?culture=en-CA,Energy East multijurisdictional pipeline
+GRM,80101,Grassy Mountain Coal Project,Terminated,2015-03-30,2025-12-19,https://www.iaac-aeic.gc.ca/050/evaluations/proj/80101?culture=en-CA,Benga coal proposal
+SAG,80115,Énergie Saguenay Project,Completed,2015-12-03,2022-02-07,https://www.iaac-aeic.gc.ca/050/evaluations/proj/80115?culture=en-CA,GNL Québec at Saguenay
+NPU,80339,Northern Pulp Effluent Treatment Facility Project,Completed,2019-12-16,2025-06-13,https://www.iaac-aeic.gc.ca/050/evaluations/proj/80339?culture=en-CA,Effluent treatment proposal. Separate from later transformation
+NPU,83479,Northern Pulp Project,Completed,2022-03-23,2022-06-10,https://www.iaac-aeic.gc.ca/050/evaluations/proj/83479?culture=en-CA,Mill transformation proposal. Separate from effluent treatment

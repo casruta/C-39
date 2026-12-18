@@ -1,0 +1,42 @@
+project_id,key,period,value,unit,formula,interpretation,sources
+TMX,nameplate_change,2024-05-01,590000,bbl/day,nameplate_new - nameplate_old,Nominal capacity change at launch. Daily mix matters.,E001|E002|E003|E018|E020
+TMX,flow_2025_vs_2023_burnaby,Calendar 2025 less 2023,18043.55,bbl/day,Burnaby daily rate 2025 - 2023,Observed change in mean flow. All products. No causal adjustment.,E100|E101|E102|E103
+TMX,flow_2025_vs_2023_sumas,Calendar 2025 less 2023,-22926.07,bbl/day,Sumas daily rate 2025 - 2023,Observed change in mean flow. All products. No causal adjustment.,E100|E101|E102|E103
+TMX,flow_2025_vs_2023_westridge,Calendar 2025 less 2023,418237.13,bbl/day,Westridge daily rate 2025 - 2023,Observed change in mean flow. All products. No causal adjustment.,E100|E101|E102|E103
+TMX,flow_2025_vs_2023_all,Calendar 2025 less 2023,413354.62,bbl/day,All delivery points daily rate 2025 - 2023,Observed change in mean flow. All products. No causal adjustment.,E100|E101|E102|E103
+TMX,barrels_change,Calendar 2025 less 2023,150874435,bbl,flow_2025_vs_2023_all × 365 using unrounded means,Both calendar years have 365 days. No production inference.,E100|E101|E102|E103
+TMX,flow_post12_vs_pre12_all,12 months from May 2024 less prior 12 months,352083.43,bbl/day,All delivery points daily rate post12 - pre12,Observed change in mean flow. All products. No causal adjustment.,E100|E101|E102|E103
+TMX,flow_9m2026_vs_9m2025_all,January to September 2026 less 2025,59974.99,bbl/day,All delivery points daily rate 9m2026 - 9m2025,Observed change in mean flow. All products. No causal adjustment.,E100|E101|E102|E103
+TMX,flow_2025_vs_archive2023_all,Calendar 2025 less archived 2023,415236.54,bbl/day,All delivery points daily rate 2025 - archive2023,Observed change in mean flow. All products. No causal adjustment.,E100|E101|E102|E103|E104
+TMX,archive_gap,2023,1881.92,bbl/day,2023 all delivery points - archive2023 all delivery points,Publication sensitivity. The two vintages are never spliced.,E100|E101|E102|E103|E104
+TMX,court_to_certificate,2018-08-30 to 2019-06-21,295,days,certificate date - court date,Elapsed calendar time only. Intervals overlap and cannot be summed.,E031|E034
+TMX,court_to_restart,2018-08-30 to 2019-08-22,357,days,restart date - court date,Elapsed calendar time only. Intervals overlap and cannot be summed.,E031|E035
+TMX,clearance_to_service,2024-04-30 to 2024-05-01,1,days,service date - clearance date,Elapsed calendar time only. Intervals overlap and cannot be summed.,E018|E042
+TMX,pbo22_levels,Published 2022-06-22,-1100,million CAD,pbo22_late - pbo22_ref,Reported change is -1200. The two displayed levels imply a different change.,E048|E049|E137
+TMX,firm2025_change,Calendar 2025 less 2024,1070,million CAD,firm2025 - firm2024,Reported nominal change on the same accounting basis. Includes both pipeline systems for fee and total.,E010|E012|E097
+TMX,fee2025_change,Calendar 2025 less 2024,-3,million CAD,fee2025 - fee2024,Reported nominal change on the same accounting basis. Includes both pipeline systems for fee and total.,E013|E017|E097
+TMX,adj2025_change,Calendar 2025 less 2024,53,million CAD,adj2025 - adj2024,Reported nominal change on the same accounting basis. Includes both pipeline systems for fee and total.,E014|E016
+TMX,transport2025_change,Calendar 2025 less 2024,1120,million CAD,transport2025 - transport2024,Reported nominal change on the same accounting basis. Includes both pipeline systems for fee and total.,E014|E017|E096
+TMX,firm9m2026_change,January to September 2026 less 2025,-9,million CAD,firm9m2026 - firm9m2025,Reported nominal change on the same accounting basis. Includes both pipeline systems for fee and total.,E017|E092
+TMX,fee9m2026_change,January to September 2026 less 2025,213,million CAD,fee9m2026 - fee9m2025,Reported nominal change on the same accounting basis. Includes both pipeline systems for fee and total.,E017|E092
+TMX,adj9m2026_change,January to September 2026 less 2025,-47,million CAD,adj9m2026 - adj9m2025,Reported nominal change on the same accounting basis. Includes both pipeline systems for fee and total.,E017|E091
+TMX,transport9m2026_change,January to September 2026 less 2025,157,million CAD,transport9m2026 - transport9m2025,Reported nominal change on the same accounting basis. Includes both pipeline systems for fee and total.,E017|E091
+TMX,canadian_service_min,2025,2620,million CAD,firm2025 + adj2025,"Combined Canadian lines only, conditional on non-negative fee revenue for each country. No expansion attribution.",E010|E012|E013|E014|E016|E017|E096|E097
+TMX,canadian_service_max,2025,2938,million CAD,firm2025 + adj2025 + fee2025,"Combined Canadian lines only, conditional on non-negative fee revenue for each country. No expansion attribution.",E010|E012|E013|E014|E016|E017|E096|E097
+TMX,firm2025_published_residual,2025-05-01,0.0000,CAD/m³,firmratetotal25 - firmratefixed25 - firmratevariable25,Preserve the printed total to its published precision.,E106|E108|E109
+TMX,firm2025_rate,2025-05-01,12.7052,CAD/bbl,firmratetotal25 / unit_conversion,"Edmonton to Westridge tank-metered heavy service, excluding extra charges. No extrapolation.",E103|E106|E108|E109
+TMX,spot2025_published_residual,2025-05-01,0.0000,CAD/m³,spotratetotal25 - spotratefixed25 - spotratevariable25,Preserve the printed total to its published precision.,E106|E107|E109
+TMX,spot2025_rate,2025-05-01,13.8799,CAD/bbl,spotratetotal25 / unit_conversion,"Edmonton to Westridge tank-metered heavy service, excluding extra charges. No extrapolation.",E103|E106|E107|E109
+TMX,firm2026_published_residual,2026-05-01,0.0000,CAD/m³,firmratetotal - firmratefixed - firmratevariable,Preserve the printed total to its published precision.,E024|E026|E027
+TMX,firm2026_rate,2026-05-01,12.8554,CAD/bbl,firmratetotal / unit_conversion,"Edmonton to Westridge tank-metered heavy service, excluding extra charges. No extrapolation.",E024|E026|E027|E103
+TMX,spot2026_published_residual,2026-05-01,0.0001,CAD/m³,spotratetotal - spotratefixed - spotratevariable,Preserve the printed total to its published precision.,E024|E025|E027
+TMX,spot2026_rate,2026-05-01,14.0594,CAD/bbl,spotratetotal / unit_conversion,"Edmonton to Westridge tank-metered heavy service, excluding extra charges. No extrapolation.",E024|E025|E027|E103
+KXL,original_toll_check,Hypothetical 2013 at original filing terms,866.875,million USD,early_volume × early_toll × 365 / 1000000,Reproduction of PGI 2013 conditional toll expense. No 2020 or Canada-only interpretation.,E139|E141|E149|E154|E155
+KXL,investment_cad,2020-03-31,11.3496,billion CAD,investment × FXUSDCAD on announcement day,Nominal currency translation of North American scope. No domestic allocation.,E084|E117
+KXL,contracted,2020-03-31,690000,bbl/day,new + shift,"Cross-border service, proposed. Includes existing commitments to be shifted.",E062|E063
+KXL,capacity_remainder,2020-03-31,140000,bbl/day,capacity - new - shift,Proposed technical capacity less announced contract volumes. No assumed use.,E061|E062|E063
+KXL,announced_share,2020-03-31,83.1,percent,100 × (new + shift) / capacity,"Share of proposed capacity, conditional on service.",E061|E062|E063
+KXL,new_annual_equivalent,365-day illustration at 2020 terms,209875000,bbl,new × 365,Scale of contracted service only. No forecast of realized throughput.,E062
+KXL,shift_annual_equivalent,365-day illustration at 2020 terms,41975000,bbl,shift × 365,Scale of contracted service only. No forecast of realized throughput.,E063
+KXL,apmc_liquidations,Through 2026-03-31,119329,thousand CAD,liq2022 + liq2023 + liq2024 + liq2025 + liq2026,Cumulative nominal receipts. Original contract buyback excluded.,E073|E074|E075|E076
+KXL,apmc_selected_net,2020-01-01 to 2026-03-31,-1320016,thousand CAD,invest + buyback + guarantee + liq2022 + liq2023 + liq2024 + liq2025 + liq2026,"Signed APMC investing cash. Excludes financing, non-cash allowances and any settlements outside the period.",E067|E068|E070|E072|E073|E074|E075|E078|E088|E090|E158

@@ -1,0 +1,100 @@
+project_id,date,axis,event,sources
+SAG,2014-06-19,commercial,The sponsor later dated the two-day public announcement to 19 and 20 June 2014.,C001
+SAG,2014-10-27,regulatory,GNL Québec applied for an export licence. Its project description anticipated first exports in September 2020.,C047|C050|C051
+SAG,2015-08-27,regulatory,The National Energy Board approved the export licence subject to Governor in Council approval. It found the residents’ concerns outside its surplus test.,C048|C049|C050
+SAG,2015-11,design,The filed project description proposed the terminal and a first liquefaction train in service at the end of 2021. A third party would build the pipeline.,C002|C003|C004|C039
+SAG,2016-05-20,regulatory,The Governor in Council approved issuance of the export licence in P.C. 2016-393.,C051
+SAG,2016-05-26,regulatory,The Board issued GL-317. Its 25-year term ran from first export. A ten-year limit from cabinet approval applied unless exports began or the Board directed otherwise.,C051|C052|C053
+SAG,2020-03-13,regulatory,The province cancelled the original March BAPE hearing mandate because of COVID-19.,C005
+SAG,2020-09-02,regulatory,Québec extended the Minister’s recommendation deadline to 21 months under decree 920-2020.,C006
+SAG,2020-09-14,regulatory,The BAPE public hearing mandate began.,C023
+SAG,2021-03-10,regulatory,BAPE submitted its inquiry report. It questioned both net global emissions savings and the ability to secure long-term sales.,C013|C014|C023|C038
+SAG,2021-06-30,regulatory,Québec’s assessment could not establish environmental acceptability. Its updated first-unit forecast pointed to 2026.,C020|C022|C024
+SAG,2021-07-21,regulatory,"Québec refused authorization by decree 1071-2021, published on 11 August.",C024|C025|C026
+SAG,2021-11,commercial,The federal report recorded that the proponent still intended to continue the federal assessment.,C026
+SAG,2022-02-07,regulatory,Canada announced the Governor in Council’s finding that effects were unjustified and the Minister’s decision statement. Required federal authorizations could not issue.,C029|C030|C031
+SAG,2024-07-15,judicial,Canada argued that Symbio had raised at most USD 125 million across four rounds and questioned its ability to fund the linked projects.,C042
+SAG,2025-04-18,judicial,In investment arbitration the claimant acknowledged a potential investor’s withdrawal and argued that financing remained possible.,C032
+SAG,2025-07-21,judicial,Canada disputed project readiness and dated a suspension of engineering work to March 2020.,C033
+SAG,2026-03-24,judicial,The parties disputed financing prospects and proof of expenses. The claimant reported producing a sample of invoices for 2020–22. Canada questioned the evidence and Canadian share.,C034|C035|C044|C045|C046|C054
+SAG,2026-08-07,judicial,ICSID recorded both parties’ submissions on costs in the pending investment arbitration.,C036
+NPU,2014,policy,"After a pipeline leak, Pictou Landing First Nation blocked access. In resolving the dispute the Province agreed to introduce a statutory deadline for ending use of Boat Harbour.",C101|C104|C105
+NPU,2015-05-11,policy,The Boat Harbour Act received assent. Section 3 required use of that facility for mill effluent to end by 31 January 2020 or earlier cessation.,C102|C103|C107
+NPU,2018-10,commercial,Management later swore it had warned Nova Scotia that the replacement plant would miss the statutory deadline and had begun extension discussions. It expected an extension if it obtained environmental approval.,C176|C177|C178|C191|C192
+NPU,2019-01,design,"The replacement treatment filing assumed mid-March 2019 approval and identified October to December 2020 commissioning, after the statutory limit.",C108|C109|C110|C169
+NPU,2019-02-07,regulatory,Northern Pulp registered the stand-alone replacement treatment plant and pipeline.,C158|C173
+NPU,2019-03-29,regulatory,The Minister required a focus report on the treatment proposal.,C112
+NPU,2019-10-02,regulatory,Northern Pulp submitted its focus report.,C113
+NPU,2019-12-17,regulatory,The Minister required a fuller environmental assessment report under s. 18(b). This left approval unresolved.,C120|C121|C122|C170
+NPU,2019-12-20,policy,The Premier announced that the statutory deadline would stand. The court later confirmed that Nova Scotia declined an extension.,C123|C124
+NPU,2019-12-31,commercial,"The company’s non-consolidated annual statement showed positive operating income before other items, outweighed by net finance expenses.",C193|C194
+NPU,2020-01-12,commercial,Kraft pulp production stopped at Abercrombie.,C125|C129
+NPU,2020-01-23,judicial,Unifor reported joining the company and other applicants in seeking review of the December assessment decision.,C130
+NPU,2020-01-29,regulatory,Order MO-55774 required an orderly shutdown. The monitor reported that the order allowed limited wastewater discharge through 30 April.,C126|C167
+NPU,2020-01-31,policy,The statutory deadline for ending ordinary mill effluent treatment at Boat Harbour arrived after production had stopped.,C102|C103|C125|C126
+NPU,2020-02,commercial,The mill entered cold idle. The decision to close permanently came later.,C155|C171
+NPU,2020-04-30,commercial,"By the end of April management reported about CAD 11.1 million of replacement treatment spending, with CAD 6.1 million of provincial contributions under two agreements.",C179|C180
+NPU,2020-04-30,commercial,The unaudited statement showed much lower net revenue and a loss for January to April 2020 versus a profit in the same months of 2019. Dashboard sales included inventory from before shutdown.,C129|C195|C196|C197|C198|C199
+NPU,2020-06-02,commercial,The monitor reported approximately CAD 1.65 million paid to terminated hourly workers under collective agreements.,C183|C184
+NPU,2020-06-19,judicial,The Supreme Court of British Columbia granted the initial creditor protection order. The federal insolvency register and monitor agree on this date.,C131|C132|C166
+NPU,2020-07-23,commercial,The monitor corrected the company’s hourly severance and salaried continuation data after verifying schedules. Outstanding obligations differed from amounts already paid.,C181|C182|C184|C185
+NPU,2020-12-08,commercial,The monitor reported that five employees had chosen the provision paying half of remaining salary continuation upon finding other employment.,C186|C187
+NPU,2021-05-05,regulatory,The company withdrew the stand-alone replacement treatment project from provincial assessment.,C133
+NPU,2021-07-15,design,A proposed mill transformation paired mill changes with new effluent treatment. Nova Scotia required a Class II assessment.,C134|C135|C172
+NPU,2021-12-07,regulatory,The proponent registered the mill transformation. Its spending plan depended on engineering and a final investment decision.,C136|C137
+NPU,2022-03-14,regulatory,Nova Scotia released the final terms of reference for the mill transformation.,C162
+NPU,2022-04-22,judicial,The proponent sought judicial review of those terms. The later settlement covered withdrawal or dismissal of this application.,C146
+NPU,2022-05-09,judicial,The British Columbia court issued reasons for granting mandatory mediation over Nova Scotia’s objection.,C139
+NPU,2023-12-08,commercial,The monitor reported cash outflows for environmental assessment and positive woodland cash flow from the start of creditor protection through November 2023. These figures span multiple project stages.,C188|C189|C190
+NPU,2024-03-08,regulatory,At the proponent’s request the Minister extended the transformation report deadline to March 2025.,C138
+NPU,2024-05-23,commercial,Paper Excellence announced it would not transform and reopen the Abercrombie mill. A conditional settlement outlined study of a separate Queens County mill.,C140|C141|C142|C174
+NPU,2024-05-31,judicial,The court approved the settlement. The agreement required a projected return above a financing threshold set at no less than 14%.,C143|C144|C145
+NPU,2025-03-10,design,The company described a larger Liverpool bioproducts hub requiring more than CAD 2.5 billion.,C147
+NPU,2025-07-14,commercial,Nova Scotia reported the company could not secure funding for the new mill. The commissioned assessment found both concepts fell short of the return threshold.,C148|C149|C150|C151
+NPU,2025-12-12,commercial,Unifor reported that an auction buyer had been found for the woodlands and expected the pension shortfall to be covered.,C152
+NPU,2026-04-28,judicial,The court extended the stay in the creditor proceedings through 30 April 2027.,C153
+NPU,2026-08-27,regulatory,The Minister issued order MO-60030 setting conditions for demolition at Abercrombie. Issuance does not establish completion.,C154|C160
+NPU,2026-08-27,commercial,Nova Scotia reported that a purchaser kept the woodlands operation working and that sale proceeds covered the pension deficit.,C156|C157
+KIN,2004-08,design,"After Kincardine council endorsed a deep rock vault in April, OPG decided to proceed with a deep geologic repository.",C202|C203
+KIN,2004-10-13,commercial,Kincardine and OPG signed a hosting agreement with inflation-indexed payments and a construction licence condition for one lump sum.,C204|C219
+KIN,2005-12-02,regulatory,OPG submitted its proposal to the Canadian Nuclear Safety Commission.,C203|C251|C259
+KIN,2013-08,commercial,The Saugeen Ojibway Nation told the panel of an OPG letter assuring it the proposal would not go ahead without its consent. OPG later described this as a commitment independent of licensing.,C208|C209
+KIN,2015-05-06,regulatory,The joint panel found significant adverse environmental effects unlikely with mitigation. Federal authorization remained outstanding.,C213|C214
+KIN,2016-02,regulatory,"The federal minister sought information on alternate locations, cumulative effects and mitigation.",C214
+KIN,2017-01-18,regulatory,The federal agency invited comment on OPG’s additional information.,C215
+KIN,2017-08,regulatory,"The minister sought updated analysis of effects on Saugeen Ojibway Nation heritage and connections to the land, accounting for its community process.",C217|C257
+KIN,2018-02-14,commercial,A hosting amendment released half the trust money and resumed payments at half the original formula pending a decision.,C220|C221
+KIN,2019,commercial,Community engagement sessions preceded a vote on support for the site.,C218
+KIN,2020-01-31,commercial,Members voted against the proposed permanent solution in the Nation’s territory. OPG later confirmed this led to cancellation at the site.,C223|C226|C227|C233
+KIN,2020-02-20,commercial,OPG notified Kincardine that it would terminate the host agreement.,C228|C229
+KIN,2020-03-30,commercial,The announced termination of the municipal hosting agreement took effect. Remaining trust money was to return to OPG.,C229|C230
+KIN,2020-04-30,commercial,"OPG made the final CAD 429,310 host payment to Kincardine.",C230
+KIN,2020-06,regulatory,The federal minister accepted OPG’s request to terminate the assessment. The agency inventory records a terminated project.,C231|C232
+KIN,2020-12-31,commercial,"OPG retained its original disposal cost assumptions while considering alternatives, with no adjustment to its asset retirement obligation from the vote.",C233|C234
+KIN,2021-12-31,commercial,"Under the new reference plan, interim storage estimates rose and the new long-term disposal assumption reduced liabilities. The combined nuclear estimate changed across several programs.",C235|C236|C237|C239|C240|C241|C242|C243|C244
+KIN,2023,policy,Canada accepted a strategy separating low-level disposal by owners from a central repository for intermediate and non-fuel high-level waste. OPG used this assumption in its 2025 accounts.,C247|C249
+KIN,2024-11-28,design,Separate used-fuel process. The Nation identified Wabigoon Lake Ojibway Nation and Ignace as NWMO’s selected hosts for used nuclear fuel.,C248|C255
+KIN,2026-03-10,commercial,Updated OPG evidence to the Ontario Energy Board described higher variable waste rates among several cost changes and the treatment of the 2021 adjustments in regulated accounts.,C239|C240|C245|C246
+KIN,2026-04-24,design,"For a separate second repository, the Nuclear Waste Management Organization reported consultations and expected site selection to start around 2028.",C249|C250
+OST,2011-05-16,regulatory,Gilead applied for renewable energy approval. The schedule estimated 1 October 2011 for construction and 15 January 2012 for operation.,C301|C302|C303|C305
+OST,2011-11-30,regulatory,The province posted the application for comment according to Gilead.,C305
+OST,2011-12,commercial,Gilead reported an offer of a 24 MW feed-in tariff contract. Subject to approval it expected construction as early as autumn 2012 and commissioning by spring 2013.,C304|C306
+OST,2012-02-23,regulatory,The province issued a separate endangered species permit with a monitoring requirement.,C307|C367
+OST,2012-12-20,regulatory,Ontario granted renewable energy approval 7681-8UAKR7 for nine turbines with 22.5 MW of nameplate capacity. The completion deadline depended on the disposition of litigation.,C308|C309|C310|C358|C371
+OST,2013-01-04,regulatory,Two groups filed separate appeals on environmental and human health grounds.,C312|C313|C314|C321
+OST,2013-07-03,regulatory,"The tribunal allowed the Field Naturalists’ appeal on Blanding’s turtle, dismissed the Alliance’s health case and revoked the approval. The other environmental grounds did not succeed.",C319|C320|C321|C322|C357|C363
+OST,2013-08-01,design,Ostrander sought a lease to control use of access roads on Crown land.,C375
+OST,2013-09-16,design,The ministry offered support for a road lease subject to conditions including an issued renewable energy approval.,C376
+OST,2013-11-15,design,The ministry accepted an impact monitoring plan that included road access restrictions.,C339|C355
+OST,2014-02-20,judicial,"The Divisional Court allowed the approval holder’s and Director’s appeal, restored the approval and dismissed both citizen groups’ appeals.",C322|C323|C324|C361
+OST,2014-03-10,commercial,Counsel for the developer announced an intent to start work. The scope and start dates remained disputed.,C325|C327|C380
+OST,2014-03-12,judicial,The Field Naturalists sought leave to appeal and then moved for a stay.,C326|C328
+OST,2014-03-25,judicial,The Court of Appeal stayed the reinstatement pending determination of the leave motions. It cited uncertainty about work before a seasonal construction restriction.,C327|C328|C380
+OST,2014-12-08,judicial,"The Court of Appeal heard the merits after granting leave. Nature Canada, the South Shore Conservancy and the Canadian Wind Energy Association intervened.",C329|C330|C372
+OST,2015-04-20,judicial,"The court restored the serious and irreversible harm finding, admitted the developer’s fresh evidence and returned remedy to the tribunal so parties could be heard. It awarded no appeal costs.",C332|C333|C334|C335|C356|C368
+OST,2015-09-02,regulatory,The tribunal began its remedy hearing. A ministry warning from 2011 surfaced in cross-examination during the 2015 proceedings.,C336|C369|C370
+OST,2016-01-25,regulatory,"The remedy hearing concluded in writing. The parties had proposed keeping, amending or revoking the approval.",C337|C338|C339|C340|C360
+OST,2016-06-06,regulatory,The tribunal again revoked approval. It found the mitigation insufficient and gave greater weight to avoiding harm to the local turtle population than to wind development at this site.,C343|C344|C345|C359|C364|C365|C379
+OST,2016-07-06,judicial,The Field Naturalists reported receiving no notice of further appeal by the end of the reported appeal period. Local reporting on 15 July also described the period as expired.,C346|C347
+OST,2023-06-16,policy,"Ontario established Monarch Point Conservation Reserve, which includes the former Ostrander Point block.",C348|C349|C350
+OST,2026-03-19,policy,Ontario published background for reserve management planning. This was a later land-use process.,C350|C351|C352

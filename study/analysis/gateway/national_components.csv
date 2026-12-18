@@ -1,0 +1,7 @@
+component,gdp,labour_income,federal_revenue,provincial_revenue,government_revenue,employment_person_years,source_id,pdf_page
+construction,6539,4009,1141,702,1843,47413,G047,58
+operations,27470,5603,2122,3489,5611,81428,G048,59
+higher price,114804,0,17221,22290,39511,0,G049,60
+reinvestment,53112,35306,9774,5253,15027,473263,G051,62
+production from reinvestment,109589,25030,14056,22271,36327,304964,G052,62
+total,311514,69948,44314,54005,98319,907067,G044,54

@@ -1,0 +1,58 @@
+Python 3.12.14
+Selection Counter({'lead': 17, 'draw': 4, 'additional': 4, 'companion': 1, 'reserve': 1})
+Outcomes Counter({'regulator stopped': 9, 'sponsor stopped': 5, 'operating': 2, 'facility closure': 1})
+Cost screen Counter({'indeterminate': 21, 'context': 4, 'eligible': 2})
+Positions Indigenous 126 15 8 8 10 ['CGL', 'FRO', 'GRM', 'KXL', 'MR2', 'NG', 'PNW', 'TMX'] ['CLY', 'GRM', 'KIG', 'NG', 'NPU', 'OST', 'TMX']
+Positions environmental 51 15 0 0 12 [] ['AJX', 'CLY', 'KIG', 'MOR', 'TMX']
+Positions labour 27 4 5 1 3 ['EAS', 'FRO', 'KXL', 'MR2', 'NPU'] ['AJX', 'CLY', 'EAS', 'FRO', 'GRM', 'KIG', 'KIN', 'KXL', 'MOR', 'MR2', 'NG', 'NPU', 'OST', 'PNW']
+Positions all 204 17 10 10 15 ['CGL', 'EAS', 'FRO', 'GRM', 'KXL', 'MR2', 'NG', 'NPU', 'PNW', 'TMX'] ['CLY', 'KIG']
+Support packet Counter({'Indigenous': 24, 'labour': 17}) Counter({'project': 22, 'adjacent': 11, 'procedure': 5, 'design': 2, 'unclear': 1})
+Support Indigenous [(24, 8, ['CGL', 'FRO', 'GRM', 'KXL', 'MR2', 'NG', 'PNW', 'TMX']), (13, 5, ['CGL', 'FRO', 'GRM', 'KXL', 'NG']), (9, 5, ['CGL', 'FRO', 'GRM', 'KXL', 'NG']), (7, 4, ['FRO', 'GRM', 'KXL', 'NG']), (5, 2, ['FRO', 'GRM']), (4, 3, ['FRO', 'GRM', 'KXL'])]
+Support labour [(17, 5, ['EAS', 'FRO', 'KXL', 'MR2', 'NPU']), (9, 5, ['EAS', 'FRO', 'KXL', 'MR2', 'NPU']), (9, 5, ['EAS', 'FRO', 'KXL', 'MR2', 'NPU']), (9, 5, ['EAS', 'FRO', 'KXL', 'MR2', 'NPU']), (9, 5, ['EAS', 'FRO', 'KXL', 'MR2', 'NPU']), (9, 5, ['EAS', 'FRO', 'KXL', 'MR2', 'NPU'])]
+Action disagreements ['R1-03', 'R1-24', 'R1-25', 'R1-27', 'R1-34', 'R2-04', 'R2-05', 'R2-06', 'R2-17', 'R2-27', 'R2-28', 'R2-29', 'R2-33']
+Agreement in window 48 56
+Unpaired for eligibility ['HYO', 'MMT', 'STC']
+Eligibility disagreement [('ACE', 'indeterminate', 'eligible', 'indeterminate')]
+Decisions all 27 20 13 ['AJX', 'CLY', 'EAS', 'FRO', 'GRM', 'KIN', 'KXL', 'MR2', 'NG', 'NPU', 'OST', 'PNW', 'TMX']
+Decisions adverse 24 17 12 ['AJX', 'CLY', 'EAS', 'GRM', 'KIN', 'KXL', 'MR2', 'NG', 'NPU', 'OST', 'PNW', 'TMX']
+Decisions adverse during 19 15 11 ['AJX', 'CLY', 'EAS', 'GRM', 'KIN', 'KXL', 'MR2', 'NG', 'NPU', 'OST', 'TMX']
+Decisions strict 3 2 1 ['TMX']
+Decisions direct 18 13 10 ['CLY', 'EAS', 'GRM', 'KIN', 'KXL', 'MR2', 'NG', 'NPU', 'OST', 'TMX']
+Decisions domestic 25 18 12 ['AJX', 'CLY', 'EAS', 'FRO', 'GRM', 'KIN', 'MR2', 'NG', 'NPU', 'OST', 'PNW', 'TMX']
+Decisions scope established 26 19 13 ['AJX', 'CLY', 'EAS', 'FRO', 'GRM', 'KIN', 'KXL', 'MR2', 'NG', 'NPU', 'OST', 'PNW', 'TMX']
+Excluded from adverse during [('R2-03', 'NG', '2014-10-02', 'objection'), ('R2-04', 'NG', '2014-10-03', 'objection'), ('R2-05', 'NG', '2014-10-03', 'objection'), ('R2-06', 'NG', '2014-10-03', 'objection'), ('R2-14', 'TMX', '2021-06-09', 'conditional_support'), ('R2-33', 'PNW', '2013-05-08', 'objection'), ('R2-28', 'FRO', '2018-08-27', 'mixed'), ('R1-15', 'MR2', '2021-11-02', 'support')]
+Repeated decisions [('Federal approval and certificates', 'R2-03|R2-04|R2-05|R2-06'), ('Recusal and hearing adjournment', 'R2-23|R2-24'), ('Federal expansion approval', 'R2-10|R2-11'), ('Provincial mine denial', 'R1-05|R1-07'), ('Review board report', 'R1-16|R1-17')]
+Judgment dates [('CHP', '2017-07-26'), ('CLY', '2017-07-26'), ('NG', '2016-06-23'), ('TMX', '2018-08-30'), ('TMX', '2020-02-04')]
+TMX 2019-06-21 295
+TMX 2019-08-22 357
+TMX 2024-05-01 2071
+MPI 474 636589.064640249999919 Counter({'NO CHANGE': 289, 'ADDITION NEW': 74, 'PROGRESSION': 61, 'ADDITION OLD': 21, 'ADDITION COST': 16, 'REGRESSION': 13})
+IGP 474 Counter({'AUCUN CHANGEMENT': 289, 'AJOUT NOUVEAU': 74, 'PROGRESSION': 61, 'AJOUT ANCIEN': 21, 'AJOUT COÛT': 16, 'RECUL': 13})
+MPI > 100 359 12 630226.30999999999993 99.0005
+MPI > 250 262 4 614014.84399999999995 96.4539
+MPI > 500 185 5 585271.78700000000000 91.9387
+MPI > 1000 106 8 526680.8870000000000 82.7348
+MPI > 5000 25 2 345413.6 54.2601
+2024 removals ['54', '49', '49']
+AB calendar Counter({'candidate': 1301, 'missing': 483, 'over': 186, 'calendar eligible': 123, 'boundary': 12}) Counter({'neither': 76, 'Completed': 32, 'Cancelled': 11, 'unknown': 3, 'early Completed': 1})
+AB bounds 122 [9.01639344262295, 11.475409836065573]
+AUC screen 5000 309 65 51
+Annual by issue year Counter({'2024': 23, '2025': 16, '2023': 12})
+Annual outcomes [(('2023', 'approval'), 10), (('2023', 'refusal'), 2), (('2024', 'approval'), 20), (('2024', 'partial'), 1), (('2024', 'refusal'), 2), (('2025', 'approval'), 11), (('2025', 'partial'), 2), (('2025', 'refusal'), 3)]
+AUC groups Counter({('no', 'approval'): 23, ('yes', 'approval'): 17, ('yes', 'refusal'): 4, ('no', 'refusal'): 3, ('yes', 'partial'): 3, ('unclear', 'approval'): 1})
+AUC targets Counter({'no': 46, 'yes': 3, 'unclear': 2}) ['27486', '27885', '29226']
+Aligned above C$100m [('27589', 'yes', 'approval'), ('27769', 'yes', 'approval'), ('27838', 'no', 'approval'), ('27842', 'yes', 'approval'), ('28439', 'no', 'refusal'), ('29044', 'no', 'approval')]
+Hearing notices Counter({'yes': 23, 'no': 5})
+Notice to ruling all yes 21 322 [244, 245, 245, 246, 250, 261, 286, 302, 303, 312, 322, 323, 348, 428, 432, 462, 485, 532, 541, 553, 844]
+Notice to ruling all no 23 134 [56, 58, 65, 77, 77, 85, 90, 100, 106, 121, 126, 134, 140, 142, 151, 161, 163, 258, 295, 312, 329, 408, 436]
+Notice to ruling both notice types yes 20 322.5 [244, 245, 246, 250, 261, 286, 302, 303, 312, 322, 323, 348, 428, 432, 462, 485, 532, 541, 553, 844]
+Notice to ruling both notice types no 5 312 [258, 295, 312, 329, 408]
+Gateway NPV and difference 23533 -209 23742 pipeline revenue avg 831.1
+PBO ref. utilisation and construction cost [Decimal('1500'), Decimal('600'), Decimal('-200'), Decimal('-500'), Decimal('-1100'), Decimal('-1700')] [Decimal('400'), Decimal('-400'), Decimal('-1200'), Decimal('-1200'), Decimal('-1800'), Decimal('-2400')] [Decimal('-1100'), Decimal('-1000'), Decimal('-1000'), Decimal('-700'), Decimal('-700'), Decimal('-700')]
+Keystone cash CAD thousands [Decimal('-1036124'), Decimal('631781'), Decimal('-1035002'), Decimal('37795'), Decimal('63770'), Decimal('8924'), Decimal('8812'), Decimal('28')] liquidation 119329 selected net -1320016
+Grassy Mountain average and NPV8 [Decimal('19'), Decimal('77'), Decimal('160')] [Decimal('108'), Decimal('503'), Decimal('1137')]
+Mary River capital [Decimal('333.5'), Decimal('581.8'), Decimal('276.9'), Decimal('60.3')] 1252.5 1.253
+TMX corridor • 2.85 km longer in length (18.31 km versus 15.46 km), which results in a marginally higher
+Vote 170 yes 1058 no 4 spoiled ballots 1,232 total votes community. On February 20, 2020, OPG notified the Municipality that it will be terminating the
+Corrected labour backing ['EAS', 'FRO', 'GRM', 'KXL', 'MR2', 'NPU', 'SAG'] labour overlap ['EAS', 'SAG'] overall broad 11 overall institutional 8
+Checks complete

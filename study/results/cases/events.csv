@@ -1,0 +1,800 @@
+collection,record_id,project_id,date,axis,event,sources,administration
+F,E-69ff44297921,ACE,2025-05,commercial,First dated month in the retrospective Alberta history for this ID. Public listing date unverified.,F008,Carney
+F,E-0878303968b3,ACE,2026-05-20,commercial,Three partners announce ACE. Keyera subsequently identifies May as the sanction month,F001|F002|F006|F009,Carney
+F,E-ef84f8d76f6c,ACE,2026-05-20,construction,Keyera reports land clearing and forecasts service in mid-2028,F005,Carney
+F,E-f68eb100dcd8,ACE,2026-11-10,commercial,Keyera includes ACE among investments described as on schedule,F007,Carney
+B,E-ef0787eac1aa,AJX,2008-10-06,design,"Abacus announced a project manager and a 60,000 tonne per day open pit plan near Kamloops.",B240|B241,pre-period
+B,E-14306a486a52,AJX,2009-06-22,commercial,Preliminary assessment put capital to production at USD 535 million and mine life near 23 years.,B242|B243|B244,pre-period
+B,E-2f4e5f4724c4,AJX,2011,commercial,"KGHM’s bankable study raised the estimate to USD 795 million, citing technological changes.",B245|B246,pre-period
+B,E-0ef4c0787df0,AJX,2011-02-25,regulatory,The Environmental Assessment Office determined the project was reviewable in British Columbia.,B251,pre-period
+B,E-c481854a7067,AJX,2013-08,design,"The provincial office dates a redesign announcement to August 2013, linking public feedback to relocation southward and a change from dry to wet tailings.",B252|B253,pre-period
+B,E-a8daae02a6c4,AJX,2014-05,design,Abacus later described a May 2014 announcement of site changes. The two accounts could cover different design decisions.,B538|B252,pre-period
+B,E-dc9f7fd5560d,AJX,2015-07,regulatory,"SSN Joint Council initiated a community assessment, including a 46-member panel.",B262|B263,pre-period
+B,E-48a11dbc5bc3,AJX,2015-09,regulatory,KGHM Ajax submitted the application for screening after revision of information requirements.,B254,pre-period
+B,E-66ed764e3269,AJX,2016-01-18,regulatory,"A 180-day application review began. The public submitted more than 3,300 comments on the application.",B255|B256,Trudeau
+B,E-6bcf8f87e89a,AJX,2016-02-19,design,"The feasibility update used 65,000 tonnes per day, an 18-year mine life and USD 1.307 billion initial capital.",B247|B248|B249,Trudeau
+B,E-0d5877f88e4e,AJX,2016-05-04,regulatory,"At KGHM Ajax’s request the office suspended the review clock for participation in the SSN process and responses to public, SSN and working group comments.",B257|B258|B530,Trudeau
+B,E-dbfc5d7dbf41,AJX,2016-09,regulatory,Provincial ministers and SSN Joint Chiefs signed the government-to-government framework. The collaboration plan accommodated additional exchanges.,B264|B265,Trudeau
+B,E-4d78b080ed5a,AJX,2017-03-04,regulatory,SSN Joint Council opposed development at Pípsell after its own assessment and considered the offers of accommodation insufficient.,B266|B267|B300|B534,Trudeau
+B,E-927fa0b3cb4d,AJX,2017-03-29,regulatory,The office lifted the suspension after receiving sufficient information to continue and added 110 days for coordinated review.,B259|B281|B531,Trudeau
+B,E-a3140ddd7133,AJX,2017-07-17,commercial,The City announced a community benefits agreement in principle. The contemplated CAD 3.8 million annually was conditional on proceeding.,B299|B302|B280,Trudeau
+B,E-b3ed243bf218,AJX,2017-07-18,regulatory,"City correspondence places its 5–1 opposition vote on July 18. The provincial summary gives July 17, the date the City assigns to the separate benefits announcement.",B297|B271|B299,Trudeau
+B,E-5665e89c1438,AJX,2017-08-08,regulatory,Both assessment bodies released their joint report for comment.,B285,Trudeau
+B,E-3e51835698a2,AJX,2017-10-10,regulatory,Kamloops reiterated opposition and rejected reading a contingent benefit as support.,B297|B298,Trudeau
+B,E-a14716a45500,AJX,2017-10-23,regulatory,SSN sent its decision and supporting reports to ministers.,B300|B301,Trudeau
+B,E-6dc935769c42,AJX,2017-11-17,regulatory,KGHM Ajax contested the report’s cultural and traditional use conclusions and detailed anticipated benefits.,B303|B304|B302,Trudeau
+B,E-37291ee85ad6,AJX,2017-11-20,regulatory,The office recorded a further 55-day extension ending that day for a 63-day comment period and summary. The executive director recommended refusal.,B282|B283|B309,Trudeau
+B,E-be2d0d07ffe2,AJX,2017-12-13,regulatory,"Two provincial ministers declined to issue a certificate, weighing the effects on SSN and risks near Kamloops among multiple adverse effects.",B305|B306|B307|B511|B512|B513|B514,Trudeau
+B,E-38fb1c029d5b,AJX,2017-12-14,regulatory,The federal minister announced likely significant effects involving Indigenous heritage and traditional uses. The responsible authorities were to seek Cabinet’s decision.,B515|B517|B518|B537,Trudeau
+B,E-844a8093ed30,AJX,2018-06-27,regulatory,Canada announced rejection because the likely significant adverse effects were unjustified. KGHM identified a negative Cabinet decision.,B520|B521|B522,Trudeau
+B,E-bc70faf46b38,AJX,2018-06-27,commercial,KGHM expected no further reduction of recoverable value from the federal decision given its real estate cap in the 2017 valuation.,B523|B524,Trudeau
+B,E-e9130ed66e2c,AJX,2020,commercial,"KGHM re-established a Kamloops office during the third quarter for engagement and potential resubmission, according to Abacus.",B526|B527,Trudeau
+B,E-481955d153db,AJX,2026-07-20,commercial,Abacus reported continuing engagement to pursue a possible environmental resubmission.,B525,Carney
+B,E-5dd2097e7af2,AJX,2026-11-24,commercial,Abacus reported an 80% KGHM and 20% Abacus ownership split and recounted the earlier resubmission initiative.,B526|B527|B528|B529,Carney
+D,E-a64f12ab2b27,CGL,2012-06-05,commercial,TransCanada announced its selection for a gas pipeline from the Dawson Creek area to Kitimat.,D001|D002|D003,pre-period
+D,E-fd5af9789e56,CGL,2014-10-23,regulatory,"B.C. issued certificate E14-03 with 32 conditions. The signed certificate and court agree. The regulator’s timeline lists October 24, the announcement date.",D004|D048|D058|D060|D061|D062,pre-period
+D,E-6f77efeefc19,CGL,2016-05-05,regulatory,TransCanada reported receipt of the last two of ten provincial pipeline and facilities permits. Construction still depended on the terminal decision.,D006|D009,Trudeau
+D,E-d1538639d800,CGL,2017-11-08,design,"Coastal GasLink applied for a certificate amendment to allow the South of Houston route as an alternative, citing concerns about culturally sensitive sites.",D063,Trudeau
+D,E-b253cb5e8aa5,CGL,2017-11-09,design,The company applied for a Section 6 amendment to add an alternate segment.,D026|D057,Trudeau
+D,E-336ae90fc4da,CGL,2018-05-15,regulatory,The Environmental Assessment Office approved the South of Houston option in Amendment 1. A separate pipeline permit amendment followed in 2019.,D059|D070|D071|D057,Trudeau
+D,E-373baa7fc5bb,CGL,2018-10-02,commercial,TransCanada committed to construction after LNG Canada sanctioned the terminal. It forecast service in 2023.,D007|D008|D009,Trudeau
+D,E-e850818a795d,CGL,2018-11-26,judicial,The pipeline company applied for an injunction to prevent obstruction of access.,D017,Trudeau
+D,E-1c2557d630dc,CGL,2018-12-14,judicial,The B.C. Supreme Court granted interim relief to the pipeline company.,D017,Trudeau
+D,E-a4f1e8494196,CGL,2018-12-21,judicial,The judge extended the interim order to the whole forest service road after a second checkpoint appeared.,D017|D018,Trudeau
+D,E-243d13cbc99e,CGL,2019-01,construction,Crews obtained survey access after missing the planned November or December window. They found that about five new bridges were necessary.,D019|D055,Trudeau
+D,E-80a5bb3aeaf2,CGL,2019-04-12,construction,An access protocol with individuals at Unist’ot’en Camp provided a framework for access under the interim injunction.,D023,Trudeau
+D,E-263b2a9270a0,CGL,2019-05-01,design,A provincial permit amendment allowed an alternate pipeline segment in Section 6. This differs from the rejected McDonnell Lake proposal.,D011|D026|D057,Trudeau
+D,E-1a4672f0d232,CGL,2019-06,construction,"By the June chambers hearing, crews had cleared about two kilometres of new access road in Section 8 against twelve scheduled.",D021|D022,Trudeau
+D,E-742a5ad18d8f,CGL,2019-07-26,regulatory,The National Energy Board found the project outside its jurisdiction and under B.C. regulation.,D027,Trudeau
+D,E-083c104bf947,CGL,2019-10-15,regulatory,The Environmental Assessment Office extended the deadline for a substantial start by five years.,D028|D029,Trudeau
+D,E-fea0dc516ae9,CGL,2019-12-31,judicial,The B.C. Supreme Court granted an interlocutory injunction with enforcement provisions to the company and narrowed its wording.,D024,Trudeau
+D,E-19d202b0a146,CGL,2020-05-14,design,Amendment 2 extended the western corridor to the LNG Canada terminal.,D072,Trudeau
+D,E-98d8eaa448c5,CGL,2021-04-20,judicial,The B.C. Supreme Court dismissed the Wet’suwet’en Treaty Office Society’s challenge to the certificate extension.,D028|D030|D053,Trudeau
+D,E-9fd56f782033,CGL,2021-05-10,design,Amendment 3 allowed a connection from Wilde Lake to the gas transmission system.,D073,Trudeau
+D,E-0b819d4e7758,CGL,2023-02-01,commercial,"TC Energy revised its estimated cost to approximately CAD 14.5 billion, excluding potential recoveries.",D039|D040,Trudeau
+D,E-2d6aefa451b7,CGL,2023-05-12,regulatory,"The BC Energy Regulator ordered construction to stop in two defined areas by May 15, allowing environmental mitigation and erosion control to continue.",D036,Trudeau
+D,E-4300981187e9,CGL,2023-05-17,regulatory,The regulator extended the mitigation plan deadline to May 18.,D037,Trudeau
+D,E-11c9b21920c9,CGL,2023-06-22,regulatory,The regulator ended General Order 2023-0055-01 after the company met its requirements.,D038,Trudeau
+D,E-11c2a0c67e97,CGL,2023-11-06,construction,The pipeline reached mechanical completion.,D005|D041,Trudeau
+D,E-4a6bce125418,CGL,2024-03-25,design,The company requested flexibility to use electric compressor units.,D074|D086,Trudeau
+D,E-1af5243f4d3a,CGL,2024-07,construction,Mount Bracey compressor construction began to serve the separate Cedar LNG project.,D082|D086,Trudeau
+D,E-9c0cf723352b,CGL,2024-10-01,commercial,The commercial agreement later made toll collection effective from this date.,D042,Trudeau
+D,E-506e30cd60dd,CGL,2024-10-29,design,Amendment 4 relocated the Raccoon Lake compressor station.,D074,Trudeau
+D,E-1ba6de88ef34,CGL,2024-11-19,commercial,The partnership announced commercial service and said final costs remained within the estimate.,D042|D043,Trudeau
+D,E-fc4e3ceb4683,CGL,2025-05-06,regulatory,Amendment 5 permitted electric power as an option. A report on emissions reductions is due at least 30 days before electrification construction. Transmission lines require further review.,D076|D080|D081,Carney
+D,E-4813e158fc13,CGL,2025-06-30,commercial,LNG Canada announced its first export cargo at Kitimat. This was a downstream terminal milestone.,D044,Carney
+D,E-d2860f575cb6,CGL,2026-08-06,regulatory,B.C. issued a warning on two post-construction wildlife monitoring conditions following a June inspection.,D085,Carney
+D,E-3b2513b81f93,CGL,2026-09-29,commercial,TC Energy reported current throughput and announced that Phase 2 would proceed after LNG Canada’s expansion decision.,D045|D046,Carney
+D,E-ca146e9dc73c,CGL,2026-11-26,commercial,"TC Energy announced a second Indigenous investment through CGL First Nations Limited Partnership, representing 12 Nations.",D047,Carney
+A,E-7c1f3bee02f3,CHP,2012-11-29,regulatory,"Enbridge’s application dated November 29 sought to reverse Line 9B between North Westover and Montréal, raise Line 9 capacity and permit heavy crude.",A222|A273|A274,pre-period
+A,E-c7aab14c4e9b,CHP,2013-09-10,design,"Enbridge filed a change of scope. The Board differentiated original, consultant and updated capital figures.",A283|A284|A285,pre-period
+A,E-f3bf68984311,CHP,2014-03-06,regulatory,"The Board approved the modification under section 58 of the National Energy Board Act with conditions, including continuing engagement.",A222|A224|A225|A277|A278|A279,pre-period
+A,E-8f3400d76f7b,CHP,2014-08-01,judicial,The First Nation appealed the Board decision to the Federal Court of Appeal.,A225|A226,pre-period
+A,E-464e7b0ba6c9,CHP,2015-10-20,judicial,The Federal Court of Appeal dismissed the appeal over a dissent.,A227|A230,pre-period
+A,E-8a3825048d79,CHP,2015-12,commercial,Enbridge reported that the reversed line entered service before the Supreme Court granted leave. A subsequent filing confirmed Q4 2015 completion.,A261|A262|A228,Trudeau
+A,E-6526b5ecb948,CHP,2016-03-10,judicial,The Supreme Court granted leave for a hearing with the Clyde River appeal.,A228,Trudeau
+A,E-c41574a9e6ba,CHP,2016-11-30,judicial,The Supreme Court heard the appeal.,A221|A235,Trudeau
+A,E-ab6ddaaf93b5,CHP,2017-07-26,judicial,The Supreme Court found consultation adequate and dismissed the appeal with costs to Enbridge.,A232|A233|A234|A235,Trudeau
+A,E-70d140c5933b,CLY,2011-01-08,design,The preliminary filing sought offshore exploration data in the 2011 season.,A240|A241,pre-period
+A,E-23371e624efe,CLY,2011-01-19,regulatory,"The Nunavut Planning Commission found the project outside the North Baffin planning boundary, so no conformity review was required. The affected communities and offshore location must be distinguished.",A287|A288,pre-period
+A,E-6b038033e9cb,CLY,2011-05-17,regulatory,The application dated May 17 sought permission for a two-dimensional offshore seismic survey in Baffin Bay and Davis Strait over as many as five open-water seasons.,A202|A205|A260,pre-period
+A,E-7af946eb4f47,CLY,2011-07,commercial,MKI deferred until the 2012 season to spend more time consulting and learning about Inuit traditional knowledge. Its target changed again.,A243,pre-period
+A,E-271be369c630,CLY,2012-01-09,regulatory,The Board said it could not process the application until MKI answered an outstanding information request.,A244,pre-period
+A,E-1822432864f6,CLY,2012-07,policy,The Board identified a change in environmental assessment law. Its Canada Oil and Gas Operations Act mandate remained. MKI partly waived privilege to permit continued public participation.,A257,pre-period
+A,E-9e2eff1d2f0a,CLY,2013-05,regulatory,The National Energy Board suspended assessment after proponents could not answer community questions. The assessment resumed after the August filing.,A203|A216,pre-period
+A,E-f0325194c03a,CLY,2014-06-26,regulatory,The Board issued a geophysical operations authorization subject to conditions under the Canada Oil and Gas Operations Act.,A202|A205|A245|A246|A256|A258,pre-period
+A,E-34fb15fa0fb9,CLY,2014-07-16,commercial,"Before the review filing, the proponents said the remaining ice-free season was too short to meet benefits commitments and regulatory conditions. They prepared for 2015.",A247|A248|A207,pre-period
+A,E-71605e9a773f,CLY,2014-07-28,judicial,The appellants sought judicial review in A-354-14.,A206|A207,pre-period
+A,E-ed359648d33b,CLY,2014-12-18,regulatory,"The Board granted MKI’s October 1 date-change request and shifted the authorization period to July 1, 2015 through November 30, 2019.",A249,pre-period
+A,E-523da783842d,CLY,2015-05-25,commercial,"With judgment reserved, the proponents notified the Board they intended to delay the start to the 2016 open-water season. They cited legal uncertainty, a requested undertaking, a possible injunction and deployment planning.",A250|A251|A252,pre-period
+A,E-0b1a9ed96826,CLY,2015-08-17,judicial,The Federal Court of Appeal found consultation adequate and dismissed the application. The court filed its judgment the next day.,A204|A208,pre-period
+A,E-3681168515f9,CLY,2016-03-10,judicial,The Supreme Court granted leave and directed a joint hearing with the Line 9 appeal.,A209,Trudeau
+A,E-91fd71086c27,CLY,2016-11-30,judicial,The Supreme Court heard the appeal.,A201|A215,Trudeau
+A,E-e6d62290e06e,CLY,2017-07-26,judicial,The Supreme Court allowed the appeal with costs and quashed the authorization for breach of the Crown’s duty to consult.,A212|A213|A214|A215|A217,Trudeau
+A,E-e4126fa7e64d,CLY,2017-10-30,judicial,The Supreme Court amended both language versions by adding footnotes to paragraphs 31 and 47. The reported judgment retains the quashing remedy.,A201|A213|A214,Trudeau
+D,E-d564ed187e27,EAS,2012-10-30,commercial,TransCanada described a technically and economically feasible mixed conversion and new line from Hardisty to eastern markets. It was testing demand.,D201,pre-period
+D,E-ef56cbd945fe,EAS,2013-04-02,commercial,"Announced a binding open season after initial indications of interest. Early proposal contemplated up to 850,000 barrels a day.",D202|D203,pre-period
+D,E-66e3f5f07f16,EAS,2013-06-17,commercial,"Open season ended. Sponsor subsequently reported firm long-term contracts for roughly 900,000 barrels a day.",D204|D205,pre-period
+D,E-9319466b0774,EAS,2013-08-01,commercial,"Sponsor committed to advance the proposal with greater design capacity, a Saint John marine terminal joint venture and staged delivery targets in 2017 and 2018.",D205|D206|D207|D208|D210,pre-period
+D,E-c842ca204571,EAS,2014-09-01,judicial,Québec Superior Court refused an interim safeguard order in the preliminary drilling dispute.,D211,pre-period
+D,E-8eca49e47c1d,EAS,2014-09-23,judicial,Court suspended the provincial authorization and ordered a stop to preliminary geotechnical works at Cacouna until October 15.,D212|D213|D284,pre-period
+D,E-80dd0a803e4d,EAS,2014-10-30,regulatory,Energy East application filed. A related Eastern Mainline gas application also entered review.,D214|D292,pre-period
+D,E-c882ae7f52cf,EAS,2015-04-02,design,"TransCanada dropped the Cacouna terminal, promised earlier emergency plans and projected 2020 service after design and schedule revision.",D217|D218|D219,pre-period
+D,E-5e3f42591335,EAS,2015-08-13,policy,Ontario Energy Board advised the minister to encourage federal respect for Aboriginal and treaty rights and the duty to consult.,D222|D223,pre-period
+D,E-bab77b7014df,EAS,2015-08-24,commercial,TransCanada announced a gas transmission agreement with three distributors covering both project applications.,D225|D230,pre-period
+D,E-61b4af4f5d76,EAS,2015-12-17,design,"The amended application reflected close to 700 route changes, a $15.7 billion forecast and the distributor agreement. Sponsor retained the 2020 service forecast.",D226|D227|D230,Trudeau
+D,E-7ae86a08d853,EAS,2016-04-27,regulatory,Québec inquiry bureau confirmed the minister had suspended its work and explained how it would handle submitted briefs.,D286,Trudeau
+D,E-a2e1bc39205e,EAS,2016-05-06,judicial,Counsel agreed to suspend a separate Québec declaratory action after the companies offered voluntary provincial review while reserving their position on jurisdiction.,D287|D288|D289,Trudeau
+D,E-1e26eb829166,EAS,2016-05-17,regulatory,Sponsor refiled a consolidated Energy East application.,D292,Trudeau
+D,E-0a2cae1aef96,EAS,2016-06-16,regulatory,National Energy Board deemed applications complete. The determination and subsequent July 20 hearing order were later voided.,D240|D251,Trudeau
+D,E-ad4d4e14e0d1,EAS,2016-07-14,commercial,"Sponsor, four pipeline unions and the Pipe Line Contractors Association of Canada signed a construction labour memorandum.",D234|D235|D236|D237|D238,Trudeau
+D,E-bfb6f8d5abbb,EAS,2016-08-30,regulatory,Board announced suspension of panel sessions before the members recused themselves.,D240,Trudeau
+D,E-a676a365360d,EAS,2016-09-09,regulatory,"After two motions, the panel adjourned the hearing and all three members recused themselves individually. An appellate referral was unnecessary.",D241|D242|D244|D245|D246|D247,Trudeau
+D,E-fadf22737d16,EAS,2017-01-09,regulatory,Acting chair appointed a new panel.,D248,Trudeau
+D,E-52928991a251,EAS,2017-01-27,regulatory,"Replacement panel voided previous decisions. The clock would restart on fresh completeness determinations. It preserved sponsor filings, rejecting a request to require resubmission.",D250|D251|D290|D292|D293,Trudeau
+D,E-ca6232d82d5f,EAS,2017-03-29,regulatory,"The applications would again share a record but each would have its own issues, assessment and report.",D252,Trudeau
+D,E-4d11e4e452ca,EAS,2017-05-10,regulatory,"Board invited comments on draft lists of issues and assessment scope, including potential additions.",D253|D259|D294,Trudeau
+D,E-a3632af7c1ce,EAS,2017-05-26,regulatory,Board granted the applicants an extra reply period through June 21 over Grand Council Treaty #3’s objection.,D253|D254,Trudeau
+D,E-fc3692694056,EAS,2017-06-06,regulatory,Board declined to add a round of replies requested by Grand Council Treaty #3.,D255|D256,Trudeau
+D,E-92496a83eb1e,EAS,2017-08-23,regulatory,"Board included incremental upstream, downstream and third-party electricity emissions in the review. It also clarified Indigenous considerations and consolidated accident issues.",D259|D260|D261|D262|D297|D298,Trudeau
+D,E-7e2ebf3a507a,EAS,2017-09-07,commercial,Applicants sought a thirty-day pause to study the revised assessment. TransCanada announced it would stop recording an allowance for funds used during construction effective August 23.,D263|D264|D279,Trudeau
+D,E-ffbfccd672b8,EAS,2017-09-08,regulatory,Board granted the pause to October 8 and extended the filing deadline to October 27.,D265,Trudeau
+D,E-c97a9135e91c,EAS,2017-10-05,commercial,"Applicants formally withdrew both applications, including plans for the New Brunswick terminal. They cited regulatory concerns and wider challenges. The hearing record closed.",D266|D267|D268|D269|D276,Trudeau
+D,E-400d04d6327d,EAS,2018-02-15,commercial,TransCanada reported a fourth-quarter 2017 after-tax non-cash charge for Energy East and related projects and no third-party recovery.,D280|D281|D282|D283,Trudeau
+F,E-9272d9ab6bd5,EWC,2022-12-15,design,Two virtual meetings on proposals recorded in municipal staff report,F010,Trudeau
+F,E-2b609fe1071f,EWC,2023,commercial,2023 annual report already targets 2026. Its growth spending table pools Ontario assets,F026,Trudeau
+F,E-3acf593b1435,EWC,2023-01-16,design,Sponsor targets fourth quarter 2024 construction and December 2025 operation,F013,Trudeau
+F,E-537f4f2be999,EWC,2023-01-16,policy,Council endorses two peaking units and requests a report on grid decarbonization. Recorded vote eight in favour and two against,F021|F022|F034,Trudeau
+F,E-e2cc8ed87e7e,EWC,2023-05-16,commercial,Capital Power reports procurement selection and a 2025 target,F024|F035,Trudeau
+F,E-32ea75fcf0c7,EWC,2023-09-18,commercial,Final IESO procurement results report 106 MW nameplate and 81 to 100 MW seasonal contract capacities,F025,Trudeau
+F,E-c22b85e089e8,EWC,2026-11-02,regulatory,Sponsor reports receipt of approval to operate in the Ontario market after quarter-end,F028,Carney
+F,E-c55efd8756d1,EWC,2026-11-02,commercial,Third quarter report moves expected completion from Q3 to Q4 2026,F027,Carney
+F,E-be571a7a9598,EWC,2026-11-10,commercial,Sponsor announces commercial operation. Exact dispatch date unverified,F029|F030,Carney
+D,E-6e78941ae436,FRO,2008-02-20,regulatory,Following a 2007 meeting Alberta required environmental assessment and a First Nations consultation plan for Frontier.,D401|D402,pre-period
+D,E-a0b2932ffb13,FRO,2008-03,design,UTS and Teck Cominco outlined separate Frontier and Equinox projects. Initial Frontier bitumen production was projected between 2015 and 2017.,D403|D404|D405|D406,pre-period
+D,E-d5f1fa52c0ac,FRO,2009-02-11,regulatory,Final terms of reference for the environmental impact assessment.,D442,pre-period
+D,E-c850c2c5df54,FRO,2010,design,"Engineering studies considered up to 240,000 barrels a day from Frontier, with Equinox as an additional option.",D407,pre-period
+D,E-445db6abbc38,FRO,2011-11-24,regulatory,Teck and SilverBirch submitted an integrated application. The sponsor expected approximately three years of review and anticipated up to four production lines.,D408|D409|D410|D442|D529,pre-period
+D,E-e6a0979d536b,FRO,2012,regulatory,"The issuer’s 2012 report put the earliest approval and receipt of permits in 2015, allowing time to respond to information requests.",D413,pre-period
+D,E-f91b91151f28,FRO,2012-01-12,regulatory,Federal assessment commenced.,D442,pre-period
+D,E-8b5c25060b8f,FRO,2012-04,commercial,Teck acquired SilverBirch in a transaction that gave it full ownership of Frontier and Equinox plus other interests.,D411|D412,pre-period
+D,E-099c11734ca4,FRO,2013,commercial,Teck announced a lease exchange with Shell to improve recovery and simplify boundaries.,D414,pre-period
+D,E-c0bbe8ed1621,FRO,2014,regulatory,After three rounds of supplemental requests Teck’s 2014 report moved its earliest approval forecast to 2016.,D416,pre-period
+D,E-3c42a21656bd,FRO,2015,commercial,Teck’s 2015 report attributed the revised 2026 earliest production date to a lease exchange and scope changes. Earliest expected approval was early 2017.,D424|D425,boundary
+D,E-f70bdacf8c16,FRO,2015-06-15,design,"Teck filed an update after four rounds of questions. It removed a development area, changed a mine pit and tailings plan, added a bridge and revised construction phasing.",D418|D419|D422|D423|D443|D529|D533,pre-period
+D,E-589480475a29,FRO,2015-11-27,regulatory,A fifth round of pre-panel information requests followed the revision. Teck responded in April 2016.,D444,Trudeau
+D,E-d12913cf9ccf,FRO,2016,regulatory,Teck’s 2016 report projected 2018 as the earliest year for a federal decision and continued to evaluate capital priorities.,D428,Trudeau
+D,E-86fffb16aa87,FRO,2016-04-15,regulatory,Teck answered Oil Sands Environmental Coalition concerns with its own oil price and construction cost assumptions.,D427,Trudeau
+D,E-3f74ffcd4491,FRO,2016-05-16,regulatory,The Alberta Energy Regulator deemed the provincial impact assessment complete.,D444,Trudeau
+D,E-064a91b74f03,FRO,2016-05-24,regulatory,Joint federal and provincial panel established.,D445,Trudeau
+D,E-2006f97bc511,FRO,2016-05-25,regulatory,Minister extended the decision statement deadline three months in response to the Fort McMurray wildfires.,D445,Trudeau
+D,E-c0898f96c27c,FRO,2017,regulatory,Teck’s 2017 report moved the earliest anticipated federal decision to 2019.,D430,Trudeau
+D,E-673bf4fdc17f,FRO,2017-07-24,regulatory,Public requests moved the close of the comment period following nine panel information requests from July 20 to July 24.,D446,Trudeau
+D,E-543494659161,FRO,2017-08,regulatory,The mandate expanded to cover Wood Buffalo National Park’s World Heritage values. The report gives two amendment dates. The panel requested more information August 24.,D447|D448,Trudeau
+D,E-a685aec2d9f7,FRO,2017-09-13,regulatory,"Panel requested eight more months, citing the substantial project update and revised terms of reference.",D449|D450,Trudeau
+D,E-224fe447f37f,FRO,2017-11-07,regulatory,Minister notified the panel its extension request had been granted.,D449,Trudeau
+D,E-2a4d7f7ecd4c,FRO,2018,commercial,Teck’s 2018 report put the earliest federal decision in the second half of 2019. It limited spending to supporting review and still required a corporate decision to build.,D431|D433|D434,Trudeau
+D,E-992dee96696d,FRO,2018-06-06,regulatory,Joint panel issued hearing notice after a commitment to provide more information.,D451,Trudeau
+D,E-ddca7fad88b2,FRO,2018-08-27,commercial,Athabasca Chipewyan First Nation advised the panel of agreement with Teck on project-specific issues.,D463,Trudeau
+D,E-b28192d32ca2,FRO,2018-09-22,regulatory,Panel dismissed a joint constitutional notice because it lacked provincial jurisdiction to assess consultation adequacy and considered federal review premature.,D453|D454,Trudeau
+D,E-990a208ed7e5,FRO,2018-09-25,regulatory,Public hearings began.,D451,Trudeau
+D,E-9bd5d4b805cb,FRO,2018-12-12,regulatory,Joint panel closed the record after final argument.,D451,Trudeau
+D,E-40326f5afffc,FRO,2019-02-05,regulatory,"Panel sought more time for its report on account of the record, hearing length, concurrent work and quality requirements.",D452,Trudeau
+D,E-c51256427c97,FRO,2019-03-28,regulatory,Minister granted the request for a report deadline of July 25.,D452,Trudeau
+D,E-271c382e07e8,FRO,2019-07-25,regulatory,Panel found the project in the public interest despite adverse effects. Its provincial mining decision required executive authorization. It excluded a flow splitter and limited water diversion.,D499|D500|D501|D502,Trudeau
+D,E-76c0602d4e90,FRO,2019-10-30,regulatory,"Alberta authorized the regulator to grant Approval 12916 in the attached form, with north-pit engagement reporting and a revised development plan.",D503|D504|D505|D506,Trudeau
+D,E-d4afa69de694,FRO,2020,commercial,The subsequent annual report confirmed the non-cash nature of the 2019 charge and the 2020 withdrawal.,D528,Trudeau
+D,E-56bb78490191,FRO,2020-02-20,commercial,Teck reported all major provincial approvals issued. It still anticipated further studies after any positive federal decision and reported no Frontier impairment indicator in its unaudited results.,D512|D513|D514,Trudeau
+D,E-81867a395dc2,FRO,2020-02-21,commercial,Teck’s chief executive described a possible future portfolio transaction and said he was awaiting Cabinet’s decision.,D515|D516,Trudeau
+D,E-b8fb98b985be,FRO,2020-02-23,commercial,"Teck withdrew from federal review, citing investor expectations and unresolved policy questions.",D517|D518|D519|D520|D521,Trudeau
+D,E-e277425bcd73,FRO,2020-02-23,regulatory,Federal ministers acknowledged withdrawal and confirmed Cabinet would make no decision.,D522,Trudeau
+D,E-d103985af075,FRO,2020-02-26,commercial,Annual disclosure identified the leaseholding and recognized a full impairment of Frontier in 2019 accounts following withdrawal.,D523|D524|D525|D527,Trudeau
+N,E-16d0b7335c5a,GEN,2012-12-06,design,Capital Power announces the Capital Power Energy Centre with two candidate sites. Its subsequent filings link this proposal to Genesee 4 and 5,N130|N134|N135,pre-period
+N,E-3433be4fc98f,GEN,2013-04,design,Capital Power identifies a site near Genesee after assessing two locations. An April 29 presentation confirms site selection,N131|N132|N133,pre-period
+N,E-db335bdf7d09,GEN,2013-04-30,regulatory,AESO records receipt of connection project 1440 for units 4 and 5. This is the receipt date in a later list,N152|N153,pre-period
+N,E-8ba53145053e,GEN,2013-11-25,regulatory,The federal assessment agency receives the project description and opens a December 2 to 23 public comment period,N137,pre-period
+F,E-2f56ff18caf8,GEN,2013-12-05,design,Capital Power announces a joint venture for up to 1050 MW,F075,pre-period
+N,E-efbf183524b0,GEN,2013-12-05,regulatory,The sponsor reports an Ermineskin Cree First Nation request for consultation. The request alone establishes no position on construction,N136,pre-period
+N,E-1ee8d146a536,GEN,2013-12-20,regulatory,The Commission registers the application for the 1050 MW generating units,N135|N139,pre-period
+N,E-bf5078f74681,GEN,2014-01-16,regulatory,The federal agency determines that a federal assessment is unnecessary,N138,pre-period
+N,E-692e5d88481d,GEN,2014-05-26,regulatory,The Commission grants confidentiality for one Gunn Métis Local 55 record and declines it for a second. This ruling concerns handling of evidence,N139,pre-period
+N,E-9515178ae519,GEN,2014-06-13,regulatory,The Commission denies standing and finds a hearing unnecessary. Five objections included three organizations and two individual submissions. One private letter supported the proposal and EPCOR described a monitoring role,N139,pre-period
+N,E-e99ac9f0a1cf,GEN,2014-08-12,regulatory,The Commission approves two 525 MW units subject to conditions. These original proceedings preceded November 2015,N139|N140,pre-period
+N,E-2c302e407155,GEN,2014-12-04,commercial,Capital Power estimates its own share of the facility cost. A prior discussion of two partnerships does not establish a unique whole-project estimate,N141|N142,pre-period
+F,E-8ee15392d7e5,GEN,2015-01-08,regulatory,Partners announce major approvals and a 1060 MW design with planned site preparation in mid-2015,F076|F077|F079,pre-period
+N,E-59d9f8525437,GEN,2015-09-08,construction,Date construction activities began according to the 2018 account. In 2020 the sponsor said construction had not started. The extent of work remains unresolved,N146|N148,pre-period
+F,E-dda153b7a53a,GEN,2016,commercial,Annual report makes timing contingent on market certainty and need,F080,Trudeau
+N,E-4a7471051a1d,GEN,2016-05-26,regulatory,The Commission approves the grid connection after requests to revise its schedule. The partners supported connection and the Commission reports no other submissions on this proceeding,N145,Trudeau
+N,E-b321698d5264,GEN,2017-11,construction,The sponsor later reports suspending activities. It cites Alberta market transition and uncertainty over new generation needs in explaining its revised schedule,N146,Trudeau
+N,E-fd112a0b9bd3,GEN,2018-10-17,regulatory,The Commission registers an extension request. The sponsor reports no concerns from those contacted on the revised schedule,N146,Trudeau
+N,E-485b5146b3ef,GEN,2018-12-11,regulatory,The Commission waives notice and extends the completion deadlines to March 2022 for unit 4 and March 2023 for unit 5,N146|N148,Trudeau
+F,E-cc303123fe4c,GEN,2019,commercial,Development remains dependent on new generation demand in the 2019 report,F081,Trudeau
+F,E-a11401a3ea9e,GEN,2020,commercial,Both partners decide against pursuing units 4 and 5 in the first quarter,F082|F083|F084|N147,Trudeau
+N,E-abc7e7f15910,GEN,2020-05-04,commercial,Capital Power reports the partners’ first-quarter decision to discontinue the project. This is the disclosure date,N147,Trudeau
+N,E-ea0c779127eb,GEN,2020-06-11,regulatory,The Commission registers Capital Power’s request to rescind authorization for the two unbuilt units following the commercial decision,N147|N148,Trudeau
+F,E-b9c15d89fc35,GEN,2020-07-03,regulatory,The Alberta Utilities Commission rescinded the approvals at the sponsor’s request.,F090|N148,Trudeau
+F,E-74835d377932,GEN,2020-07-30,commercial,Company reports arbitration over exit costs,F089,Trudeau
+F,E-c4f66d2b0a0c,GEN,2021,commercial,Settlement and partial impairment reversal reflect expected reuse in a separate repowering investment,F085|F086|F091,Trudeau
+B,E-1ad628acd119,GRM,2014-09-29,design,Benga’s provincial assessment summary projected 20 years over 2018–2038 and average production in a range of 2 to 4 million clean tonnes per year.,B111|B112,pre-period
+B,E-9ab7d9d2d942,GRM,2015-03-20,regulatory,Benga submitted its project description to the federal assessment agency.,B002,pre-period
+B,E-d7de287f514b,GRM,2015-03-30,regulatory,The Canadian Environmental Assessment Agency invited public comments.,B001,pre-period
+B,E-950be65086ad,GRM,2015-11-10,regulatory,Benga filed the environmental impact assessment with both authorities.,B003,Trudeau
+B,E-2382fc6fe950,GRM,2016-01-13,regulatory,"The federal agency sought revisions on cumulative effects, the first of four requests on this issue.",B106,Trudeau
+B,E-bd1eafdb4e8d,GRM,2016-08,regulatory,"Benga filed an updated assessment. The panel’s chronology records 12 August, while paragraph 23 gives 15 August.",B109|B110|B113,Trudeau
+B,E-e25c9bd73657,GRM,2017-10-25,regulatory,Benga submitted the integrated application to the Alberta Energy Regulator.,B004,Trudeau
+B,E-4315fe54f947,GRM,2020-01-24,regulatory,The panel said the Elan South proposal did not meet the assessment test for reasonable foreseeability.,B107,Trudeau
+B,E-3d4a84dc5faa,GRM,2020-04,regulatory,The panel advised Benga about difficulties navigating the record. It declined to require a fully consolidated assessment and called for references to the existing record.,B102|B103|B104,Trudeau
+B,E-565514bbb75d,GRM,2020-06,regulatory,Benga supplied the requested material in its twelfth addendum.,B104|B105,Trudeau
+B,E-c68b5aca3933,GRM,2020-06-25,regulatory,The panel found the assessment complete under Alberta law.,B115,Trudeau
+B,E-2662f3ad63ae,GRM,2020-10-16,regulatory,"The panel asked for an extension to deliver its report. It cited complexity, addenda, submissions, work on completeness, pandemic logistics and consultation advice.",B098|B099,Trudeau
+B,E-4ede78dbbbad,GRM,2020-10-27,regulatory,The electronic public hearing began.,B009,Trudeau
+B,E-e8bc4e46c149,GRM,2020-12-17,regulatory,The panel was notified that the minister had granted the extension.,B100,Trudeau
+B,E-d4035aeb4d85,GRM,2021-01-15,regulatory,The panel closed the record after written arguments.,B010,Trudeau
+B,E-ef76e29012e6,GRM,2021-06-17,regulatory,"Acting as Alberta regulator, the joint panel denied the coal applications and associated environmental, water and public land applications. Surface water and trout effects drove the determination.",B027|B028|B029,Trudeau
+B,E-99bff9de73f0,GRM,2021-08-06,regulatory,"Canada found significant adverse effects unjustified, including effects on the physical and cultural heritage of three First Nations. It said the assessed project could not proceed.",B041|B042|B097,Trudeau
+B,E-5c5e9e7086ff,GRM,2021-08-13,judicial,"Benga applied in Federal Court for judicial review, T-1270-21.",B047,Trudeau
+B,E-d65271a14935,GRM,2021-09-03,judicial,"Piikani Nation and Stoney Nakoda Nations filed separate federal review applications, T-1367-21 and T-1369-21.",B049|B050,Trudeau
+B,E-8e51132c811e,GRM,2022,judicial,ABlawg reports that the Alberta Court of Appeal denied leave to appeal on questions of law and that Supreme Court leave was refused on this track.,B053,Trudeau
+B,E-93bcf6f3f3c0,GRM,2023-08-31,regulatory,Northback’s separate exploration application bears this date. It was revised on 21 November 2023.,B118,Trudeau
+B,E-fdbd337253d2,GRM,2024-02-12,judicial,The Federal Court granted both Nations’ review applications and dismissed Benga’s. A university legal account reports an order to reconsider the federal decision.,B046|B049|B050|B055,Trudeau
+B,E-ad2aeac5d783,GRM,2024-03-12,judicial,"Northback appealed the federal judgment on the sponsor’s file, A-98-24.",B051,Trudeau
+B,E-b7f8e588cb42,GRM,2025-01-14,regulatory,Full participants presented exploration evidence at a hearing running through 16 January.,B061|B062|B063,Trudeau
+B,E-2b177079fae9,GRM,2025-05-15,regulatory,"Alberta approved exploration, deep drilling and a temporary diversion subject to conditions. The decision expressly excludes mine approval.",B056|B057|B078,Carney
+B,E-86ca9200af2a,GRM,2025-10-02,judicial,ABlawg reports refusal of Supreme Court leave on the second provincial track after the Alberta Court of Appeal affirmed dismissal in King’s Bench.,B054|B096,Carney
+B,E-92d3b7de1bb3,GRM,2025-11-26,design,Northback opened comments on proposed terms for a revised project. The notice put product coal at 2.0 to 3.75 million tonnes per year.,B084|B080,Carney
+B,E-2fd03c3cd815,GRM,2026-01-08,judicial,Northback discontinued A-98-24 with the respondent’s consent.,B052,Carney
+B,E-bd09e300c312,GRM,2026-03-13,regulatory,AWA records this submission date for Northback’s water term licence application 33861750.,B086,Carney
+B,E-35e006fd0614,GRM,2026-03-19,regulatory,The Alberta Energy Regulator issued final environmental assessment terms. They require revenue sensitivity analysis.,B081|B116,Carney
+B,E-7b3745b2bd34,GRM,2026-04-27,design,"Northback described a redesign after the panel decision, projecting average annual production of 2.5 million clean tonnes over 26 years. Its water response described a future integrated application.",B082|B083|B088|B089,Carney
+B,E-c9cab8444cfc,GRM,2026-06-01,regulatory,AWA challenged the completeness of Northback’s water licence information after the sponsor responded.,B088|B090,Carney
+B,E-9b40d83844c3,GRM,2026-11-30,judicial,The federal docket records corrections to the 2024 reasons or decision. Their substance is unverified here.,B048,Carney
+B,E-cdaebfafb94c,GRM,2026-12-02,judicial,"The court recorded acknowledgment of receipt of corrections, an administrative entry only.",B117,Carney
+I,E-6ef0abd84c5f,HYO,2014-10-17,policy,The chair of Ontario’s advisory council proposed retaining the transmission business and reducing ownership in distribution and Hydro One Brampton.,I001,pre-period
+I,E-b12062295f0f,HYO,2015-04-11,commercial,The Power Workers’ Union later reported agreeing with the government and employers on a compensation framework with a fallback if an offering did not proceed.,I008|I009,pre-period
+I,E-df9cf0c3d194,HYO,2015-04-16,policy,Ontario announced a staged offering of Hydro One with a CAD 4 billion infrastructure earmark. The 2015 budget envisaged selling up to 60%.,I002|I003|I004,pre-period
+I,E-7da26ea4e4c1,HYO,2015-10-29,policy,The Financial Accountability Office reported that the government had not announced a specific timetable for subsequent sales.,I005,pre-period
+I,E-c2fbb5197403,HYO,2015-11-05,commercial,The initial public offering closed with 81.1 million base shares at CAD 20.50 each. Ontario sold existing shares. The parties signed a governance agreement distinguishing investor and management roles.,I010|I011|I012|I056,Trudeau
+I,E-66aa14c70bc3,HYO,2015-11-12,commercial,Ontario reported CAD 1.83 billion gross IPO proceeds after the underwriters exercised their option. The Province retained about 84%.,I013|I014|I056,Trudeau
+I,E-55617e124f74,HYO,2016-04-29,commercial,"After the second offering and its over-allotment closed, Ontario held about 70.1%.",I017|I018,Trudeau
+I,E-71c6cd5253b3,HYO,2016-07-12,commercial,Ontario and First Nations representatives announced an agreement in principle. A collective purchase depended on ratification and the level of participation.,I019|I020|I021|I053|I054|I055,Trudeau
+I,E-45031ebc67a9,HYO,2016-09,judicial,CUPE Ontario reported serving notice of intent in September.,I023,Trudeau
+I,E-2e9ad35a8af6,HYO,2016-12-07,judicial,CUPE Ontario announced the filing of a misfeasance suit. The plaintiffs sought damages and declaratory relief.,I022|I023|I024|I025,Trudeau
+I,E-4d76c90b4045,HYO,2017-05-17,commercial,The final public offering closed at CAD 23.25 per share for 120 million shares. Ontario held 49.9% and said it had exceeded its broad CAD 9 billion objective.,I026|I027|I028|I029,Trudeau
+I,E-d3be41b29c3d,HYO,2017-08-14,judicial,Ontario’s Superior Court struck the claim under Rule 21 and dismissed the action.,I030|I031|I032,Trudeau
+I,E-812e335d11d1,HYO,2017-12,commercial,Ontario sold about 14 million shares to OFN Power Holdings LP. The Province retained about 47.4%. Hydro One received none of the sale proceeds.,I033|I034|I035|I037|I057,Trudeau
+I,E-18bdb8dfa4e0,HYO,2018-02-12,policy,The Financial Accountability Office distinguished cash and non-cash amounts and modelled a financing alternative using provincial debt.,I038|I039|I040|I041|I042|I043|I058,Trudeau
+I,E-16b5f8f54619,HYO,2018-03-19,judicial,The Court of Appeal heard CUPE’s appeal with the other plaintiffs.,I030|I044,Trudeau
+I,E-4f0affd97897,HYO,2018-03-27,judicial,"The Court of Appeal upheld dismissal. The pleaded facts could not support an inference of bad faith. The respondents were entitled to CAD 15,000 in appeal costs.",I045|I046|I047|I059,Trudeau
+I,E-f0bfc2ad1615,HYO,2018-08-15,policy,Ontario announced that the Hydro One Accountability Act provisions required approval by the Management Board of Cabinet for the new compensation framework and future changes.,I048,Trudeau
+I,E-266703c7947b,HYO,2026-02-12,policy,Hydro One’s 2025 annual discussion described a statutory restriction on provincial sales below 40% of a voting class and the Province’s continuing influence over shareholder votes.,I049|I050,Carney
+I,E-5d34cb3fce79,HYO,2026-09-30,commercial,Hydro One reported that the Province held about 47.1% at quarter end. Management used information available on 9 November 2026.,I051|I052,Carney
+B,E-eaf76ae14639,KIG,1989,design,AREVA’s account identifies an earlier mine proposal by Urangesellschaft Canada.,B317,pre-period
+B,E-690d33dcf1fe,KIG,1990-07,regulatory,The previous owner sought indefinite hearing deferral. AREVA’s history also reports local plebiscite opposition in that earlier process.,B318|B319,pre-period
+B,E-f15457c91c53,KIG,1998,commercial,AREVA’s history dates care and maintenance to 1998–2002 after unfavourable economics.,B320,pre-period
+B,E-cc097b688f3d,KIG,2007,design,"Field, engineering and environmental studies resumed.",B316,pre-period
+B,E-f80cfa54726e,KIG,2008-11-25,regulatory,AREVA submitted the proposed Kiggavik and Sissons development. The November document described a 17-year operating life.,B310|B312|B313|B340|B343,pre-period
+B,E-7877c3eab763,KIG,2009-01-16,regulatory,The review board received the planning commission’s positive conformity determination.,B341,pre-period
+B,E-1673fd6ea5b1,KIG,2010-03-02,regulatory,The minister referred the development to the Nunavut Impact Review Board for review under the land claim.,B342,pre-period
+B,E-a22d7b96c9e1,KIG,2011-11,commercial,"An initial feasibility study estimated $2.1 billion in capital costs, as later reported by AREVA. Currency is unlabelled in that passage.",B321|B322,pre-period
+B,E-35eaca7c0da6,KIG,2011-12-22,regulatory,The Board received the draft impact statement. After review it sought a new submission to address deficiencies.,B591|B376,pre-period
+B,E-bcc451380a88,KIG,2012-04-25,regulatory,The Board received the revised draft impact statement.,B592,pre-period
+B,E-a16164c2a477,KIG,2012-05-04,regulatory,The Board found the revised draft complied with the guidelines.,B377,pre-period
+B,E-1b1d8633bcf4,KIG,2014-09,commercial,"AREVA reported the market below the advancement threshold and identified engineering, approvals and market conditions as determinants of timing.",B323|B604,pre-period
+B,E-b6d26c3ea1a1,KIG,2014-09,design,The final assessment fact sheet presented a 12-year production plan with four open pits and one underground mine. The summary elsewhere retained a 14-year life.,B324|B325|B327|B328,pre-period
+B,E-f4a8d4bdcbb5,KIG,2014-10-01,regulatory,The Board received the final impact statement. Its review covered air shipment to Saskatchewan. An earlier marine product transport option had been dropped.,B378|B593|B594,pre-period
+B,E-94062fa356a8,KIG,2015-03,commercial,At hearing AREVA reiterated that the uranium price made the mine uneconomic and could not provide a definite start date.,B365|B366|B379,pre-period
+B,E-a10541cea703,KIG,2015-03-03,regulatory,Final hearings opened in Baker Lake. The Board allowed time for the hunters’ organization but denied its motion to suspend review.,B540|B541|B542|B543|B544|B545,pre-period
+B,E-766fefa360ec,KIG,2015-03-14,regulatory,The Board dismissed Baker Lake Hamlet Council’s request to keep the record open for a plebiscite. The vote question was uncertain.,B546|B547|B550|B606|B375,pre-period
+B,E-5acfd01764af,KIG,2015-05-08,regulatory,"The Board submitted its report against proceeding at that time. Uncertain timing compounded weak baseline data for caribou, fish and marine wildlife.",B539|B600|B373|B374,pre-period
+B,E-ded1f1ea19a8,KIG,2015-07-03,regulatory,AREVA sought rejection of the report and a return to the Board to consider conditions.,B561|B562,pre-period
+B,E-7327b65460f4,KIG,2016-07-14,regulatory,"Responsible federal ministers accepted the adverse determination under section 12.5.7(a), allowing resubmission with better start-date information. The registry filename reflects July 25.",B571|B572|B573|B574|B577|B578|B583,Trudeau
+B,E-b742460701cf,KIG,2017-05-12,commercial,AREVA contested the ministerial reasoning in a letter and reported that late-2016 prices remained far below viable levels. Further water and nuclear licences would have been needed.,B579|B580|B581|B582,Trudeau
+B,E-e755c5c7123f,KIG,2024,commercial,"The joint federal, territorial and Inuit geoscience overview described Orano Canada’s Kiggavik as remaining in care and maintenance.",B586,Trudeau
+B,E-85314c1e6d26,KIG,2026-03-10,commercial,Denison’s 2026 outlook expected JCU to fund its share of expenditures across a portfolio including Kiggavik. No mine-specific amount is isolated there.,B587,Carney
+B,E-d6f39e9f5c17,KIG,2026-11-04,commercial,Denison’s third-quarter report identified JCU’s 33.8118% interest alongside Orano Canada’s 66.1882%. The ownership entry records continuing exposure.,B588|B589|B590,Carney
+C,E-20252568ea96,KIN,2004-08,design,"After Kincardine council endorsed a deep rock vault in April, OPG decided to proceed with a deep geologic repository.",C202|C203,pre-period
+C,E-09adec4bc1df,KIN,2004-10-13,commercial,Kincardine and OPG signed a hosting agreement with inflation-indexed payments and a construction licence condition for one lump sum.,C204|C219,pre-period
+C,E-8d9279887795,KIN,2005-12-02,regulatory,OPG submitted its proposal to the Canadian Nuclear Safety Commission.,C203|C251|C259,pre-period
+C,E-7b9bb6565f89,KIN,2013-08,commercial,The Saugeen Ojibway Nation told the panel of an OPG letter assuring it the proposal would not go ahead without its consent. OPG later described this as a commitment independent of licensing.,C208|C209,pre-period
+C,E-653593b7124b,KIN,2015-05-06,regulatory,The joint panel found significant adverse environmental effects unlikely with mitigation. Federal authorization remained outstanding.,C213|C214,pre-period
+C,E-7aa409a3ea21,KIN,2016-02,regulatory,"The federal minister sought information on alternate locations, cumulative effects and mitigation.",C214,Trudeau
+C,E-980020a14fdf,KIN,2017-01-18,regulatory,The federal agency invited comment on OPG’s additional information.,C215,Trudeau
+C,E-0b89e929f8ea,KIN,2017-08,regulatory,"The minister sought updated analysis of effects on Saugeen Ojibway Nation heritage and connections to the land, accounting for its community process.",C217|C257,Trudeau
+C,E-2f63252e7a1c,KIN,2018-02-14,commercial,A hosting amendment released half the trust money and resumed payments at half the original formula pending a decision.,C220|C221,Trudeau
+C,E-0e361e9b79b3,KIN,2019,commercial,Community engagement sessions preceded a vote on support for the site.,C218,Trudeau
+C,E-687bcd125cbf,KIN,2020-01-31,commercial,Members voted against the proposed permanent solution in the Nation’s territory. OPG later confirmed this led to cancellation at the site.,C223|C226|C227|C233,Trudeau
+C,E-115258a8c148,KIN,2020-02-20,commercial,OPG notified Kincardine that it would terminate the host agreement.,C228|C229,Trudeau
+C,E-310af44d680a,KIN,2020-03-30,commercial,The announced termination of the municipal hosting agreement took effect. Remaining trust money was to return to OPG.,C229|C230,Trudeau
+C,E-f1bf218e2707,KIN,2020-04-30,commercial,"OPG made the final CAD 429,310 host payment to Kincardine.",C230,Trudeau
+C,E-1b827628328e,KIN,2020-06,regulatory,The federal minister accepted OPG’s request to terminate the assessment. The agency inventory records a terminated project.,C231|C232,Trudeau
+C,E-9e96510c2621,KIN,2020-12-31,commercial,"OPG retained its original disposal cost assumptions while considering alternatives, with no adjustment to its asset retirement obligation from the vote.",C233|C234,Trudeau
+C,E-796eb1dab162,KIN,2021-12-31,commercial,"Under the new reference plan, interim storage estimates rose and the new long-term disposal assumption reduced liabilities. The combined nuclear estimate changed across several programs.",C235|C236|C237|C239|C240|C241|C242|C243|C244,Trudeau
+C,E-0f915309e4fe,KIN,2023,policy,Canada accepted a strategy separating low-level disposal by owners from a central repository for intermediate and non-fuel high-level waste. OPG used this assumption in its 2025 accounts.,C247|C249,Trudeau
+C,E-22744f716e38,KIN,2024-11-28,design,Separate used-fuel process. The Nation identified Wabigoon Lake Ojibway Nation and Ignace as NWMO’s selected hosts for used nuclear fuel.,C248|C255,Trudeau
+C,E-0470f4f6b85e,KIN,2026-03-10,commercial,Updated OPG evidence to the Ontario Energy Board described higher variable waste rates among several cost changes and the treatment of the 2021 adjustments in regulated accounts.,C239|C240|C245|C246,Carney
+C,E-b989dd8fb634,KIN,2026-04-24,design,"For a separate second repository, the Nuclear Waste Management Organization reported consultations and expected site selection to start around 2028.",C249|C250,Carney
+D,E-bc59f7c61f8f,KXL,2008-07-16,commercial,TransCanada announced an expansion from Hardisty to Port Arthur with one cross-border estimate.,D101,pre-period
+D,E-aebe001722aa,KXL,2008-07-18,regulatory,Keystone filed its Canadian project description.,D102,pre-period
+D,E-2ec4ea23b1be,KXL,2009-02-27,regulatory,The NEB received the application for the Canadian portion from Hardisty to the border at Monchy.,D102|D104,pre-period
+D,E-88e78d696eeb,KXL,2009-09-18,regulatory,The Board denied the Sweetgrass and Moosomin adjournment request.,D106|D183,pre-period
+D,E-d94b0811a481,KXL,2010-03-11,regulatory,"The Board issued reasons supporting the project, addressing domestic upgrading, consultation and environmental scope.",D105|D110|D111|D181,pre-period
+D,E-b0c8e18c8b4e,KXL,2010-04-27,regulatory,The Board issued certificate OC-56 following an April 22 Governor in Council direction.,D105,pre-period
+D,E-eaed9b1156a8,KXL,2012-02-27,design,TransCanada separated Cushing to the Gulf Coast from the cross-border permit process.,D112,pre-period
+D,E-2bd6aeb3d178,KXL,2015-11-06,policy,The White House announced a State Department finding against the project on US national interest grounds.,D113,Trudeau
+D,E-a999dc0c239d,KXL,2017-03-23,regulatory,A US presidential permit was issued for border facilities.,D114,Trudeau
+D,E-36787c8acb58,KXL,2018-08-15,judicial,The Montana district court required supplemental environmental analysis of the alternative Nebraska route while leaving the presidential permit in place.,D120,Trudeau
+D,E-53e55697a7a0,KXL,2018-11-08,judicial,The Montana court vacated the 2017 record of decision and enjoined project activities pending additional review and explanation.,D121|D122|D123,Trudeau
+D,E-c20066b11c11,KXL,2018-11-15,judicial,The court entered judgment incorporating the November orders.,D124,Trudeau
+D,E-ce67edf8d5be,KXL,2019-02-15,judicial,The court allowed limited off-route transport and storage by partially staying its injunction.,D125,Trudeau
+D,E-e7b57ced839f,KXL,2019-03-04,construction,"Keystone completed Canadian winter clearing on part of the route, according to its March 18 filing.",D126,Trudeau
+D,E-b0c07627a703,KXL,2019-03-29,regulatory,A replacement US presidential permit expressly superseded the March 2017 permit.,D114,Trudeau
+D,E-1debe6c659a6,KXL,2019-06-06,judicial,The Ninth Circuit found appeals moot and directed vacatur of the judgments and dissolution of injunctions in the earlier permit disputes.,D127,Trudeau
+D,E-1db9dfee90c1,KXL,2020-03-31,commercial,TC Energy committed to construction with Alberta funding and transportation agreements for the Hardisty to Steele City project.,D140|D141|D142|D143|D179,Trudeau
+D,E-27a9f048f07d,KXL,2020-04,construction,"Construction began, according to the sponsor.",D144|D145,Trudeau
+D,E-92c7de859fab,KXL,2020-04-15,judicial,In separate US water-crossing litigation the district court vacated Nationwide Permit 12 pending consultation.,D132|D133,Trudeau
+D,E-23043c1f94dd,KXL,2020-05-11,judicial,The court limited this remedy to construction of new oil and gas pipelines after considering the plaintiffs’ narrower proposal.,D134|D135,Trudeau
+D,E-77f477be32dd,KXL,2020-07-06,judicial,The US Supreme Court stayed the amended relief pending appeal with an express exception for Keystone XL.,D137|D175,Trudeau
+D,E-d6470132c439,KXL,2020-07-30,regulatory,TC Energy reported plans to pursue other authorizations for US wetland and waterbody crossings.,D144,Trudeau
+D,E-2b6cd2e26452,KXL,2020-10-16,judicial,The court declined preliminary relief to Rosebud and Fort Belknap on the border segment. The applicants had not established irreparable harm.,D130,Trudeau
+D,E-b3bc0767b05c,KXL,2020-10-29,commercial,TC Energy continued to forecast service in 2023.,D145,Trudeau
+D,E-e74f42d7ef20,KXL,2020-11-17,commercial,TC Energy and Natural Law Energy announced an agreement to invest contingent on financing.,D147|D148|D149,Trudeau
+D,E-75d55f5db304,KXL,2020-12,construction,The CER later reported approximately 150 km installed in Canada by year end.,D158,Trudeau
+D,E-29be5ca786be,KXL,2021-01-20,commercial,TC Energy announced suspension in anticipation of revocation and subsequently confirmed the suspension and cessation of cost capitalization.,D155|D156,Trudeau
+D,E-4e238872fa54,KXL,2021-01-20,policy,"US Executive Order 13990 revoked the 2019 permit on national interest grounds, citing climate leadership.",D177|D153|D154,Trudeau
+D,E-bf4b4bf16b87,KXL,2021-01-25,regulatory,The Canadian regulator confirmed its oversight would continue.,D159,Trudeau
+D,E-a04e3856e4ce,KXL,2021-05-07,commercial,By this reporting date TC Energy and Alberta had formally agreed to suspend the project.,D172,Trudeau
+D,E-8c3d2c8fe1d2,KXL,2021-05-17,judicial,"Following a stipulation, the Montana court dismissed the Rosebud and Fort Belknap dispute without prejudice.",D131,Trudeau
+D,E-44406ce39af2,KXL,2021-06-09,commercial,TC Energy announced termination after consulting Alberta. The partners reached an exit agreement.,D157|D163,Trudeau
+D,E-6bb1996a5aa2,KXL,2021-06-16,commercial,Alberta Petroleum Marketing Commission (APMC) funded debt guarantee cancellation payments in exchange for Class C interests.,D163|D174,Trudeau
+D,E-ed09a3cd6dd4,KXL,2021-08-11,judicial,The Ninth Circuit found the nationwide permit appeals moot after replacement of the underlying permit.,D138,Trudeau
+D,E-aed49c545620,KXL,2022-07-15,judicial,The district court declined to vacate its April and May 2020 water-crossing rulings.,D139,Trudeau
+D,E-be6e210b858b,KXL,2022-09-27,judicial,The district court recorded moot dismissal and vacatur of the 2018 judgment in file 4:17-cv-00029.,D128,Trudeau
+D,E-483dcc0b7cc8,KXL,2024-11-01,regulatory,The CER records the change of corporate name to South Bow.,D166,Trudeau
+D,E-ac4986f289aa,KXL,2026-03-31,commercial,APMC reported continuing liquidation and financing costs for the former project at fiscal year end.,D164|D165|D178,Carney
+D,E-f36f05d3ac7e,KXL,2026-04-30,regulatory,The White House granted a separate permit to Bridger Pipeline Expansion LLC for border facilities for the proposed new connection.,D167|D170,Carney
+D,E-39e5e4facef2,KXL,2026-05-29,commercial,South Bow announced open season results and continued development of Prairie Connector toward an investment decision.,D168,Carney
+D,E-5a19aa977bf7,KXL,2026-06,design,Prairie Connector would combine new Canadian pipe with some formerly installed pipe and connect to Bridger downstream.,D169|D170|D186,Carney
+D,E-d3d1dfb612f1,KXL,2026-11-04,commercial,South Bow reported Prairie Connector and Liberty Bridge advancing toward a targeted mid-2027 final investment decision.,D171,Carney
+F,E-3065d62a18ea,MGP,2010-12,regulatory,NEB finds the original project in the public interest,F046,pre-period
+F,E-574459e9c7ba,MGP,2015-11-09,regulatory,Interim extension for the pipeline and part of the gathering system,F047,Trudeau
+F,E-6db4d6c2f4a4,MGP,2016-06-02,regulatory,Board decides to grant sunset extensions through 2022 subject to required approvals for the pipeline,F052|F053|F054|F055,Trudeau
+F,E-f46aa71991ab,MGP,2016-09-23,policy,Governor in Council approves amending order,F056,Trudeau
+F,E-05ac8b83ee2f,MGP,2016-09-26,regulatory,Board transmits order extending the pipeline deadline to December 31 2022,F057,Trudeau
+F,E-6f00fd9b921a,MGP,2017,commercial,Imperial decides to stop at this time and writes down its interest,F067|F068|F069,Trudeau
+F,E-8d633eb05ebe,MGP,2017-12-28,commercial,Alberta records joint venture dissolution. Specific date rests on the registry,F066,Trudeau
+J,E-9adc6b168124,MMT,2011,commercial,"Minnesota Power signed a long-term purchase agreement, later identified as an early driver of the proposed interconnection.",J151|J159|J199,pre-period
+J,E-200a1f0cbee5,MMT,2013-04-17,policy,"Manitoba directed a provincial review of the preferred plan, including the proposed Dorsey line and two generating projects.",J152,pre-period
+J,E-c349583d4de0,MMT,2013-06,design,Public engagement began before formal route open houses.,J282,pre-period
+J,E-6e4e4a6d52bf,MMT,2013-08-16,regulatory,Manitoba Hydro filed its development plan business case with the Manitoba Public Utilities Board.,J153,pre-period
+J,E-7e21f484d399,MMT,2013-11,design,"The utility presented possible border crossings, an estimated CAD 350 million cost and 2020 service target. The provincial designation order was issued November 6.",J154|J155|J170,pre-period
+J,E-6d18be5f7598,MMT,2014-06-20,regulatory,"The Manitoba Public Utilities Board recommended the interconnection and Keeyask, while recommending against Conawapa. It separated the two national segments.",J156|J157|J269,pre-period
+J,E-53c56eb6279d,MMT,2014-11-21,regulatory,Manitoba Hydro filed an Environment Act proposal.,J270,pre-period
+J,E-cfacf603f435,MMT,2015-05-13,regulatory,SaskPower signalled support after reviewing potential network impacts.,J158,pre-period
+J,E-59238a6c7423,MMT,2015-07,regulatory,Provincial Crown consultation began.,J272,pre-period
+J,E-357cf4c98d1f,MMT,2015-09-22,regulatory,Manitoba Hydro filed the provincial impact statement including construction employment estimates.,J271|J163|J164|J165,pre-period
+J,E-e5dacfabceee,MMT,2015-10-08,regulatory,"The federal project description forecast summer 2017 construction and May 31, 2020 service.",J159|J160|J161,pre-period
+J,E-8acc66fea7ed,MMT,2016-12-16,regulatory,The utility applied to the National Energy Board for approval of the new line and associated changes.,J161|J286,Trudeau
+J,E-04a7cc4f4fdd,MMT,2017-01-19,regulatory,The Manitoba Métis Federation filed concerns with the National Energy Board.,J161,Trudeau
+J,E-d1093215eebf,MMT,2017-09,regulatory,The Manitoba Clean Environment Commission recommended a Class 3 licence with conditions.,J169|J204,Trudeau
+J,E-fa5cda46734a,MMT,2017-12-15,regulatory,Federal Cabinet designated the project for a certificate process.,J170,Trudeau
+J,E-525bbbc8ce35,MMT,2018-02-16,regulatory,"Shoal Lake #40 sought additional time, citing consultation with members, technical preparation and unresolved participant funding.",J171|J289,Trudeau
+J,E-3f315b176c76,MMT,2018-03-05,regulatory,Ruling 5 revised information-request deadlines. Oral traditional evidence moved from May 23 to June 4 and the oral hearing from May 28 to June 18.,J173|J174|J289,Trudeau
+J,E-14eab3160830,MMT,2018-03-21,policy,Manitoba authorized a directive telling the utility to refrain from proceeding with the agreement with the Manitoba Métis Federation at that time. Procurement and specified mitigation arrangements were excepted.,J304|J182|J305,Trudeau
+J,E-8cf73e61183f,MMT,2018-04-18,regulatory,Ruling 6 denied a separate coalition adjournment motion after four First Nations supported postponement and Peguis argued for continuing.,J175|J176|J177|J178|J179,Trudeau
+J,E-9c341389221d,MMT,2018-06,regulatory,The Board heard evidence and arguments. Shoal Lake sought refusal or deferral and the Manitoba Métis Federation sought implementation or comparable accommodation before approval.,J181|J182|J183|J266,Trudeau
+J,E-c500f9e9778b,MMT,2018-11-15,regulatory,"The National Energy Board found economic need and approved subject to 28 conditions and federal Cabinet approval. Its record scheduled commissioning for May 29, 2020.",J184|J185|J186|J195|J196|J200,Trudeau
+J,E-4794e7ebfcba,MMT,2019-04-04,regulatory,Manitoba issued Environment Act Licence 3288. The minister declined a proposed visual screening condition on feasibility grounds.,J203|J204,Trudeau
+J,E-97a2ce036f7d,MMT,2019-06-05,regulatory,The regulator dates the Natural Resources Canada proposal to June 5. Its June 4 letter cited Indigenous consultation and Federal Court of Appeal guidance in Tsleil-Waututh Nation in proposing five amendments.,J301|J302,Trudeau
+J,E-7c32567387d3,MMT,2019-06-13,regulatory,Federal Cabinet approved issuance and changed conditions in P.C. 2019-784.,J205,Trudeau
+J,E-19962cb06882,MMT,2019-06-18,regulatory,Certificate EC-059 authorized construction and operation with conditions including implementation and tracking of Indigenous commitments.,J206|J207|J208|J266,Trudeau
+J,E-7b92a67235b3,MMT,2019-07-23,regulatory,The Manitoba Métis Federation raised non-compliance allegations about commitments and the tracking table.,J208|J222,Trudeau
+J,E-e5a371544b0a,MMT,2019-08,construction,The monitoring committee hired four Indigenous monitors. The August 23–31 progress report records foundation installation and tower work before the September start used in a later summary.,J209|J211|J213,Trudeau
+J,E-c2d9e7acc927,MMT,2019-09-05,regulatory,The Manitoba Métis Federation sought a halt pending an answer to compliance concerns.,J215,Trudeau
+J,E-b92baffc96ab,MMT,2019-09-06,commercial,The updated commitment table specified separate First Nation and Métis components within the Indigenous tender requirement.,J216,Trudeau
+J,E-0a179fa240b7,MMT,2019-10-10,regulatory,The new federal regulator accepted two additional submissions outside the initial process and gave Manitoba Hydro a final right of reply.,J217,Trudeau
+J,E-28d6344b3489,MMT,2020-01-08,regulatory,Community representatives sought additional time to review Crown land offsets with leadership.,J219,Trudeau
+J,E-6f5393acee2c,MMT,2020-01-24,regulatory,Manitoba Hydro requested more time for the land plan while retaining the service target.,J219|J220,Trudeau
+J,E-a189c74fdb7e,MMT,2020-03-30,policy,The utility described a provincial pandemic priority designation and changes to consultation methods while retaining June 1 service plans.,J275,Trudeau
+J,E-b1ed6ed2d6bf,MMT,2020-04-15,construction,Manitoba Hydro’s monitoring report dates construction completion to April 15.,J211,Trudeau
+J,E-edd0e22b99fd,MMT,2020-05-07,regulatory,The commission moved the land plan deadline from before operations to August 31 to permit more consultation while allowing the proposed service start.,J220|J221,Trudeau
+J,E-b7d398ca3427,MMT,2020-05-21,judicial,"Following a Manitoba court ruling on review of the provincial directive, the commission invited submissions on the implications for certificate compliance.",J305|J226,Trudeau
+J,E-ff8c36f436d4,MMT,2020-06-01,commercial,The line entered partial service. The US transmission rights fee period also began in June.,J212|J265,Trudeau
+J,E-2577293b8064,MMT,2020-06-04,regulatory,The Manitoba Métis Federation applied for enforcement or suspension of the certificate.,J222,Trudeau
+J,E-2c1913ae4450,MMT,2020-07-15,regulatory,"Sagkeeng Anicinabe First Nation questioned the revised offset area, trust funding and process for selecting land.",J223,Trudeau
+J,E-6a16f329b51b,MMT,2020-08-11,regulatory,The commission found compliance with conditions 3 and 15. The table addressed the tender issue. The disputed agreements fell outside those conditions and suspension was denied.,J225|J226|J227|J268,Trudeau
+J,E-f970ca6661c4,MMT,2020-08-31,regulatory,The utility filed its Crown Land Offset Measures Plan.,J229,Trudeau
+J,E-527f103bc36e,MMT,2020-10-01,regulatory,The Manitoba Métis Federation disputed the adequacy of the Crown land and wetland plans.,J228,Trudeau
+J,E-dae8de1f4e88,MMT,2020-11-01,commercial,"The project, including station upgrades, entered full service.",J212|J290,Trudeau
+J,E-1de3734febe9,MMT,2020-12-02,regulatory,Manitoba Hydro filed an updated land plan in response to an information request.,J229,Trudeau
+J,E-965995ee3ccf,MMT,2021-05-28,regulatory,"The commission accepted compliance with both offset plan conditions. Indigenous feedback had influenced land selection, compensation methodology and review funding.",J230|J231|J232|J233|J234|J235|J288,Trudeau
+J,E-0ec3844179e4,MMT,2021-09-23,commercial,Manitoba Hydro linked higher export revenue to contracts enabled by both Keeyask and the line and identified offsetting costs of the line entering service.,J236|J276,Trudeau
+J,E-d269fcd9f932,MMT,2022,commercial,Manitoba Hydro established the Crown land trust and transferred initial funding.,J260|J278,Trudeau
+J,E-2fd1a8ffec10,MMT,2023-01-13,commercial,"An employment and economy memorandum reported construction labour, purchases and estimated taxes for January 2019 through October 2020.",J239|J241|J246|J249|J253|J255,Trudeau
+J,E-25af7c7162ee,MMT,2023-03-31,commercial,The utility reported further capital expenditures on the project during fiscal 2022/23.,J238,Trudeau
+J,E-7ac27fa8fb7f,MMT,2023-08-03,commercial,The Manitoba Métis Federation and Manitoba Hydro announced a wider Revitalization Agreement on existing development effects and future processes.,J256|J257|J281,Trudeau
+J,E-5bf295d06667,MMT,2026-01-31,regulatory,"The fifth environmental monitoring report confirmed continued operation, described issues raised by monitors and documented seasonal follow-up.",J214|J277|J290,Carney
+J,E-6adbd31543a9,MMT,2026-03-31,commercial,The financial statements continued to identify transmission rights obligations for the US Great Northern line through May 2040.,J265,Carney
+J,E-cbc99f7356c6,MMT,2026-07-31,regulatory,The monitoring committee report recorded trust purchases and a conditional third offer. Closing that purchase and transfer to Crown land were unverified.,J261|J262|J279|J280,Carney
+J,E-347eb2c554aa,MMT,2026-08-07,regulatory,"The utility filed the July 31 commitment update, including the tender content split and the reference to the Revitalization Agreement.",J257|J258|J259|J281,Carney
+B,E-5a41788740d9,MOR,2003-07-30,design,Pacific Booker disclosed feasibility work at Morrison and Hearne Hill northeast of Smithers.,B380,pre-period
+B,E-a11357aed02e,MOR,2003-09-30,regulatory,British Columbia required an assessment for Pacific Booker’s proposed open pit at Morrison. The company had begun work toward a certificate in 2002.,B381|B382|B796,pre-period
+B,E-6e10e16fb3bc,MOR,2004-08-11,design,"The preliminary study moved from an earlier 18,000 tonnes a day to 25,000, with estimated capital of CAD 175.2 million.",B383|B384,pre-period
+B,E-af05eb83d24e,MOR,2008-11-06,commercial,The company reported an agreement to finance Lake Babine Nation’s participation in the environmental assessment.,B739,pre-period
+B,E-628bd629bcad,MOR,2009-02-27,design,"Pacific Booker announced a 30,000 tonne per day mill and CAD 516.68 million feasibility estimate, including CAD 59.92 million for contingencies.",B385|B386,pre-period
+B,E-7db102232039,MOR,2009-07-14,regulatory,"The federal agency began a comprehensive study, later held pending provincial resolution, according to the provincial office.",B680|B681,pre-period
+B,E-95a5255a9e80,MOR,2009-09-28,regulatory,Pacific Booker submitted its initial provincial application.,B391,pre-period
+B,E-d21709e94211,MOR,2009-10-22,judicial,The company announced discontinuance of a separate proceeding filed in late 2008 against Lake Babine Nation and its former Chief.,B420|B740|B810,pre-period
+B,E-a0ff82bcd0df,MOR,2009-10-27,regulatory,The provincial office found information missing under the terms of reference.,B392,pre-period
+B,E-50220cf2a8b6,MOR,2010-05-28,regulatory,Pacific Booker resubmitted its provincial application.,B393,pre-period
+B,E-1a25746ace81,MOR,2010-06-28,regulatory,The provincial office accepted the application. The 180-day review began on July 12.,B394,pre-period
+B,E-8bbe2ed7a72c,MOR,2010-10-28,regulatory,"At the sponsor’s request, the province stopped the review clock to allow responses to technical concerns.",B395|B400|B807,pre-period
+B,E-ae26bda426b4,MOR,2011-07-13,design,The review response included a proposed move of the overburden stockpile off Morrison Point at Lake Babine Nation’s request. The revised location was 700 metres inland.,B419|B403|B402|B401|B791,pre-period
+B,E-9ca693b8d31b,MOR,2011-07-27,regulatory,Review resumed on day 109 following supplemental information.,B396,pre-period
+B,E-f68ac8555e0b,MOR,2011-08-25,regulatory,The province paused the review again until September 1 at the sponsor’s request.,B397,pre-period
+B,E-864580a161d2,MOR,2011-09-29,regulatory,The provincial office stopped the clock on day 176 because water and sockeye effects remained unresolved.,B398|B399,pre-period
+B,E-b40b61d7630a,MOR,2012-07-23,commercial,Pacific Booker reported receiving a memorandum of understanding with Lake Babine Nation. The Nation explicitly disputed that any agreement was made.,B428|B429,pre-period
+B,E-e0af879dd221,MOR,2012-08-21,regulatory,The assessment report anticipated no significant adverse effects if mitigation worked. The proposed measures included a geomembrane over 96% of the tailings facility.,B417|B418,pre-period
+B,E-0f69d221ad72,MOR,2012-09-24,regulatory,"Ministers refused the provincial certificate following an executive recommendation that weighed environmental risks, Indigenous opposition and expected economic benefits.",B650|B431|B432|B433|B442|B443,pre-period
+B,E-e33cdfd44c0f,MOR,2012-10-01,regulatory,The public announcement emphasized sockeye and potential long-term provincial liability.,B651|B444|B445,pre-period
+B,E-8aa31b2e847d,MOR,2013-04-03,judicial,Pacific Booker petitioned for judicial review.,B652,pre-period
+B,E-2dbd77bd9c5a,MOR,2013-12-09,judicial,The Supreme Court of British Columbia quashed the refusal on procedural fairness grounds and remitted the application. It allowed the proponent and interveners to respond.,B438|B439|B440|B441,pre-period
+B,E-4f77c555b99a,MOR,2014-03-28,regulatory,"The provincial office granted the Ministry of Environment’s request for two additional weeks for working group submissions, to April 25.",B446|B447,pre-period
+B,E-caa1e7fa5f49,MOR,2014-05-20,regulatory,The office extended the proponent’s reply deadline by three days to May 23.,B448|B449,pre-period
+B,E-4dab8bc8cecf,MOR,2014-07-04,regulatory,The application returned to the ministers for reconsideration.,B653,pre-period
+B,E-100564cdba63,MOR,2014-08-18,regulatory,The Minister of Environment suspended review pending independent examination of the Mount Polley tailings dam breach.,B654|B663,pre-period
+B,E-3d645d2fd3fd,MOR,2015-06-09,regulatory,The minister lifted that suspension after receiving submissions on the Mount Polley findings.,B655|B665|B666|B667|B808,pre-period
+B,E-af1a999fd2b4,MOR,2015-06-12,regulatory,The executive director referred the application again.,B664,pre-period
+B,E-cb32378e4068,MOR,2015-07-07,regulatory,"Ministers ordered further work on water quality, salmon, tailings alternatives and potential effects on rights. The three-year period for information depended on approval of supplemental requirements.",B656|B657|B658|B659|B660|B661|B662|B670|B671,pre-period
+B,E-2857ef64d305,MOR,2015-12-23,regulatory,"Pacific Booker submitted its first draft supplemental information requirements, later found inadequate.",B710|B711,Trudeau
+B,E-104ba288cf38,MOR,2019-04-04,regulatory,A second draft also failed the provincial review.,B710|B711,Trudeau
+B,E-086810de21a4,MOR,2019-07-24,regulatory,Pacific Booker announced a one-year mining lease despite reported objections. The lease did not authorize production.,B741|B742|B743,Trudeau
+B,E-4425921d75e0,MOR,2019-08-13,regulatory,British Columbia reports that Canada notified the sponsor of termination of the federal assessment under transition provisions. The same proposal would require a new description and federal assessment.,B725|B682|B683,Trudeau
+B,E-1876888250a0,MOR,2019-08-21,regulatory,The sponsor indicated interest in submitting a new federal description. Filing date unverified.,B684,Trudeau
+B,E-7da978933dfa,MOR,2019-08-29,regulatory,The third formal draft of supplemental requirements was also inadequate according to the province.,B710|B711,Trudeau
+B,E-d63928d25d49,MOR,2019-12-12,regulatory,"The office treated a fourth document as a discussion draft. Further meetings took place on February 12 and 26, 2020.",B678|B679,Trudeau
+B,E-bd552d72357d,MOR,2020-04-17,regulatory,The sponsor initially reported its mining lease extended to the end of 2021. It subsequently acknowledged a misunderstanding.,B744|B745,Trudeau
+B,E-6548b6e0bb4b,MOR,2020-09-03,regulatory,Pacific Booker said it had missed a lease extension request because it misunderstood a COVID-19 order.,B745,Trudeau
+B,E-f9fa99841618,MOR,2020-10-15,regulatory,Pacific Booker linked another draft to resolution of a dispute about describing the project as in the Skeena headwaters.,B689,Trudeau
+B,E-348e97c6e57e,MOR,2020-11-16,regulatory,The sponsor reported reinstatement of the mining lease.,B746,Trudeau
+B,E-35495b5ffad0,MOR,2021-05-25,regulatory,The sponsor reported that the Chief Gold Commissioner declined to renew the lease but allowed retention of mineral rights.,B747|B748,Trudeau
+B,E-3ebc0f9b76fd,MOR,2021-07-19,regulatory,The sponsor said the three drafts and discussion document addressed the order and preferred rescission. The office concluded a clear work plan was still missing.,B799|B704|B705|B706|B795|B798,Trudeau
+B,E-24e25dae3c5a,MOR,2021-11-23,policy,"Lake Babine Nation and the province announced a section 41 collaboration agreement, a step toward negotiating a separate consent arrangement.",B749|B750|B751,Trudeau
+B,E-69076c9b9c9c,MOR,2021-12-02,regulatory,"Ministers rescinded the 2015 order, citing the low prospect of adequate further work and preferences of those responding. The signed order and later reasons support December 2 despite a December 1 reference.",B707|B708|B712|B718|B719|B722|B792,Trudeau
+B,E-75eb37adc297,MOR,2021-12-17,regulatory,"The office resubmitted the 2015 material, together with the earlier reasons, for a certificate decision.",B723|B724|B800|B809,Trudeau
+B,E-22915722a42d,MOR,2022-02-07,regulatory,"A ministerial order extended the decision limit by seven days. Ministers refused the certificate the same day, citing unresolved risks to fish and water, diminished prospects of further assessment and an application over ten years old.",B731|B720|B726|B727|B728|B729,Trudeau
+B,E-8510e81da338,MOR,2022-05-31,commercial,"Pacific Booker authorized financial statements recording CAD 29,836,916 in noncash impairment allowances for the January 31 year end, expressly attributed to the February refusal.",B752|B753|B754|B755|B756|B758,Trudeau
+B,E-1230f06cb004,MOR,2022-07,design,Pacific Booker reported approaching Lake Babine Nation through counsel with ideas for redesign. It reported continued opposition in November.,B765|B766|B767,Trudeau
+B,E-4fb6eda01e61,MOR,2023-05,commercial,The sponsor reported that Lake Babine’s Chief again raised cultural and environmental objections in correspondence.,B768,Trudeau
+B,E-04c7fe0d77e2,MOR,2024-03,design,The sponsor offered design changes and priority employment in outreach to the Nation.,B769|B776,Trudeau
+B,E-db832192bcd8,MOR,2024-05-13,commercial,Pacific Booker publicly contemplated legal remedies. Management later reported postponement. No new filing established by those statements.,B778|B771,Trudeau
+B,E-4c7573723c8b,MOR,2025-03,commercial,Pacific Booker reported a meeting between its chief executive and the Lake Babine Chief.,B772,boundary
+B,E-e71dfb9d32b3,MOR,2025-10-22,design,Pacific Booker disclosed analysis of existing core samples.,B779,Carney
+B,E-7b2184f6ab28,MOR,2026-03,commercial,Management later reported losing contact with Lake Babine counterparts during February and March.,B773,Carney
+B,E-59b5f7e4ab04,MOR,2026-04,commercial,"Management reported recording the Morrison claim through May 25, 2027.",B774,Carney
+B,E-01dc0d2fa9e3,MOR,2026-05-22,design,The sponsor retained Tetra Tech for technical review and data compilation.,B780,Carney
+B,E-c657d6fce973,MOR,2026-06-08,commercial,Pacific Booker confirmed termination of American Eagle Gold’s unsolicited bid.,B781,Carney
+B,E-00506cec3f17,MOR,2026-07-31,commercial,"The interim note showed CAD 173,957 in exploration and evaluation additions over six months and a CAD 741,358 closing balance, with a separate CAD 70,000 contiguous claim.",B761|B762|B763|B764,Carney
+B,E-b50aa47d1b5e,MOR,2026-08-21,design,"Pacific Booker retained Tetra Tech for an updated pre-feasibility study covering tailings, water and costs. Completion in early 2027 was a forecast.",B782|B783|B784,Carney
+B,E-ce65d0f62696,MOR,2026-11-09,commercial,"Pacific Booker announced a placement intended partly for Morrison and partly for general corporate purposes, subject to final exchange approval.",B785|B786,Carney
+B,E-9a555e521ca5,MOR,2026-12-09,commercial,The new chief executive pledged to rebuild trust with Lake Babine Nation.,B787,Carney
+B,E-c8f8f2dd8aa7,MOR,2026-12-14,commercial,In an officer appointment announcement the sponsor still described Morrison as undeveloped and a focus for advancement.,B788|B789,Carney
+B,E-32c41163fc69,MR2,2012-12-03,regulatory,Federal approval announcement for the original 18 million tonne per year proposal. This antedates Phase 2.,B120|B134|B194,pre-period
+B,E-b86e9e0956b3,MR2,2014-05-28,regulatory,Certificate 005 amendment 001 reflected the Early Revenue Phase. Date follows the amendment schedule.,B121,pre-period
+B,E-4f2781e73063,MR2,2014-10-29,design,Baffinland proposed a Phase 2 modification initially relying on more trucking.,B135|B137,pre-period
+B,E-cc916bd63105,MR2,2015,commercial,Baffinland reports operations began under the Early Revenue Phase.,B461,boundary
+B,E-8c54f60e65a0,MR2,2015-08-27,regulatory,The Nunavut Impact Review Board treated Phase 2 as linked to certificate 005.,B136,pre-period
+B,E-24241ab90e6e,MR2,2016-02,design,Baffinland advised the Board of its preference for a new North Railway in place of expanded trucking.,B137,Trudeau
+B,E-f350bddbfd51,MR2,2016-12-19,regulatory,The railway change led to further consideration by the Nunavut Planning Commission.,B138,Trudeau
+B,E-edcea5928a1b,MR2,2018-05-29,regulatory,The Commission referred the railway proposal to the Board. The revised design included 110 km of railway to Milne Port.,B139|B141,Trudeau
+B,E-aece0b76e67f,MR2,2018-06-11,regulatory,The Board confirmed reconsideration of certificate terms under section 12.8.2 of the Nunavut Agreement and federal legislation.,B140,Trudeau
+B,E-c0fc0edfa058,MR2,2018-08,design,The socio-economic assessment modelled a distinct Canadian capital component for the northern expansion to 12 million tonnes annually. Its scenario assumed 2018–2021 investment.,B199|B200|B201|B208,Trudeau
+B,E-7da86d9802c8,MR2,2018-10-12,regulatory,The Board accepted the impact statement.,B150,Trudeau
+B,E-e0615955d0bd,MR2,2018-10-30,regulatory,Certificate amendment 002 implemented the separate temporary production increase to 6 million tonnes per year through 2019.,B122|B132|B474,Trudeau
+B,E-0bbc69aacf1d,MR2,2019-11,design,Baffinland confirmed Route 3 as its preferred deviation near km 67 after consideration of alternatives. It said community engagement changed the design.,B177|B178|B179|B145|B146,Trudeau
+B,E-a3b5110b57e9,MR2,2019-11-03,regulatory,The Board declined to admit a financing circular requested by Oceans North. It considered future expansion plans irrelevant to the defined proposal.,B462|B463|B471,Trudeau
+B,E-37e03bfe3209,MR2,2019-11-05,regulatory,The Board granted the Igloolik Working Group motion to keep the record open for community submissions on a timetable proposed by Baffinland.,B464|B465,Trudeau
+B,E-c2d5697f93a4,MR2,2019-11-06,regulatory,Following NTI’s motion the Board adjourned the hearing and cancelled the Pond Inlet roundtable. It sought submissions on duration. This displaced the earlier timetable.,B466|B467|B172,Trudeau
+B,E-8acdf439e822,MR2,2019-12-16,regulatory,"The Board directed a suspension for at least several months, added a technical meeting and required a further pre-hearing conference. It set no fixed resumption date.",B171|B173|B174|B175|B176|B506,Trudeau
+B,E-dd719650c49a,MR2,2020,commercial,QIA and Baffinland notified the Board of the Inuit Certainty Agreement. QIA later distinguished the agreement from endorsement of the proposed expansion.,B158|B159,Trudeau
+B,E-eaffc210e1bb,MR2,2020-01-06,design,Baffinland documented preferred Route 3 and its rejection of Route 2 on technical grounds. The revised design also reduced Tote Road level crossings from ten to eight.,B178|B179|B143|B144,Trudeau
+B,E-bbf2360ddd25,MR2,2020-03-17,regulatory,The Board paused assessment because of public health constraints.,B151,Trudeau
+B,E-a4c54f950e37,MR2,2020-06-18,regulatory,Amendment 003 extended the temporary production increase through 2021.,B123|B475,Trudeau
+B,E-c7fe6509be18,MR2,2020-08-24,regulatory,The Board declined the sponsor’s request to resume on 30 October 2020.,B180,Trudeau
+B,E-dd80c7675d19,MR2,2020-12-09,commercial,Nunavut Iron Ore agreed to a six-million wet tonne pre-sale with Glencore. Up to USD 300 million of prepayments depended on rail milestones.,B638|B641|B649|B481,Trudeau
+B,E-b895e2345b62,MR2,2021-01-15,regulatory,"The Board dismissed adjournment motions by the Mittimatalik hunters’ organization and Clyde River, keeping the January hearing schedule.",B156|B472|B504,Trudeau
+B,E-0187a237374d,MR2,2021-01-25,regulatory,Public hearing resumed and ran through 6 February.,B152,Trudeau
+B,E-1d56507abe93,MR2,2021-04-15,regulatory,The Chief Public Health Officer suspended the April hearing session.,B153,Trudeau
+B,E-b42e3d090654,MR2,2021-11-01,regulatory,The final hearing session opened and ran through 6 November.,B154,Trudeau
+B,E-80aa8e0dbcfa,MR2,2021-11-30,regulatory,"The Board admitted employee statements from the union video, excluded narration and associated images, and adjusted the schedule for transboundary materials.",B226|B227|B228|B229,Trudeau
+B,E-a129c167ece4,MR2,2022-01-24,design,"The sponsor’s closing position specified 12 million tonnes per year north with limited make-up flexibility, and a cap of 168 ore carriers per season.",B209|B210|B148|B149,Trudeau
+B,E-7308f7e9b0d5,MR2,2022-01-28,regulatory,The Board closed the public hearing record.,B182,Trudeau
+B,E-6b5c122dab2b,MR2,2022-02-04,regulatory,The Board advised of a 60-day extension for decision-making and reporting owing in part to the extent and complexity of the record.,B155|B502,Trudeau
+B,E-f6cae68a1331,MR2,2022-05-13,regulatory,"The Board recommended against proceeding at that time. It lacked confidence in mitigation and identified risks to Inuit harvesting, culture, land use and food security.",B162|B163|B164,Trudeau
+B,E-e8a87da50256,MR2,2022-07-11,regulatory,"Responsible ministers extended their own decision timeline by 90 days, citing parallel review of the separate production renewal, summer capacity and consultation.",B183|B184|B185,Trudeau
+B,E-0fbabd296944,MR2,2022-10-04,regulatory,The separate production renewal was approved through 2022. Ministers varied three conditions and added five after further consultation.,B124|B197|B509,Trudeau
+B,E-a57a6915881e,MR2,2022-11-03,regulatory,"Amendment 004 implemented the production renewal, including conditions 185–189.",B125|B197,Trudeau
+B,E-a45bd2da6d7d,MR2,2022-11-16,regulatory,Federal ministers accepted the recommendation against Phase 2 under paragraph 112(6)(a) and maintained the current certificate. A new assessment was contemplated for changes.,B186|B187|B190|B193,Trudeau
+B,E-134b54304198,MR2,2023-03,commercial,"Nunavut Iron Ore deferred delivery under the pre-sale agreement, triggering restrictions on additional debt and dividends.",B646|B647,Trudeau
+B,E-92a82f136607,MR2,2023-10-17,regulatory,Federal ministers approved the separate Sustaining Operations Proposal.,B126,Trudeau
+B,E-64c9e413c480,MR2,2023-11-17,regulatory,Amendment 005 allowed 6 million tonnes per year through 2024 and limited additional shipping of stranded ore in 2023 and 2024.,B127|B128|B129,Trudeau
+B,E-6e621d591d7d,MR2,2024,commercial,The debtors subsequently reported a workforce reduction of more than 20% as one of several cost measures. No specific cause isolated.,B497,Trudeau
+B,E-365cb093b18d,MR2,2024-06,regulatory,"Baffinland proposed continuing 6 million tonnes per year of northern transport up to 2030 under Sustaining Operations Proposal 2, with possible extension to 2032 if Steensby was delayed.",B617|B624|B625|B626,Trudeau
+B,E-851a63d5b7f7,MR2,2024-08-19,regulatory,The Board commenced technical review of the Sustaining Operations Proposal 2 addendum.,B627,Trudeau
+B,E-d30c71ebdf9f,MR2,2024-10-02,regulatory,Baffinland filed responses to information requests on the separate sustaining application.,B637|B635|B636,Trudeau
+B,E-d762d570967c,MR2,2024-10-03,regulatory,At Baffinland’s request the Board suspended assessment of Sustaining Operations Proposal 2. It specified 3 October 2027 as the deadline to request resumption before statutory termination.,B628|B629|B630,Trudeau
+B,E-9d49b89089e7,MR2,2025-01-01,regulatory,Amendment 005 provided for reversion to 4.2 million tonnes annually for both trucking and shipping after 2024 unless further modified. The 2026 affidavit confirms that limit.,B130|B131|B487|B618,Trudeau
+B,E-10678e4bd83b,MR2,2025-10-09,commercial,"Baffinland reports the end of the 2025 shipping season, 49 ore carriers and 4.34 million dry metric tonnes shipped.",B451|B452|B453|B610,Carney
+B,E-1fbe41199a11,MR2,2025-12-31,commercial,Consolidated notes show USD 50 million advanced and rail milestones unmet for the remaining USD 250 million. The 2026 affidavit attributes cancellation of that tranche to rejection.,B641|B642|B643|B639|B640|B481,Carney
+B,E-4a39db4b01a2,MR2,2026-01-29,commercial,"Baffinland announced key authorizations for the separate Steensby development, with construction intent conditional on finance, plans and contracts.",B454|B455,Carney
+B,E-234fc9dfeb7f,MR2,2026-05-14,commercial,"In sworn evidence the debtors attributed distress to pre-approval Milne commitments and refusal among several causes, and reported insufficient committed capital for the revived southern plan.",B485|B488|B489|B491|B493|B494|B495|B496|B499|B500,Carney
+B,E-14fd6e842da4,MR2,2026-05-15,judicial,The Ontario court granted creditor protection and appointed FTI as monitor.,B456|B476|B501,Carney
+B,E-7c34dd4a00a8,MR2,2026-05-29,commercial,Baffinland reported 4.2 million dry metric tonnes hauled and 4.34 million shipped. It marked both conditions compliant despite the apparent difference from the 4.2 million shipping limit. No regulator determination inferred.,B450|B451|B452|B453|B609|B610|B611|B612|B130|B131|B618,Carney
+B,E-e4b045fb1581,MR2,2026-06-30,commercial,Baffinland confirmed debtor-in-possession financing and reported continued mine and Milne Port operations.,B457,Carney
+B,E-5ebeb359eb3c,MR2,2026-10-14,judicial,The court noted that an agreement with QIA and NTI would require changes to the sale and investment solicitation process.,B479,Carney
+B,E-74dbbc26bf8c,MR2,2026-10-26,judicial,"The court signed the order approving the sale and investment solicitation process, according to the monitor.",B478,Carney
+B,E-d9675ce68d1e,MR2,2026-10-29,judicial,The court authorized execution of a participation agreement. The monitor describes participation and information rights for QIA and NTI.,B477|B480,Carney
+B,E-751327813221,MR2,2026-11-27,commercial,The court-appointed monitor reported that the debtors had reduced Steensby spending to necessary asset preservation.,B458,Carney
+B,E-c55edcaac75f,MR2,2026-12-04,judicial,The court extended the creditor stay through 31 March 2027. It found funding sufficient for operations and proceedings over that period. No transaction completion inferred.,B459|B460,Carney
+B,E-5fa5178a785b,MR2,2026-12-09,regulatory,The Board’s report of its September visit described northern mining and haulage in operation. It described the proposed Steensby infrastructure as still in pre-construction.,B620|B621|B622|B623,Carney
+A,E-f3361a1e45b2,NG,2005-02-02,design,Enbridge described development of the Gateway export line from Edmonton to the BC coast. Its later account traces feasibility work to 1998 and 2002.,A001|A007,pre-period
+A,E-e090375270f6,NG,2005-04-14,commercial,"Enbridge announced a cooperation memorandum for crude supply. The export proposal still had two possible BC ports, Kitimat and Prince Rupert.",A002,pre-period
+A,E-b51da7db23c4,NG,2005-07-07,design,The sponsor announced an open season for a potential return condensate line. Either line remained conditional on shipping commitments and other work.,A003,pre-period
+A,E-05cd117e5ffb,NG,2005-07-28,commercial,"Enbridge disclosed separate standalone costs for the two possible lines, with potential joint savings. Their sum would overstate its joint scenario.",A004|A005|A006,pre-period
+A,E-8d4215381878,NG,2005-11-09,regulatory,Regulator lists the October preliminary package under the November 1 project heading. It describes two lines and a marine terminal near Kitimat.,A007|A008|A009,pre-period
+A,E-33714c748e94,NG,2010-05-27,regulatory,The partnership applied under section 52 of the National Energy Board Act for two lines between Bruderheim and Kitimat and a terminal. Its earliest Q4 2016 service case assumed a Q2 2012 Cabinet decision.,A010|A011|A012|A013|A017,pre-period
+A,E-120d2b3dea45,NG,2013-12-19,regulatory,"The Joint Review Panel recommended certificates subject to 209 conditions. It recorded the sponsor’s later completion target of late 2018, the longer Prince Rupert option and the possibility of the oil line proceeding alone.",A014|A015|A016|A018,pre-period
+A,E-0a84254c1837,NG,2014-01-17,judicial,Four judicial review applications against the report were filed. Gitga’at filed a fifth on January 20.,A028|A051|A052|A053|A054|A055,pre-period
+A,E-d336d1a0da8c,NG,2014-06-17,regulatory,By P.C. 2014-809 the Governor in Council directed issuance of the certificates.,A018|A019|A079,pre-period
+A,E-57defb012523,NG,2014-06-18,regulatory,The Board issued OC-060 and OC-061. Firm transportation agreements covering at least 60% of each line’s stated nominal capacity had to be filed at least six months before construction.,A019|A020|A021,pre-period
+A,E-2f76f6ef4f06,NG,2014-07,judicial,The sponsor reported nine requests for leave to seek review of Cabinet’s order. The substantive notices followed in October.,A270|A029|A042|A043,pre-period
+A,E-2de714ff8794,NG,2014-10-02,judicial,Gitxaala filed for review of the Cabinet order. The eight other applications followed on October 3.,A029|A042|A043|A044|A045|A046|A047|A048|A049|A050,pre-period
+A,E-b18d0313a73d,NG,2014-11-24,judicial,Four certificate appeals were filed on November 24 and 25. These joined the Cabinet and report challenges.,A025|A030|A056|A057|A058|A059,pre-period
+A,E-56777b99e785,NG,2015-12-21,commercial,"The sponsor reported funding support and outstanding appeals, with no firm shipping agreements or execution date.",A022,Trudeau
+A,E-ab2d85b04aae,NG,2016-01-13,judicial,In Coastal First Nations the BC Supreme Court set aside part of the equivalency agreement. Ministers had to exercise provincial certificate powers and consult Gitga’at. The court rejected a provincial veto.,A093|A094|A095,Trudeau
+A,E-a0fbde02a2cf,NG,2016-02-19,commercial,"Enbridge reported that its criteria for commercial security had not been met. It anticipated higher costs for terrain, excavation, labour, conditions and other reasons. Potential shippers were funding about half of spending to date.",A265|A266|A267|A268|A269,Trudeau
+A,E-df4ace771ada,NG,2016-05-06,regulatory,"Northern Gateway and Aboriginal Equity Partners requested three more years to start construction, to December 31, 2019. They cited the BC certificate process, litigation and uncertainty over north coast tanker policy.",A062|A063|A064|A072|A078|A096,Trudeau
+A,E-09c036daf529,NG,2016-05-25,regulatory,The Board treated the extension as a section 21 variance requiring Cabinet approval and invited public comment.,A072|A073,Trudeau
+A,E-545ed64f4225,NG,2016-06-20,commercial,The sponsor said final shipper obligations depended on regulatory approvals and the end of appeals. No firm agreements had been signed. British Columbia approval remained outstanding and participants continued funding.,A020|A021|A023|A024|A078,Trudeau
+A,E-6fe2fd9abee2,NG,2016-06-23,judicial,The Federal Court of Appeal majority quashed P.C. 2014-809 and both certificates for inadequate Phase IV consultation. Cabinet could decide afresh. The court dismissed all five challenges to the panel report. One judge dissented.,A025|A031|A036|A037|A038|A039|A040|A041|A060|A091|A092,Trudeau
+A,E-9e3f5a7cbeed,NG,2016-06-30,judicial,The court released the June 23 judgment. The Board expressly used June 30 as the release date.,A060|A077,Trudeau
+A,E-6dfa17ef5eb5,NG,2016-07-08,regulatory,The Board suspended the extension and condition reviews indefinitely as a result of the quashing.,A077,Trudeau
+A,E-bd278bae99a3,NG,2016-09-23,regulatory,P.C. 2016-836 extended Cabinet’s redetermination deadline to November 25.,A079,Trudeau
+A,E-95debc4c3697,NG,2016-11-25,regulatory,"P.C. 2016-1047 directed dismissal under section 54. Cabinet cited wildlife effects and tanker spill risks in Douglas Channel, rejected the public interest recommendation and found significant adverse effects unjustified under the Canadian Environmental Assessment Act, 2012.",A079|A080|A081|A082,Trudeau
+A,E-7d0521257a26,NG,2016-12-06,regulatory,"The Board issued rescission orders RO-OC-060 and RO-OC-061, confirmed dismissal, superseded the earlier environmental decision and ended the extension and compliance proceedings.",A083|A084|A097|A098,Trudeau
+A,E-1fd8a92f098d,NG,2017-02-17,commercial,"Enbridge disclosed that the proposal could not proceed as envisioned, that activity was confined to winding down and exploring value preservation, and that it had taken a 2016 impairment after recoveries.",A085|A086|A087|A088,Trudeau
+A,E-b4eb7501b243,NG,2019-02-15,commercial,Enbridge’s 2018 annual filing retrospectively linked the 2016 impairment to the federal direction to dismiss. This is a later confirmation of the same charge.,A089,Trudeau
+A,E-ee3c2f1ab290,NG,2019-06-21,policy,"Parliament’s Oil Tanker Moratorium Act received royal assent. It restricted specified north coast loading, unloading and mooring above a cargo threshold, with exceptions. This subsequent policy is context for possible alternatives.",A090,Trudeau
+C,E-50b62d2d285b,NPU,2014,policy,"After a pipeline leak, Pictou Landing First Nation blocked access. In resolving the dispute the Province agreed to introduce a statutory deadline for ending use of Boat Harbour.",C101|C104|C105,pre-period
+C,E-7bad65b846ea,NPU,2015-05-11,policy,The Boat Harbour Act received assent. Section 3 required use of that facility for mill effluent to end by 31 January 2020 or earlier cessation.,C102|C103|C107,pre-period
+C,E-6ed91d612fe9,NPU,2018-10,commercial,Management later swore it had warned Nova Scotia that the replacement plant would miss the statutory deadline and had begun extension discussions. It expected an extension if it obtained environmental approval.,C176|C177|C178|C191|C192,Trudeau
+C,E-dff830fe3379,NPU,2019-01,design,"The replacement treatment filing assumed mid-March 2019 approval and identified October to December 2020 commissioning, after the statutory limit.",C108|C109|C110|C169,Trudeau
+C,E-7f16cce718c3,NPU,2019-02-07,regulatory,Northern Pulp registered the stand-alone replacement treatment plant and pipeline.,C158|C173,Trudeau
+C,E-c738147a79f4,NPU,2019-03-29,regulatory,The Minister required a focus report on the treatment proposal.,C112,Trudeau
+C,E-af1047e0f9fe,NPU,2019-10-02,regulatory,Northern Pulp submitted its focus report.,C113,Trudeau
+C,E-f4d542560854,NPU,2019-12-17,regulatory,The Minister required a fuller environmental assessment report under s. 18(b). This left approval unresolved.,C120|C121|C122|C170,Trudeau
+C,E-69c7e6fd3ad1,NPU,2019-12-20,policy,The Premier announced that the statutory deadline would stand. The court later confirmed that Nova Scotia declined an extension.,C123|C124,Trudeau
+C,E-d57f2cfc7e21,NPU,2019-12-31,commercial,"The company’s non-consolidated annual statement showed positive operating income before other items, outweighed by net finance expenses.",C193|C194,Trudeau
+C,E-a7202b66f3e3,NPU,2020-01-12,commercial,Kraft pulp production stopped at Abercrombie.,C125|C129,Trudeau
+C,E-40c9c74588ed,NPU,2020-01-23,judicial,Unifor reported joining the company and other applicants in seeking review of the December assessment decision.,C130,Trudeau
+C,E-40063a630b70,NPU,2020-01-29,regulatory,Order MO-55774 required an orderly shutdown. The monitor reported that the order allowed limited wastewater discharge through 30 April.,C126|C167,Trudeau
+C,E-d8d687643c1c,NPU,2020-01-31,policy,The statutory deadline for ending ordinary mill effluent treatment at Boat Harbour arrived after production had stopped.,C102|C103|C125|C126,Trudeau
+C,E-538771dc2e29,NPU,2020-02,commercial,The mill entered cold idle. The decision to close permanently came later.,C155|C171,Trudeau
+C,E-07e960bd6914,NPU,2020-04-30,commercial,"By the end of April management reported about CAD 11.1 million of replacement treatment spending, with CAD 6.1 million of provincial contributions under two agreements.",C179|C180,Trudeau
+C,E-695103fcf75f,NPU,2020-04-30,commercial,The unaudited statement showed much lower net revenue and a loss for January to April 2020 versus a profit in the same months of 2019. Dashboard sales included inventory from before shutdown.,C129|C195|C196|C197|C198|C199,Trudeau
+C,E-f7aac752aba3,NPU,2020-06-02,commercial,The monitor reported approximately CAD 1.65 million paid to terminated hourly workers under collective agreements.,C183|C184,Trudeau
+C,E-7ac98a4f7a21,NPU,2020-06-19,judicial,The Supreme Court of British Columbia granted the initial creditor protection order. The federal insolvency register and monitor agree on this date.,C131|C132|C166,Trudeau
+C,E-b6109b6e262f,NPU,2020-07-23,commercial,The monitor corrected the company’s hourly severance and salaried continuation data after verifying schedules. Outstanding obligations differed from amounts already paid.,C181|C182|C184|C185,Trudeau
+C,E-8a9c33ce089b,NPU,2020-12-08,commercial,The monitor reported that five employees had chosen the provision paying half of remaining salary continuation upon finding other employment.,C186|C187,Trudeau
+C,E-fd2e70b19874,NPU,2021-05-05,regulatory,The company withdrew the stand-alone replacement treatment project from provincial assessment.,C133,Trudeau
+C,E-a2028bc44943,NPU,2021-07-15,design,A proposed mill transformation paired mill changes with new effluent treatment. Nova Scotia required a Class II assessment.,C134|C135|C172,Trudeau
+C,E-5cd02cb9f99f,NPU,2021-12-07,regulatory,The proponent registered the mill transformation. Its spending plan depended on engineering and a final investment decision.,C136|C137,Trudeau
+C,E-b77af81ebc09,NPU,2022-03-14,regulatory,Nova Scotia released the final terms of reference for the mill transformation.,C162,Trudeau
+C,E-7451293944be,NPU,2022-04-22,judicial,The proponent sought judicial review of those terms. The later settlement covered withdrawal or dismissal of this application.,C146,Trudeau
+C,E-65a15ada7052,NPU,2022-05-09,judicial,The British Columbia court issued reasons for granting mandatory mediation over Nova Scotia’s objection.,C139,Trudeau
+C,E-d9e5f0eacc65,NPU,2023-12-08,commercial,The monitor reported cash outflows for environmental assessment and positive woodland cash flow from the start of creditor protection through November 2023. These figures span multiple project stages.,C188|C189|C190,Trudeau
+C,E-1a35f8f6cf72,NPU,2024-03-08,regulatory,At the proponent’s request the Minister extended the transformation report deadline to March 2025.,C138,Trudeau
+C,E-d33eead10220,NPU,2024-05-23,commercial,Paper Excellence announced it would not transform and reopen the Abercrombie mill. A conditional settlement outlined study of a separate Queens County mill.,C140|C141|C142|C174,Trudeau
+C,E-b02ffb5af30e,NPU,2024-05-31,judicial,The court approved the settlement. The agreement required a projected return above a financing threshold set at no less than 14%.,C143|C144|C145,Trudeau
+C,E-22020edc4cbe,NPU,2025-03-10,design,The company described a larger Liverpool bioproducts hub requiring more than CAD 2.5 billion.,C147,Trudeau
+C,E-755b30561718,NPU,2025-07-14,commercial,Nova Scotia reported the company could not secure funding for the new mill. The commissioned assessment found both concepts fell short of the return threshold.,C148|C149|C150|C151,Carney
+C,E-69db8525e172,NPU,2025-12-12,commercial,Unifor reported that an auction buyer had been found for the woodlands and expected the pension shortfall to be covered.,C152,Carney
+C,E-d2a082868374,NPU,2026-04-28,judicial,The court extended the stay in the creditor proceedings through 30 April 2027.,C153,Carney
+C,E-99f80483fa3c,NPU,2026-08-27,regulatory,The Minister issued order MO-60030 setting conditions for demolition at Abercrombie. Issuance does not establish completion.,C154|C160,Carney
+C,E-d4057a4c8c9e,NPU,2026-08-27,commercial,Nova Scotia reported that a purchaser kept the woodlands operation working and that sale proceeds covered the pension deficit.,C156|C157,Carney
+C,E-3c6ec1729071,OST,2011-05-16,regulatory,Gilead applied for renewable energy approval. The schedule estimated 1 October 2011 for construction and 15 January 2012 for operation.,C301|C302|C303|C305,pre-period
+C,E-b90f3e5faffb,OST,2011-11-30,regulatory,The province posted the application for comment according to Gilead.,C305,pre-period
+C,E-f79ba6dbae0d,OST,2011-12,commercial,Gilead reported an offer of a 24 MW feed-in tariff contract. Subject to approval it expected construction as early as autumn 2012 and commissioning by spring 2013.,C304|C306,pre-period
+C,E-c0b56843b7fc,OST,2012-02-23,regulatory,The province issued a separate endangered species permit with a monitoring requirement.,C307|C367,pre-period
+C,E-0f77ad694f70,OST,2012-12-20,regulatory,Ontario granted renewable energy approval 7681-8UAKR7 for nine turbines with 22.5 MW of nameplate capacity. The completion deadline depended on the disposition of litigation.,C308|C309|C310|C358|C371,pre-period
+C,E-ddf7959a6631,OST,2013-01-04,regulatory,Two groups filed separate appeals on environmental and human health grounds.,C312|C313|C314|C321,pre-period
+C,E-f98b4b9d304c,OST,2013-07-03,regulatory,"The tribunal allowed the Field Naturalists’ appeal on Blanding’s turtle, dismissed the Alliance’s health case and revoked the approval. The other environmental grounds did not succeed.",C319|C320|C321|C322|C357|C363,pre-period
+C,E-123369927376,OST,2013-08-01,design,Ostrander sought a lease to control use of access roads on Crown land.,C375,pre-period
+C,E-5a64c18993bf,OST,2013-09-16,design,The ministry offered support for a road lease subject to conditions including an issued renewable energy approval.,C376,pre-period
+C,E-d45c44ed9d76,OST,2013-11-15,design,The ministry accepted an impact monitoring plan that included road access restrictions.,C339|C355,pre-period
+C,E-eb9ab39cbf5d,OST,2014-02-20,judicial,"The Divisional Court allowed the approval holder’s and Director’s appeal, restored the approval and dismissed both citizen groups’ appeals.",C322|C323|C324|C361,pre-period
+C,E-0e07ae613546,OST,2014-03-10,commercial,Counsel for the developer announced an intent to start work. The scope and start dates remained disputed.,C325|C327|C380,pre-period
+C,E-b61c2bb8dcb3,OST,2014-03-12,judicial,The Field Naturalists sought leave to appeal and then moved for a stay.,C326|C328,pre-period
+C,E-99eb61567c71,OST,2014-03-25,judicial,The Court of Appeal stayed the reinstatement pending determination of the leave motions. It cited uncertainty about work before a seasonal construction restriction.,C327|C328|C380,pre-period
+C,E-433c28a71f69,OST,2014-12-08,judicial,"The Court of Appeal heard the merits after granting leave. Nature Canada, the South Shore Conservancy and the Canadian Wind Energy Association intervened.",C329|C330|C372,pre-period
+C,E-792da90ae1ba,OST,2015-04-20,judicial,"The court restored the serious and irreversible harm finding, admitted the developer’s fresh evidence and returned remedy to the tribunal so parties could be heard. It awarded no appeal costs.",C332|C333|C334|C335|C356|C368,pre-period
+C,E-409777c9126b,OST,2015-09-02,regulatory,The tribunal began its remedy hearing. A ministry warning from 2011 surfaced in cross-examination during the 2015 proceedings.,C336|C369|C370,pre-period
+C,E-fa93b8456bbe,OST,2016-01-25,regulatory,"The remedy hearing concluded in writing. The parties had proposed keeping, amending or revoking the approval.",C337|C338|C339|C340|C360,Trudeau
+C,E-c5c73242be6b,OST,2016-06-06,regulatory,The tribunal again revoked approval. It found the mitigation insufficient and gave greater weight to avoiding harm to the local turtle population than to wind development at this site.,C343|C344|C345|C359|C364|C365|C379,Trudeau
+C,E-12410bcb32ea,OST,2016-07-06,judicial,The Field Naturalists reported receiving no notice of further appeal by the end of the reported appeal period. Local reporting on 15 July also described the period as expired.,C346|C347,Trudeau
+C,E-ca1d15690627,OST,2023-06-16,policy,"Ontario established Monarch Point Conservation Reserve, which includes the former Ostrander Point block.",C348|C349|C350,Trudeau
+C,E-ab7828009db9,OST,2026-03-19,policy,Ontario published background for reserve management planning. This was a later land-use process.,C350|C351|C352,Carney
+D,E-251596bb13bd,PNW,2012-09,commercial,A preliminary project website appeared according to the later description. The Pacific NorthWest LNG name followed in December.,D301,pre-period
+D,E-4896afdab730,PNW,2013-02-19,regulatory,The first recorded federal comment period on the project description opened.,D305,pre-period
+D,E-296503b0e169,PNW,2013-04-29,commercial,PETRONAS and partners reported the JAPEX transaction closing and a 20-year minimum purchase agreement tied to a production share.,D306,pre-period
+D,E-8026290f57ad,PNW,2013-07,design,The B.C. description defined a Lelu Island terminal separately from Prince Rupert Gas Transmission and estimated first-phase capital.,D302|D303|D365,pre-period
+D,E-55853add031c,PNW,2013-12-16,regulatory,"B.C. reported NEB approval of the export application, with Governor in Council approval still required.",D308,pre-period
+D,E-085af8c3a31a,PNW,2014-03-07,commercial,The sponsors targeted a final investment decision by the end of 2014 and first exports in late 2018.,D309,pre-period
+D,E-11783bf255e2,PNW,2014-04-29,commercial,PETRONAS announced a further partner and a long-term Sinopec purchase agreement.,D310,pre-period
+D,E-b22031f3fb32,PNW,2014-10-06,design,"The proponent documented a revised terminal and berth design to avoid placing infrastructure on Flora Bank, along with a change to worker accommodations.",D312|D366,pre-period
+D,E-c6ac3f67fd2e,PNW,2014-11-05,regulatory,"B.C. completed its assessment report, including revised project cost and expected dredging.",D313|D317|D322,pre-period
+D,E-57dab8f3889d,PNW,2014-11-25,regulatory,"Provincial ministers issued certificate E14-04, noting design mitigation and a fish tissue monitoring requirement. The feeder pipeline had a separate assessment.",D323|D324|D325|D326|D372,pre-period
+D,E-30cb65dba362,PNW,2015-05-20,commercial,B.C. and the sponsor announced agreements toward a possible US$36 billion investment in northern B.C. without a breakdown by asset.,D327,pre-period
+D,E-8a5c7102b26b,PNW,2015-06-11,commercial,B.C. welcomed a preliminary investment decision. Federal assessment and further engagement remained outstanding.,D328,pre-period
+D,E-8ebe7907e721,PNW,2015-07-21,policy,Royal assent authorized B.C. to enter project agreements and allowed ratification of the first one with Pacific NorthWest LNG.,D329,pre-period
+D,E-2fe64c33be71,PNW,2016-01,regulatory,The federal agency expanded consultation to groups upriver because of concerns about effects on migratory salmon and fishing rights.,D332|D333,Trudeau
+D,E-78aa9735ce41,PNW,2016-02-10,regulatory,Federal consultation on the draft assessment report and proposed conditions opened through March 11.,D305|D335|D369,Trudeau
+D,E-e5f56396a3f9,PNW,2016-03-09,commercial,PETRONAS described weighing condition costs and schedule alongside market outlook and commercial viability before any investment decision.,D337|D338,Trudeau
+D,E-731d696e5b50,PNW,2016-03-18,regulatory,Canada requested more information about effects of changes to the proponent’s construction methods and schedule.,D339,Trudeau
+D,E-c014977be690,PNW,2016-06-17,design,The proponent submitted the requested information and a further modification to trestle alignment.,D370,Trudeau
+D,E-7b1a4eb744b2,PNW,2016-09,regulatory,The agency found likely significant adverse effects from greenhouse gas emissions and effects on harbour porpoise even with mitigation.,D345,Trudeau
+D,E-cb3f78fba73d,PNW,2016-09-27,regulatory,Canada approved the project with more than 190 legally binding conditions according to the subsequent joint release.,D348|D351|D371,Trudeau
+D,E-b477c6112cca,PNW,2016-09-28,commercial,PETRONAS announced that it would review the conditions and project before deciding how to proceed.,D349,Trudeau
+D,E-2764c8c8ab52,PNW,2016-10-14,regulatory,B.C. reported a 40-year NEB export licence.,D350,Trudeau
+D,E-1ec46a6637fb,PNW,2017-01-31,regulatory,"Local First Nation, provincial and federal representatives announced an additional environmental monitoring agreement for the proposed terminal.",D352|D353|D354|D371,Trudeau
+D,E-0e00bda0965f,PNW,2017-02-15,commercial,B.C. announced separate benefits agreements with Lax Kw’alaams and Metlakatla. Several payment triggers still lay ahead.,D355|D356|D373|D374,Trudeau
+D,E-66756551137e,PNW,2017-07-25,commercial,"By July 25 in Canada the decision against proceeding was public. PETRONAS issued its Kuala Lumpur release dated July 26, citing depressed prices and shifts in the industry.",D357|D358|D359,Trudeau
+D,E-797cc511ed0d,PNW,2017-09-26,regulatory,B.C. received notice of termination with the Prince Rupert Port Authority and intent to let the certificate expire.,D360,Trudeau
+D,E-4473294ea567,PNW,2018-05-31,commercial,PETRONAS announced a conditional agreement to acquire an interest in the distinct LNG Canada project at Kitimat.,D361,Trudeau
+D,E-3fda980af895,PNW,2019-11-25,regulatory,"The provincial certificate expired for lack of a substantial construction start, according to the EAO director’s April 2020 letter.",D362,Trudeau
+D,E-3a99aa69114c,PNW,2025-07-07,commercial,Separate investment. PETRONAS reported its first cargo from LNG Canada and confirmed a 25% holding there.,D363|D364,Carney
+C,E-e586c822210a,SAG,2014-06-19,commercial,The sponsor later dated the two-day public announcement to 19 and 20 June 2014.,C001,pre-period
+C,E-5820ea988d51,SAG,2014-10-27,regulatory,GNL Québec applied for an export licence. Its project description anticipated first exports in September 2020.,C047|C050|C051,pre-period
+C,E-4cafe7e73b0f,SAG,2015-08-27,regulatory,The National Energy Board approved the export licence subject to Governor in Council approval. It found the residents’ concerns outside its surplus test.,C048|C049|C050,pre-period
+C,E-5498b1436146,SAG,2015-11,design,The filed project description proposed the terminal and a first liquefaction train in service at the end of 2021. A third party would build the pipeline.,C002|C003|C004|C039,boundary
+C,E-23f4979caada,SAG,2016-05-20,regulatory,The Governor in Council approved issuance of the export licence in P.C. 2016-393.,C051,Trudeau
+C,E-b6745b2ef75c,SAG,2016-05-26,regulatory,The Board issued GL-317. Its 25-year term ran from first export. A ten-year limit from cabinet approval applied unless exports began or the Board directed otherwise.,C051|C052|C053,Trudeau
+C,E-4c13d6179cce,SAG,2020-03-13,regulatory,The province cancelled the original March BAPE hearing mandate because of COVID-19.,C005,Trudeau
+C,E-37f8c75af270,SAG,2020-09-02,regulatory,Québec extended the Minister’s recommendation deadline to 21 months under decree 920-2020.,C006,Trudeau
+C,E-880018f8bc46,SAG,2020-09-14,regulatory,The BAPE public hearing mandate began.,C023,Trudeau
+C,E-eb5f68476c52,SAG,2021-03-10,regulatory,BAPE submitted its inquiry report. It questioned both net global emissions savings and the ability to secure long-term sales.,C013|C014|C023|C038,Trudeau
+C,E-a38b7c023b3b,SAG,2021-06-30,regulatory,Québec’s assessment could not establish environmental acceptability. Its updated first-unit forecast pointed to 2026.,C020|C022|C024,Trudeau
+C,E-95592b673dc9,SAG,2021-07-21,regulatory,"Québec refused authorization by decree 1071-2021, published on 11 August.",C024|C025|C026,Trudeau
+C,E-7c2d3d0ab6ab,SAG,2021-11,commercial,The federal report recorded that the proponent still intended to continue the federal assessment.,C026,Trudeau
+C,E-b5536d3ccff3,SAG,2022-02-07,regulatory,Canada announced the Governor in Council’s finding that effects were unjustified and the Minister’s decision statement. Required federal authorizations could not issue.,C029|C030|C031,Trudeau
+C,E-208ca99396b4,SAG,2024-07-15,judicial,Canada argued that Symbio had raised at most USD 125 million across four rounds and questioned its ability to fund the linked projects.,C042,Trudeau
+C,E-8ffa3d0b21de,SAG,2025-04-18,judicial,In investment arbitration the claimant acknowledged a potential investor’s withdrawal and argued that financing remained possible.,C032,Carney
+C,E-fae462d396d6,SAG,2025-07-21,judicial,Canada disputed project readiness and dated a suspension of engineering work to March 2020.,C033,Carney
+C,E-84b52be9ca0a,SAG,2026-03-24,judicial,The parties disputed financing prospects and proof of expenses. The claimant reported producing a sample of invoices for 2020–22. Canada questioned the evidence and Canadian share.,C034|C035|C044|C045|C046|C054,Carney
+C,E-9204d42dd49b,SAG,2026-08-07,judicial,ICSID recorded both parties’ submissions on costs in the pending investment arbitration.,C036,Carney
+J,E-dbb1f9ae9206,STC,1958,design,The potential third Peace River dam site was identified.,J001,pre-period
+J,E-1ff274a5ded6,STC,1983,regulatory,The B.C. Utilities Commission rejected the energy project certificate application because need at that time was unproven.,J001,pre-period
+J,E-3d177de5ffd8,STC,2004,design,BC Hydro renewed its interest around this year after removing the project from its plan in the early 1990s.,J002,pre-period
+J,E-1579f4e79706,STC,2007,regulatory,Consultation started with eleven affected First Nations.,J003,pre-period
+J,E-566f6f355095,STC,2007-12,design,The initial feasibility review of existing work reported a nominal cost range.,J004,pre-period
+J,E-c7a1227c13a6,STC,2010,policy,The Clean Energy Act exempted Site C from the usual provincial public convenience and necessity certificate requirement.,J007,pre-period
+J,E-22ad875f4a92,STC,2010-04-19,policy,The province advanced Site C to review with an anticipated 2020 supply date.,J005|J006,pre-period
+J,E-53d78f2a1e4b,STC,2010-09-17,policy,West Moberly and other First Nations signed a declaration of opposition.,J008,pre-period
+J,E-a52ca73bfd5a,STC,2011-05,regulatory,BC Hydro filed the project description for joint assessment.,J009,pre-period
+J,E-534b877aa9cc,STC,2013-11,policy,Cabinet approved the resource plan recommending a fiscal 2024 service date.,J010,pre-period
+J,E-14ad439a749f,STC,2014,judicial,Prophet River and West Moberly promptly sought judicial review of the federal and provincial decisions.,J103,pre-period
+J,E-ee1d6638cf95,STC,2014-02-03,regulatory,The Treaty 8 Tribal Association urged an adverse public interest finding.,J089|J093,pre-period
+J,E-275fc4683d03,STC,2014-05-01,regulatory,The joint panel described long-term power benefits and concentrated social and environmental costs without recommending a disposition.,J011|J012|J028,pre-period
+J,E-894af5640629,STC,2014-08-19,regulatory,Prophet River and West Moberly submitted separate treaty and alternatives concerns for ministers.,J090|J091,pre-period
+J,E-af3c11acb379,STC,2014-09,design,"Further discussions on alternatives ran from September through December, with dedicated funding. BC Hydro retained Site C as its preference.",J014|J015,pre-period
+J,E-23d1b8eb8219,STC,2014-10-14,regulatory,Federal Cabinet found the likely adverse effects justified on the same day that the provincial certificate was issued.,J016|J019|J101,pre-period
+J,E-9a105f238be3,STC,2014-10-14,regulatory,"B.C. issued the environmental certificate subject to 77 conditions, including agricultural compensation. Investment approval remained outstanding.",J016|J017|J018|J100,pre-period
+J,E-b829266c4470,STC,2014-11-25,regulatory,The federal decision statement followed the federal justification finding. The court records 17 federal conditions.,J018|J019,pre-period
+J,E-60a9b6d5f6d9,STC,2014-12-16,commercial,"B.C. approved proceeding on anticipated reliability and affordability grounds, with a separate provincial reserve.",J020|J021|J022|J023,pre-period
+J,E-097a47e5b726,STC,2015,judicial,The First Nations and landowners also lost their respective initial federal reviews.,J031,boundary
+J,E-9a2180246991,STC,2015-05-27,commercial,A joint labour framework changed bid evaluation and set work rules.,J024|J025|J026|J111,pre-period
+J,E-2a2ca8b5fd98,STC,2015-07,construction,Construction began.,J027,pre-period
+J,E-a45a8dda5cc6,STC,2015-07-02,judicial,"The provincial court dismissed the Peace Valley Landowner Association petition, treating the economic choice as policy for ministers.",J028|J029,pre-period
+J,E-bad0f8696abb,STC,2015-09-18,judicial,The B.C. Supreme Court dismissed the First Nations’ provincial petition. Earlier proposed accommodations had not been accepted.,J030|J092,pre-period
+J,E-9c5e27083234,STC,2015-12,construction,Participants established a camp at Rocky Mountain Fort that impeded clearing work.,J032|J033,Trudeau
+J,E-665bc190ca3c,STC,2016-02-29,judicial,BC Hydro obtained an injunction and enforcement provision. The judge considered a delay risk and potential waste-rock handling costs.,J033|J034|J035|J036,Trudeau
+J,E-3bdeaf170bbc,STC,2016-07-20,commercial,Dene Tha’ First Nation and BC Hydro announced terms on payment and construction opportunity information.,J037,Trudeau
+Q,E-5f101fd7163d,STC,2016-09-15,judicial,2016 BCCA 377 dismissed the landowner association’s statutory challenge to the provincial certificate.,Q090,Trudeau
+J,E-8e5b2d9444e7,STC,2017,construction,Construction problems included a major north bank crack. Deferring river diversion from 2019 to 2020 used one year of schedule flexibility.,J048,Trudeau
+J,E-d60891d700b4,STC,2017-02-02,judicial,The provincial appeal court upheld the adequacy of consultation and dismissed the appeal. The federal appeal was also dismissed in 2017.,J038|J039,Trudeau
+J,E-4e36a644528c,STC,2017-06-29,judicial,The Supreme Court of Canada denied leave on both First Nations approval appeals.,J040,Trudeau
+J,E-43efc7da1704,STC,2017-11-01,regulatory,The commission found suspension the most expensive and risky of three options. It left termination versus completion open.,J041|J042,Trudeau
+J,E-777ee4edc3dc,STC,2017-12-11,policy,"The new government chose completion, citing debt and remediation and announcing oversight and community benefits.",J044|J045|J095,Trudeau
+J,E-6038271c7eaa,STC,2018-01,commercial,The province approved the revised CAD 10.7 billion budget including its reserve.,J049,Trudeau
+J,E-48084ad3a723,STC,2018-10-24,judicial,The court refused West Moberly’s interim injunction despite a risk of irreparable harm and directed trial scheduling. McLeod Lake opposed a halt.,J051|J052|J053|J054|J055|J094|J105|J106|J107|J108|J109|J110|J112,Trudeau
+J,E-40d6ad0fed19,STC,2019-02-26,judicial,"The two claimant Nations, province and BC Hydro announced confidential discussions alongside preparation for a Treaty 8 trial.",J056,Trudeau
+J,E-0420f1fbf496,STC,2020-08-05,judicial,"The Prophet River settlement provided for discontinuance of its civil claim, payments and land arrangements.",J057|J058,Trudeau
+J,E-a1b4e17b5326,STC,2021-02-26,policy,"B.C. chose to complete Site C, accepted the Milburn recommendations and forecast completion in 2025 after pandemic and foundation pressures.",J050|J059|J060|J061|J062,Trudeau
+J,E-f64e5b4b75bf,STC,2021-06,commercial,The revised CAD 16 billion budget received approval.,J098,Trudeau
+J,E-108a506120be,STC,2022-06-24,judicial,"West Moberly announced a partial settlement, expressly maintaining its position that the project proceeded without its consent.",J063|J064|J065,Trudeau
+J,E-d551ab48d7cc,STC,2022-06-27,judicial,Government described the Site C releases. Litigation on earlier dams and cumulative effects was paused.,J066|J067|J099,Trudeau
+J,E-3857edbefb03,STC,2024-08-25,construction,BC Hydro announced reservoir filling had begun.,J068,Trudeau
+J,E-f183574fd8ce,STC,2024-09,construction,"The sponsor reported 2,542 workers for September across contractor and project teams.",J069|J070|J071,Trudeau
+J,E-566b5b600f99,STC,2024-10-28,commercial,Unit one came into operation after testing.,J074|J076,Trudeau
+J,E-e4587db74ac6,STC,2024-11-07,construction,Reservoir filling finished.,J075,Trudeau
+J,E-ea9844c8cb38,STC,2025-08-08,commercial,"Unit six entered service, bringing the plant into full operation. Other work remained.",J076|J077,Carney
+J,E-a5ec09f25135,STC,2026-03-31,commercial,"BC Hydro reported 3,574 GWh from Site C in fiscal 2025/26 and CAD 14.917 billion of project costs to date.",J078|J079|J082,Carney
+J,E-0a9949dec3da,STC,2026-05-21,policy,B.C. announced the John Horgan Dam and Generating Station name and the First Nations proposal of Nááchę mege for the reservoir.,J083|J084,Carney
+J,E-19dd656c7835,STC,2026-06-30,construction,BC Hydro reported further capital work including diversion tunnel backfill in the June quarter.,J085|J086,Carney
+J,E-12db2226626d,STC,2026-11-20,regulatory,BC Hydro reported on downstream monitoring through August 2026. The Town of Peace River reported no infrastructure impacts to the utility following filling.,J087|J088,Carney
+F,E-22e4777c7fec,SUN,2018-04-16,commercial,Aurora announces an industrial greenhouse at Medicine Hat,F093|F094,Trudeau
+F,E-164076bd60f4,SUN,2019,construction,In the quarter to December the issuer defers work to align production with demand,F096|F097,Trudeau
+F,E-2c9403c13f6c,SUN,2020-05,commercial,Alberta stage label becomes cancelled but description still contemplates partial build,F106,Trudeau
+F,E-658d19d6bf67,SUN,2020-09-25,commercial,MD&A still includes a plan for the first six rooms,F098,Trudeau
+F,E-fba13a3b320a,SUN,2021,commercial,FY2021 filing reports a halt during the fiscal year and a fair value impairment,F099|F100|F101,Trudeau
+F,E-125aa473ffd5,SUN,2022-08-25,commercial,Aurora subsidiary acquires 50.1 percent controlling interest in Bevo,F121|F122,Trudeau
+F,E-373270dcd76b,SUN,2023-07-21,commercial,Transfer to controlled Bevo through a subsidiary. Two potential payments depend on milestones,F102|F103|F121|F123|F124,Trudeau
+F,E-fefd61d38151,SUN,2024-06-20,commercial,Issuer discloses annual carrying cost reduction and discusses reuse for plant propagation,F104|F105,Trudeau
+A,E-ea73730990ef,TMX,2008-11-01,construction,"Trans Mountain described the earlier Anchor Loop as in service by November 1, bringing nominal system capacity to 300,000 barrels per day. It reported other unsuccessful solicitations in 2006 and 2008.",A100|A106,pre-period
+A,E-30ea2b16fd87,TMX,2011-10-19,commercial,The partnership announced the forthcoming public open season to gauge interest in expansion. It gave existing capacity without specifying the new facilities.,A101,pre-period
+A,E-c19e365ee49d,TMX,2011-10-20,design,"The public procedure specified completion of looping in Alberta and BC, pumps, tanks and Westridge expansion. Its toll case assumed a 600,000 b/d expanded system. The advertisement targeted early 2017 service.",A102|A103|A104|A105,pre-period
+A,E-292571e2209e,TMX,2012-06-29,regulatory,"The company applied for a toll methodology, subject to subsequent development of the facilities.",A104|A106|A107|A326,pre-period
+A,E-9ce1d4741ed3,TMX,2013-05-17,regulatory,The Board approved the toll application. The sponsor reported long-term contracts from 13 shippers.,A107|A326|A354,pre-period
+A,E-a8d44246178b,TMX,2013-05-23,design,"The project description proposed 890,000 b/d system capacity. Its conceptual December 2017 start depended on a certificate by late 2015, field data, review and engagement.",A108|A109|A327,pre-period
+A,E-2de1a4f18b9e,TMX,2013-12-16,regulatory,Trans Mountain submitted its facilities application. The Canadian capital estimate separated allowance for funds used during construction from the project subtotal.,A110|A111|A112,pre-period
+A,E-7879ad71b81c,TMX,2016-05-19,regulatory,"The Board recommended approval with 157 conditions. It attached weight to shipper commitments, rejected a greater probability of domestic refining on refusal and left a detailed comparison with rail unresolved.",A113|A114|A328|A337|A338,Trudeau
+A,E-40a4bc12750a,TMX,2016-06-16,judicial,Squamish filed the first of six direct report challenges. Others followed on June 17 and 20.,A122|A123|A124|A125|A126|A127|A143,Trudeau
+A,E-3cd781c5a871,TMX,2016-11-29,regulatory,P.C. 2016-1069 directed issuance of a certificate and authorized amendments.,A165,Trudeau
+A,E-e34cfc7174fb,TMX,2016-12-01,regulatory,The Board issued OC-064 and two amending orders.,A166,Trudeau
+Q,E-d8b2e678feb7,TMX,2017-01-10,regulatory,B.C. ministers issued environmental assessment certificate E17-01. The signed instrument and later ministerial reasons agree on this date.,Q103|Q101|Q108,Trudeau
+A,E-8f1168e44e13,TMX,2017-02-27,judicial,The Stk’emlupsemc te Secwepemc representatives filed for review of Cabinet’s order. Seven related applications followed in March.,A128|A129|A130|A131|A132|A133|A134|A135|A144|A164,Trudeau
+A,E-568f94e57196,TMX,2017-09-29,construction,The sponsor later reported the start of work at Westridge Marine Terminal.,A171,Trudeau
+A,E-2f778da3f5f8,TMX,2018-01-17,commercial,"Kinder Morgan Canada identified potential unmitigated slippage to December 2020, citing permitting and approvals. This was a risk scenario.",A167,Trudeau
+A,E-eb515fc15c11,TMX,2018-04-08,commercial,"Kinder Morgan Canada suspended non-essential activity and spending, specifically citing BC government opposition. This step preceded the judgment.",A168,Trudeau
+Q,E-14e99f1c30ec,TMX,2018-05-24,judicial,2018 BCSC 844 upheld the reasonableness of B.C.’s consultation finding and dismissed the Squamish Nation petition.,Q093,Trudeau
+Q,E-1d518b0a060e,TMX,2018-05-24,judicial,2018 BCSC 843 dismissed Vancouver’s separate statutory and procedural fairness challenge.,Q094,Trudeau
+A,E-98da712d7ecc,TMX,2018-05-29,commercial,The parties announced a federal purchase agreement and a temporary funding guarantee for planning and construction. The purchase included existing assets and the US Puget Sound system.,A169|A172,Trudeau
+A,E-a37c0fff0546,TMX,2018-08-30,judicial,"The court quashed P.C. 2016-1069, nullifying OC-064, and remitted the matter. It required reconsideration of marine shipping and renewed consultation before any reapproval. All six report challenges failed.",A142|A158|A159|A160|A161|A162|A163|A344,Trudeau
+A,E-54a053f87b46,TMX,2018-08-31,commercial,The previously agreed purchase closed. Trans Mountain Corporation acquired four entities. The purchase price covered much more than this expansion.,A169|A172|A335,Trudeau
+A,E-50efde4408f7,TMX,2018-09-05,construction,Trans Mountain confirmed a safe wind-down of field construction. Its September 10 follow-up described remaining work to secure the terminal.,A170|A171|A344,Trudeau
+A,E-c4bdf52808cb,TMX,2018-09-20,regulatory,"P.C. 2018-1177 required reconsideration within 155 days, specifically covering marine shipping effects and species at risk.",A174,Trudeau
+A,E-71e37040b493,TMX,2018-10-05,regulatory,"After announcing its intention on October 3, Canada reinitiated Phase III consultation and wrote to potentially affected groups.",A175|A333,Trudeau
+A,E-46da056af560,TMX,2018-10-12,regulatory,The Board included project-related shipping from Westridge to the 12-nautical-mile territorial sea limit in the designated project.,A176,Trudeau
+A,E-9d20c2ceaa38,TMX,2018-12-31,construction,The owner reported both shutdown work and ongoing planning and design from the purchase through year-end. Shipper agreements remained a commercial consideration.,A173|A329,Trudeau
+A,E-3b60c1f22240,TMX,2019-02-22,regulatory,"The Board again recommended approval, now with 156 conditions and 16 recommendations. It found likely significant adverse effects on Southern Resident killer whales and associated Indigenous cultural use. A profile gives February 2, in conflict with the order and project archive.",A176|A179|A181|A316|A330|A331|A349|A355,Trudeau
+A,E-73e572483d91,TMX,2019-04-17,regulatory,P.C. 2019-0378 extended Cabinet’s decision deadline to June 18 for consultation. The explanatory note attributes the extension to requests from Indigenous groups without naming them.,A325|A353,Trudeau
+A,E-02eb7428cebe,TMX,2019-05-02,judicial,"The Supreme Court dismissed Burnaby’s request for leave to appeal the August 2018 decision, with costs to Trans Mountain Pipeline ULC.",A374|A375,Trudeau
+A,E-ee5a15aaf9db,TMX,2019-06-18,regulatory,"P.C. 2019-820 directed issuance of a new certificate. Cabinet found the likely significant adverse effects justified and amended conditions on consultation, tracking commitments, monitoring and emergency planning.",A177|A178|A323|A345|A346,Trudeau
+A,E-50fa620f0fab,TMX,2019-06-21,regulatory,"The Board issued OC-065 and amending orders, with further process required on route and compliance.",A180|A324,Trudeau
+A,E-07b63759a37d,TMX,2019-07-08,judicial,The first motions for leave to challenge renewed approval were filed. Twelve in all were consolidated. The last filing date was July 17.,A376|A386|A387|A388|A390|A392|A397|A385|A389|A391|A394|A395|A396,Trudeau
+A,E-f1483c711042,TMX,2019-07-19,regulatory,The Board set out resumption of regulatory processes. Earlier decisions and orders would stand unless relevant circumstances had materially changed.,A181|A332,Trudeau
+A,E-db83e478967c,TMX,2019-08-22,construction,"The owner reported construction restarting, including at Burnaby, Westridge and in Alberta. Materials had continued to arrive earlier in the year.",A182,Trudeau
+A,E-65ecd1da6608,TMX,2019-09-04,judicial,"In Raincoast the court granted six of twelve leave motions. Only the adequacy of consultation after the 2018 judgment could proceed. Other grounds, including federal ownership and environmental allegations, failed the leave test.",A376|A377|A378|A379|A380|A381|A386|A387|A388|A390|A392|A397|A385|A389|A391|A394|A395|A396,Trudeau
+A,E-14f46f3239d0,TMX,2019-09-11,judicial,Six applicants initiated review of the renewed approval with leave limited to consultation. Environmental challenges did not clear the leave threshold.,A136|A137|A138|A139|A140|A141|A184|A190,Trudeau
+Q,E-7e232b05c033,TMX,2019-09-17,judicial,2019 BCCA 321 upheld provincial consultation. A changed federal assessment prompted reconsideration of certificate conditions alone.,Q091|Q105|Q107,Trudeau
+Q,E-df911ca0c594,TMX,2019-09-17,judicial,"2019 BCCA 322 remitted conditions on the same certificate in the City’s separate appeal, solely because the federal report had changed.",Q092|Q109|Q103|Q100,Trudeau
+A,E-04fcd6650dee,TMX,2019-11-04,judicial,"Two applicants discontinued. Four remained, with Coldwater as the new lead file under the November 5 amendment.",A184|A190|A191|A334,Trudeau
+A,E-839518891c70,TMX,2020-02-04,judicial,In Coldwater the Federal Court of Appeal found the renewed decision reasonable and dismissed the four remaining applications with costs.,A184|A185|A186|A187|A188|A189|A340,Trudeau
+A,E-f19177609586,TMX,2020-02-07,commercial,Trans Mountain Corporation announced a revised capital estimate and expected service by the end of 2022.,A183,Trudeau
+A,E-a97e1515e6af,TMX,2020-03-05,judicial,The Supreme Court refused leave applications concerning the September 2019 leave ruling. This preceded further leave decisions on the February 2020 merits ruling.,A405|A407|A409|A410|A416,Trudeau
+A,E-7210beb5afdd,TMX,2020-07-02,judicial,The Supreme Court refused leave to appeal Coldwater. The official report names the four court files. No new merits ruling followed.,A192|A382,Trudeau
+A,E-4a0cbee31e61,TMX,2020-10-09,design,Trans Mountain applied to vary the corridor in the Coldwater Valley in favour of the West Alternative.,A192|A194,Trudeau
+A,E-903b46ca3edd,TMX,2020-12-18,construction,The company temporarily suspended construction across the project for safety reasons. Work resumed in the first quarter of 2021.,A199,Trudeau
+A,E-c0fc82d0689b,TMX,2021-07-19,regulatory,"The Commission communicated its approval of the West Alternative. AO-008-OC-065, considered July 9, varied the certificate, removed condition 39 and bound the company to its commitments.",A193|A194|A195,Trudeau
+A,E-f5230312ee2e,TMX,2021-08,design,Published reasons gave weight to Coldwater’s drinking water and route preference. The longer West Alternative entailed two river crossings and more disturbance.,A196|A197|A198|A342,Trudeau
+A,E-3870ef0a8552,TMX,2021-11,construction,Flooding constrained work across parts of BC in November and December. Crews redirected effort to response and cleanup. Heat and wildfire precautions had constrained some August work.,A301,Trudeau
+Q,E-5f76e7a24a33,TMX,2022-02-24,regulatory,"After both appeals, B.C. ministers revised condition 35, added conditions 38 and 39 and amended the definitions in a single order.",Q096|Q100|Q101|Q110|Q111,Trudeau
+A,E-ed16b835ddac,TMX,2022-03-28,commercial,"The 2021 report documented a revised estimate including financing, design changes, pandemic and flood effects. Completion was forecast for Q4 2023.",A300|A352,Trudeau
+A,E-abed46e54704,TMX,2023-09-25,design,The owner reported approval of a routing deviation within the established right of way near Jacko Lake.,A302,Trudeau
+A,E-198519c82734,TMX,2024-01-12,construction,The owner reported a conditional tunnel crossing variance to mitigate construction risk and protect the schedule.,A302,Trudeau
+A,E-6c751ec25b0d,TMX,2024-04-11,construction,The owner dates the final weld to April 11. Commercial commencement followed in May.,A305|A306,Trudeau
+A,E-316bfb86b70d,TMX,2024-05-01,commercial,The expanded system entered commercial service after operating authorization. Revenue recognition began under preliminary tolls. The owner reported first ship loading from the expanded line in the second half of May.,A303|A306|A315|A336,Trudeau
+A,E-33efcc2b47cd,TMX,2024-12-31,construction,"At year-end the owner separated cumulative construction capital from financing costs and expected further reclamation, road and civil work.",A304|A305,Trudeau
+A,E-371fe20b7d84,TMX,2025-12-31,construction,"Contractor settlements partly offset ongoing cleanup, reclamation and related expenditures during 2025.",A307,Carney
+A,E-90654a5c7bff,TMX,2026-08-27,design,The company applied for a further mainline optimization increase. A drag-reducing agent project had separate approval. These are distinct from the 2024 expansion.,A310,Carney
+A,E-c5765a8ef3a2,TMX,2026-09-28,regulatory,"The company reported approval of a toll and service settlement, with implementation expected in January 2027.",A309,Carney
+A,E-2fb6bce47c62,TMX,2026-10,commercial,The owner reported initial information sessions about potential Indigenous equity participation. No ownership transfer inferred.,A313,Carney
+A,E-4cdc81ecf815,TMX,2026-11-05,commercial,The Q3 report confirmed mainline deliveries and separate follow-on investment. It distinguished the Pacific Link agreement and subsequent listing from expansion of this system.,A308|A310|A311|A312|A314,Carney
+N,E-10c7c47f0c07,TRV,2017-10-20,regulatory,The system operator lists this as the application date for P2009 Greengate Travers MPC Solar. Public availability then is unverified,N117,Trudeau
+N,E-955061d22320,TRV,2018-02,design,"The February project list names Greengate Travers MPC Solar, 400 MW in planning area 49. This is the list vintage. Exact public release date and precise site remain unverified",N152|N153,Trudeau
+N,E-4dea6917dcf5,TRV,2018-04-09,design,An archived Greengate page names Travers Solar at 400 MW. The menu lacks a precise site and price,N115|N124,Trudeau
+F,E-543d04efc9a4,TRV,2018-05,commercial,First listing in Alberta monthly records,F043,Trudeau
+N,E-61ddfc7597ad,TRV,2018-05-02,commercial,Greengate presents a project to Vulcan County. May 11 reporting attributes a $500 million construction estimate to that presentation,N101|N102|N116,Trudeau
+N,E-f26e72b35dd8,TRV,2019-02,regulatory,The developer advertises a February 20 open house. County minutes of February 27 report attendance at a Greengate solar open house,N114|N151,Trudeau
+N,E-7e1c297b68b7,TRV,2019-03-13,design,Greengate briefs Vulcan County again on Travers Solar,N113,Trudeau
+N,E-83a6ecad65e5,TRV,2019-04-25,regulatory,The Alberta Utilities Commission registers applications for the 400 MW AC plant and Little Bow 991S substation,N118,Trudeau
+N,E-1e1863cb87cc,TRV,2019-08-21,commercial,Vulcan County votes to provide a letter supporting a particular infrastructure funding application,N105,Trudeau
+N,E-009a1b96c44c,TRV,2019-08-26,regulatory,The Commission requires a report on first-year glare complaints despite no stated glare concerns. Greengate reports notifying Kainai Resources Inc. and Siksika Nation. Notification gives no position,N118|N119,Trudeau
+N,E-23a12f17fe2e,TRV,2019-08-26,regulatory,The Commission approves the plant and substation with conditions. Little Bow Resort and Canadian Natural Resources Limited sought removal of their participation notices after further consultation resolved their concerns. The Commission reports no opposition in this proceeding,N118|N119,Trudeau
+N,E-14f55fda2e9a,TRV,2019-11-28,regulatory,The Commission transfers approvals to Travers Solar GP Ltd. Rule 033 replaces several original monitoring requirements,N106|N107,Trudeau
+N,E-73a6cd30dd38,TRV,2020-01-15,regulatory,The municipal commission approves the local permit with conditions. Minutes record no speakers for or against it. Staff report a landowner support letter and no outstanding county landowner objections,N103|N108,Trudeau
+N,E-3f2f44fbc810,TRV,2020-01-29,commercial,Project assets transfer internally to Travers 2 Solar LP. On March 25 the Commission confirms the approval holder remains the same,N122,Trudeau
+N,E-d7a6bcd3ffce,TRV,2020-02-03,commercial,Greengate announces an investment agreement and describes approximately C$500 million in capital for 400 MWac,N104,Trudeau
+N,E-64841c50cda2,TRV,2020-05-20,commercial,County council approves a prospective aggregate sale at the advertised commercial rate for the Greengate solar build. Actual supply is unverified,N129,Trudeau
+N,E-befcc26e76cd,TRV,2020-10-23,regulatory,The Commission approves an increase from 400 to 465 MW. The sponsor considered the change administrative and conducted no public notification or consultation for this increase,N120,Trudeau
+N,E-068472be2450,TRV,2020-11-24,design,The Commission issues the amended plant approval associated with the updated panel and site design,N109,Trudeau
+N,E-ce6515df27c8,TRV,2020-12-16,regulatory,The municipal commission approves the amended permit. Its minutes record no speakers on that application,N109|N121,Trudeau
+N,E-2c5601350ba4,TRV,2021,construction,AESO places the capacity addition near year-end. Its later report identifies a 2022 uprating. A capacity addition alone does not date commercial service,N126|N127,Trudeau
+N,E-cf92a1c9ab3c,TRV,2021-05-05,regulatory,The municipal commission approves a construction work camp with conditions. A landowner objection later in those minutes concerns a separate subdivision,N128,Trudeau
+F,E-c1fb4937cbf6,TRV,2021-06-23,construction,Developer and investor report that construction has started,F036|F037|F040,Trudeau
+N,E-793f62ae32b9,TRV,2021-11-29,regulatory,The Commission grants additional time for transmission line 1005AL. This establishes a line deadline only,N123,Trudeau
+N,E-60eceb17705e,TRV,2021-12-20,construction,The first appearance of TVS1 Travers in the second-half hourly file shows 400 MW of capability. Its 288 hourly volumes through December 31 are zero,N154|N155|N156,Trudeau
+F,E-9c47444e5da0,TRV,2022,commercial,System operator identifies a 2022 launch. Registry completion month is November,F042|F043,Trudeau
+N,E-fd661db9ffdb,TRV,2022-01-10,construction,The first positive hourly volume located for TVS1 is very small and may reflect testing. These data cannot establish a commercial service date,N154|N155|N156|N157,Trudeau
+N,E-f9238537a5e5,TRV,2022-03-24,design,The maximum capability field for TVS1 changes from 400 to 465 in the operator’s hourly series,N154|N155|N157,Trudeau
+N,E-8ccdb6412d67,TRV,2022-10-13,commercial,"The highest reported hourly volume of 2022 occurs at 10 a.m. Mountain prevailing time. The operator describes the series as unit generation, distinct from settlement or sales",N154|N155|N157|N158,Trudeau
+F,E-011e86899b33,TRV,2026-03,commercial,AESO publishes retrospective listing in the 2025 statistical report,F042,Carney

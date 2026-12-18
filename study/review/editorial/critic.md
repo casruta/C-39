@@ -1,0 +1,17 @@
+# Independent sceptical review
+
+I reviewed the fixed public draft at 9c156ee, lines 1–108. I regrouped the supporting CSV records in Python and checked selected original passages against matching file hashes. This review covers the claims and comparisons. It excludes visual inspection and link testing.
+
+**Keep the case findings. Withhold a national effect or ranking of organizations.** The records rule out a blanket claim that interventions changed nothing. OPG explicitly linked its site withdrawal to the Saugeen Ojibway Nation’s vote under a prior commitment (C227–233). The 2018 Trans Mountain judgment interrupted field work. Neither case supplies a lawful, financed alternative opening date. The Nation described its vote as an exercise of rights and consent (C225).
+
+## Corrections before release
+
+- **Lines 5, 68.** The regulator weighed Coldwater’s preference when approving the company’s proposed route variance (A193–197, L020). Say participants influenced a route choice. The 295 and 357 days run from the same judgment. Retain the qualification about unknown time added to service.
+- **Lines 50–56.** “Outright opposition” overstates a code that includes rejection of an extension at Northern Gateway (A074). Kiggavik’s request against proceeding at that time is coded as an objection (B570). Name the object of opposition or omit the 15. The eight files with favourable Indigenous statements include individuals speaking for themselves. Five cover the development when individual statements are included. Four show clear institutional backing. Two involve existing or prospective equity partners (D147–149). Match the alt text to these distinctions.
+- **Line 60.** The Board found Mackenzie uneconomic in the prevailing gas market and granted an extension (F052, F054). Alberta recorded dissolution and Imperial reported a decision to stop for the time being (F066–067). Remove the unsupported claim that these records establish the partners’ motive.
+- **Lines 30–32, 64.** Specify that the 20 decisions emerged from reviewing 68 selected actions on 19 files. All 20 decisions predate March 2025. Fifteen involved adverse requests made during the study. Removing two US rulings and one uncertain remedy leaves 12 decisions across ten files. Only the 2018 Trans Mountain judgment also passes the initial capital test. The only projects confirmed above the threshold at first announcement, Trans Mountain and Coastal GasLink, both predate the study and entered service. Neither success identifies the effect of opposition.
+
+## Counterevidence to retain
+
+- **Lines 13, 78–84.** Initial refusal counts depend on year. From the Alberta ruling rows, 2023–24 had 1/15 with a recorded organized request versus 3/19 without one identified. In 2025 the counts were 3/9 and 0/7. All three partial approvals across the three years involved a recorded request. Restricting to both notices leaves just five comparison files and could remove part of the process under study.
+- **Lines 70, 88–100.** Gateway’s financial backers maintained their support while firm shipping contracts depended on approvals and appeals (A023–024, A078). The panel expected diversification benefits despite uncertain magnitudes (G079–080). Grassy Mountain’s panel would still have refused on water and trout grounds even accepting forecast benefits (B026–028). Baffinland cited advance commitments and refusal among several causes of distress (B488–495). Keep those risks separate from lost Canadian output and distinguish forecast spending from sums already spent.
