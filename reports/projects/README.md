@@ -1,20 +1,25 @@
 # Bill C-39: Who’s standing in the way of Canadian projects?
 
 ## Introduction
+<#!#>
+An unexpected point of agreement between the Canadian right and left piqued my interest. I noticed voters on both the left and the right expressed great concern with giving Ottawa more control over which projects proceed (those that are aligned with Canadian national interests) and those which get cancelled and abandoned.
 
-An unexpected point of agreement piqued my interest in Bill C-39. I heard voters on both the left and the right express the same concern about giving Ottawa more power to decide which projects go ahead.
+It was my initial assumption that most roadblocks were installed by unions and environmental groups, but this wasn't *exactly* the case. 
 
-I had assumed that environmentalists, often working alongside Indigenous communities, were responsible for many of the projects that stalled. I kept coming back to a question. Should the interests of the many outweigh the interests of the few?
+The main theme explored in this text relates to finding out which groups, people, government bodies, and stakeholders more broadly are responsible for stalling or out right cancelling projects of national interest - the key projects that enable us to remain independent and sovereign whilst being able to fund the groups that very often create said roadblocks in the first place. 
 
-Then I read about a community in Ontario where a power company had promised to build only with the community’s support. Before I could weigh anyone’s interests, I needed to know who had the power to stop construction and how they used it.
+If there is one takeaway to think about after reading the article its this: should Canadians be more concerned with centralizing power in our elected federal government, when on the flip side, as it currently stands, this power remains in stakeholders we have no power to elect? 
+
+</#!#>
+
 
 ## What happened to the 17 projects?
 
-I examined 17 Canadian development projects that drew objections between November 2015 and December 2026. By December 2026, ministers, regulators, courts, a tribunal and developers had stopped 14 proposals. Two pipelines entered service and one operating pulp mill closed. I chose these cases because people had raised objections, so they can’t tell me how often opposition stops construction across Canada.
+I examined 17 Canadian development projects that drew objections between November 2015 and December 2026. By December 2026, ministers, regulators, courts, a tribunal and developers had abandoned 14 key projects. Only two pipelines entered service and one operating pulp mill closed.
 
-At Mary River in Nunavut, the proposal concerned an expansion of an existing iron ore mine. Baffinland wanted a 110 km railway and a second dock at Milne Port. The company planned to ship up to 12 million tonnes of ore a year through the port. ([Nunavut Impact Review Board, 2022, p. 11](https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=339558&applicationid=124701#page=50))
+At Mary River in Nunavut, the proposal concerned around an expansion of an existing iron ore mine. Baffinland wanted a 110 km railway and a second dock at Milne Port. The company planned to ship up to 12 million tonnes of ore a year through the port. ([Nunavut Impact Review Board, 2022, p. 11](https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=339558&applicationid=124701#page=50))
 
-In 2022, Northern Affairs Minister Dan Vandal announced that he and his fellow ministers had turned down the expansion. They accepted the review board’s finding that Baffinland’s safeguards fell short, putting wildlife and Inuit food security at risk. Four years later, the Nunavut Impact Review Board still reported mining and crushing at Mary River. I counted the expansion once, among the six refusals. ([Nunavut Impact Review Board, 2022, p. 252](https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=339558&applicationid=124701#page=291) · [Dan Vandal, 2022, p. 1](https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=342156&applicationid=124701#page=1) · [Nunavut Impact Review Board, 2026, p. 5](https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=363595&applicationid=125767#page=6))
+In 2022, Northern Affairs Minister Dan Vandal announced that he and his fellow ministers had turned down the expansion. They accepted the review board’s finding that Baffinland’s safeguards fell short, putting wildlife and Inuit food security at risk. Four years later, the Nunavut Impact Review Board still reported mining and crushing at Mary River.([Nunavut Impact Review Board, 2022, p. 252](https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=339558&applicationid=124701#page=291) · [Dan Vandal, 2022, p. 1](https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=342156&applicationid=124701#page=1) · [Nunavut Impact Review Board, 2026, p. 5](https://www.nirb.ca/portal/dms/script/dms_download.php?fileid=363595&applicationid=125767#page=6))
 
 | Outcome | Count | Projects |
 | --- | :---: | --- |
@@ -26,7 +31,7 @@ In 2022, Northern Affairs Minister Dan Vandal announced that he and his fellow m
 
 [Project records and outcomes](data/clean/outcomes.csv) · [Who intervened and how](data/clean/mechanisms.csv)
 
-Developers abandoned five proposals at three different stages. Ontario Power Generation withdrew its Kincardine proposal during review. Teck did the same at Frontier, as did Energy East Pipeline Ltd. and TransCanada PipeLines Limited for Energy East. PETRONAS and its partners cancelled the Pacific NorthWest LNG terminal for liquefied natural gas after approval, citing prolonged low prices and changes in the industry. ([PETRONAS, 2017](https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project)) TC Energy ended Keystone XL after U.S. President Joe Biden revoked the border permit. Crews had already laid about 150 km of pipe in Canada. ([Canada Energy Regulator, 2021](https://www.cer-rec.gc.ca/en/about/news-room/whats-new/2021/cer-continues-oversight-role-kxl.html)) [Construction and approval records](data/clean/approvals.csv)
+Ontario Power Generation withdrew its Kincardine proposal during the review stage. Teck did the same at Frontier, as did Energy East Pipeline Ltd. and TransCanada PipeLines Limited for Energy East. PETRONAS and its partners cancelled the Pacific NorthWest LNG terminal for liquefied natural gas after approval, citing prolonged low prices and changes in the industry. ([PETRONAS, 2017](https://www.petronas.com/media/media-releases/petronas-and-partners-will-not-proceed-pacific-northwest-lng-project)) TC Energy ended Keystone XL after U.S. President Joe Biden revoked the border permit. Crews had already laid about 150 km of pipe in Canada. ([Canada Energy Regulator, 2021](https://www.cer-rec.gc.ca/en/about/news-room/whats-new/2021/cer-continues-oversight-role-kxl.html)) [Construction and approval records](data/clean/approvals.csv)
 
 ## Who supported or opposed these projects?
 
