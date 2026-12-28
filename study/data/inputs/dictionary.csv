@@ -1,0 +1,180 @@
+file,column,type,unit,key,blank,description
+alberta/calendar.csv,method,text,,yes,,"How an ending is dated. log uses the stage log, next uses the month after the last listing, agreed uses the log but drops timing conflicts, and qualified also drops three projects with conflicting descriptions"
+alberta/calendar.csv,year,year,,yes,,Year in which the ending is dated. 2026 stops at November
+alberta/calendar.csv,cancelled,integer,projects,no,,Proposals with a dated cancellation that year
+alberta/calendar.csv,completed,integer,projects,no,,Proposals with a dated completion that year
+alberta/coverage.csv,as_of,date,,yes,,Date of the registry snapshot
+alberta/coverage.csv,rows,integer,listings,no,,All listings in the snapshot
+alberta/coverage.csv,with_key,integer,listings,no,,"Listings that carry a project ID, so they can be followed over time"
+alberta/coverage.csv,unkeyed,integer,listings,no,,Listings with no project ID
+alberta/coverage.csv,missing_cost,integer,listings,no,,Listings with no cost
+alberta/history-flags.csv,check,text,,yes,,Whether the stage log and the monthly listings agree. same month and next month place the ending relative to the last listing. The conflict labels and unlinked mark histories that could not be reconciled
+alberta/history-flags.csv,last_stage,text,,yes,,"Current stage in the 11-year file, or Unlinked if the project is missing there"
+alberta/history-flags.csv,count,integer,proposals,no,,Broad-industry proposals above CAD 100 million at first listing
+alberta/horizon.csv,design,text,,yes,,"Dating method, defined as in method in calendar.csv"
+alberta/horizon.csv,stratum,text,,yes,,"Group of proposals. Year ranges give the first listing, power and other give the sector, and above_N gives a first cost above CAD N million"
+alberta/horizon.csv,months,integer,months,yes,,Time since the first listing
+alberta/horizon.csv,total,integer,proposals,no,,Proposals that could be followed for that long before the end of November 2026
+alberta/horizon.csv,early_cancelled,integer,proposals,no,,Cancelled within 12 months
+alberta/horizon.csv,early_completed,integer,proposals,no,,Completed within 12 months
+alberta/horizon.csv,later_cancelled,integer,proposals,no,,Cancelled after month 12 and within the period
+alberta/horizon.csv,later_completed,integer,proposals,no,,Completed after month 12 and within the period
+alberta/horizon.csv,active,integer,proposals,no,,Neither cancelled nor completed within the period
+alberta/horizon.csv,unknown,integer,proposals,no,,Outcome could not be established
+alberta/linkage.csv,metric,text,,yes,,"What is counted. history_ids and history_rows describe the full history, keyed_rows the rows with a project ID, 11_year_ids and 10_year_ids the two current files, history_only and feed_only the IDs found in one place alone, and feed_only_cancelled the cancelled ones among feed_only"
+alberta/linkage.csv,count,integer,IDs or rows,no,,The count
+alberta/screen-carry.csv,scope,text,,yes,,"Sectors included. narrow is industrial, oil and gas, power and pipelines. broad adds institutional and infrastructure. all is every sector"
+alberta/screen-carry.csv,entry,text,,yes,,Stage at the first listing
+alberta/screen-carry.csv,basis,text,,yes,,Cost compared with the cut. first and last are the first and latest listed cost. through_2025 is the first cost of projects listed before 2026. cpi and gfcf restate that cost in 2025 dollars
+alberta/screen-carry.csv,gt_m,integer,CAD millions,yes,,The cut. A project counts only if its cost is strictly greater
+alberta/screen-carry.csv,total,integer,projects,no,,"Projects considered, including those with no cost"
+alberta/screen-carry.csv,missing,integer,projects,no,,Projects with no cost
+alberta/screen-carry.csv,at_boundary,integer,projects,no,,"Projects exactly at the cut, which do not count as above it"
+alberta/screen-carry.csv,above,integer,projects,no,,Projects above the cut. The five current-stage columns add up to it
+alberta/screen-carry.csv,proposed,integer,projects,no,,Projects above the cut whose current stage is Proposed
+alberta/screen-carry.csv,under_construction,integer,projects,no,,Projects above the cut whose current stage is Under Construction
+alberta/screen-carry.csv,completed,integer,projects,no,,Projects above the cut whose current stage is Completed
+alberta/screen-carry.csv,cancelled,integer,projects,no,,Projects above the cut whose current stage is Cancelled
+alberta/screen-carry.csv,unlinked,integer,projects,no,,Projects above the cut that are missing from the current 11-year file
+alberta/screen-carry.csv,earlier_name,integer,projects,no,,Projects above the cut whose first name matches an older listing without an ID
+alberta/screen-carry.csv,absent_shorter_feed,integer,projects,no,,Projects above the cut that are missing from the 10-year file
+alberta/screen-carry.csv,changed_sector,integer,projects,no,,Projects above the cut whose listed sector changed
+alberta/screen-carry.csv,changed_name,integer,projects,no,,Projects above the cut whose first and latest names differ
+alberta/screen-carry.csv,internal_gaps,integer,projects,no,,Projects above the cut with months missing between their first and latest listing
+alberta/screen-new.csv,scope,text,,yes,,"Sectors included. narrow is industrial, oil and gas, power and pipelines. broad adds institutional and infrastructure. all is every sector"
+alberta/screen-new.csv,entry,text,,yes,,Stage at the first listing
+alberta/screen-new.csv,basis,text,,yes,,Cost compared with the cut. first and last are the first and latest listed cost. through_2025 is the first cost of projects listed before 2026. cpi and gfcf restate that cost in 2025 dollars
+alberta/screen-new.csv,gt_m,integer,CAD millions,yes,,The cut. A project counts only if its cost is strictly greater
+alberta/screen-new.csv,total,integer,projects,no,,"Projects considered, including those with no cost"
+alberta/screen-new.csv,missing,integer,projects,no,,Projects with no cost
+alberta/screen-new.csv,at_boundary,integer,projects,no,,"Projects exactly at the cut, which do not count as above it"
+alberta/screen-new.csv,above,integer,projects,no,,Projects above the cut. The five current-stage columns add up to it
+alberta/screen-new.csv,proposed,integer,projects,no,,Projects above the cut whose current stage is Proposed
+alberta/screen-new.csv,under_construction,integer,projects,no,,Projects above the cut whose current stage is Under Construction
+alberta/screen-new.csv,completed,integer,projects,no,,Projects above the cut whose current stage is Completed
+alberta/screen-new.csv,cancelled,integer,projects,no,,Projects above the cut whose current stage is Cancelled
+alberta/screen-new.csv,unlinked,integer,projects,no,,Projects above the cut that are missing from the current 11-year file
+alberta/screen-new.csv,earlier_name,integer,projects,no,,Projects above the cut whose first name matches an older listing without an ID
+alberta/screen-new.csv,absent_shorter_feed,integer,projects,no,,Projects above the cut that are missing from the 10-year file
+alberta/screen-new.csv,changed_sector,integer,projects,no,,Projects above the cut whose listed sector changed
+alberta/screen-new.csv,changed_name,integer,projects,no,,Projects above the cut whose first and latest names differ
+alberta/screen-new.csv,internal_gaps,integer,projects,no,,Projects above the cut with months missing between their first and latest listing
+alberta/trends.csv,dimension,text,,yes,,"How proposals are grouped: year, sector or period. Each dimension covers the same proposals, so never add them together"
+alberta/trends.csv,value,text,,yes,,"The year, sector or federal period of the first listing. boundary is March 2025, when the government changed"
+alberta/trends.csv,records,integer,proposals,no,,Broad-industry proposals in the group
+alberta/trends.csv,missing,integer,proposals,no,,No cost at first listing
+alberta/trends.csv,exactly_100,integer,proposals,no,,First cost of exactly CAD 100 million
+alberta/trends.csv,above_100,integer,proposals,no,,First cost above CAD 100 million. The five current-stage columns add up to it
+alberta/trends.csv,proposed,integer,projects,no,,Projects above the cut whose current stage is Proposed
+alberta/trends.csv,under_construction,integer,projects,no,,Projects above the cut whose current stage is Under Construction
+alberta/trends.csv,completed,integer,projects,no,,Projects above the cut whose current stage is Completed
+alberta/trends.csv,cancelled,integer,projects,no,,Projects above the cut whose current stage is Cancelled
+alberta/trends.csv,unlinked,integer,projects,no,,Projects above the cut that are missing from the current 11-year file
+alberta/trends.csv,entered_above_now_below,integer,proposals,no,,First cost above CAD 100 million and latest cost at or below it
+alberta/trends.csv,first_cost_missing_later_above,integer,proposals,no,,No first cost and a latest cost above CAD 100 million
+alberta/trends.csv,first_at_or_below_later_above,integer,proposals,no,,First cost at or below CAD 100 million and latest cost above it
+alberta/trends.csv,first_above_last_missing,integer,proposals,no,,First cost above CAD 100 million and no latest cost
+auc/documents.csv,source_id,text,,yes,,Commission document number
+auc/documents.csv,date,date,,no,,Date issued in the Commission index
+auc/documents.csv,document_type,text,,no,,Document type in the Commission index
+auc/documents.csv,proceeding,text,,no,,Proceeding number. Keep it as text
+auc/documents.csv,url,url,,no,,Public download link
+auc/hearing-index.csv,initial_file,text,,no,,Proceeding number of the first application
+auc/hearing-index.csv,document,text,,yes,,Document number of the hearing notice
+auc/hearing-index.csv,sequence,integer,,no,,"Order of the notice within the proceeding, from 1"
+auc/hearing-index.csv,date,date,,no,,Date of the notice in the Commission index
+auc/hearing-index.csv,date_basis,text,,no,,"index and PDF if the same date appears in the document, index only if it was not found there"
+auc/hearing-index.csv,description,text,,no,,Title in the Commission index
+auc/hearing-index.csv,url,url,,no,,Public download link
+auc/matches.csv,initial_file,text,,yes,,Proceeding number of the first application
+auc/matches.csv,first_seen,month,,no,No single project in the registry was accepted as a match,Month of the first listing with a project ID
+auc/matches.csv,registry_status,text,,no,No single project in the registry was accepted as a match,Current stage in the 11-year registry file
+auc/matches.csv,first_gt_100,text,,no,No single project in the registry was accepted as a match,"yes, no or unknown (no cost listed): was the first listed cost above CAD 100 million"
+auc/matches.csv,first_gt_250,text,,no,No single project in the registry was accepted as a match,"yes, no or unknown (no cost listed): was the first listed cost above CAD 250 million"
+auc/matches.csv,first_gt_500,text,,no,No single project in the registry was accepted as a match,"yes, no or unknown (no cost listed): was the first listed cost above CAD 500 million"
+auc/matches.csv,first_gt_1000,text,,no,No single project in the registry was accepted as a match,"yes, no or unknown (no cost listed): was the first listed cost above CAD 1000 million"
+auc/matches.csv,first_gt_5000,text,,no,No single project in the registry was accepted as a match,"yes, no or unknown (no cost listed): was the first listed cost above CAD 5000 million"
+auc/matches.csv,last_gt_100,text,,no,No single project in the registry was accepted as a match,"yes, no or unknown (no cost listed): was the latest listed cost above CAD 100 million"
+auc/notices.csv,initial_file,text,,yes,,Proceeding number of the first application
+auc/notices.csv,notice,text,,no,,Document number of the earliest notice of application
+auc/notices.csv,date,date,,no,,Date of the notice in the Commission index
+auc/notices.csv,date_basis,text,,no,,"index and PDF if the date and proceeding number appear in the document, index only if they were not found there"
+auc/notices.csv,url,url,,no,,Public download link
+auc/orders.csv,initial_file,text,,no,,Proceeding number of the first application
+auc/orders.csv,order,text,,yes,,Decision number of the cost order
+auc/orders.csv,date,date,,no,,Date of the order
+auc/orders.csv,role,text,,no,,"Kind of order. An interim award is followed by an initial_balance. A correction, variance or cost_review changes or adds to an earlier order"
+auc/orders.csv,locator,text,,yes,,Paragraph and clause in the order
+auc/orders.csv,beneficiary,text,,no,,Kind of recipient. Never names a person
+auc/orders.csv,signed_cad,decimal,"CAD, nominal",no,,Amount ordered. Negative where a correction lowers an award
+auc/orders.csv,source,url,,no,,Public download link
+auc/titles.csv,decision,text,,yes,,Decision number
+auc/titles.csv,issued,date,,no,,Date issued
+auc/titles.csv,description,text,,no,,Application description in the Commission index
+auc/titles.csv,exclusion_hit,text,,no,No exclusion word was found in the title,Word in the title that suggested the decision was not a first ruling on a new plant
+auc/titles.csv,rechecked,flag,,no,,"1 if the decision was read despite an exclusion word, otherwise 0"
+auc/titles.csv,scope,text,,no,,"Result of the screen. title_exclusion was set aside on its title. Decisions that were read are coded approval, partial, refusal, followup, paired or exclude"
+auc/titles.csv,report,url,,no,,Public download link
+mine/exchange.csv,year,year,,yes,,Calendar year
+mine/exchange.csv,cad_per_usd,decimal,CAD per USD,no,,Annual average exchange rate
+mine/exchange.csv,series,text,,no,,Bank of Canada series name
+mine/reconciliation.csv,period,text,,yes,,Calendar year. The last row covers 2041 to 2049 together
+mine/reconciliation.csv,three_recipients_cad_m,decimal,CAD millions,no,,"Projected payments to Inuit organizations, Nunavut and the federal government, added up from the table"
+mine/reconciliation.csv,displayed_combined_cad_m,decimal,CAD millions,no,,"Combined total printed in the same table. It does not always match the sum, as noted in the summary"
+mine/reconciliation.csv,source,text,,no,,Passage code in the study source register
+national/mpipairs.csv,movement,text,,yes,,"How the project moved since the previous inventory, in the inventory's own terms"
+national/mpipairs.csv,prior,text,,yes,,Status in the previous inventory. The word blank means the inventory gives none
+national/mpipairs.csv,records,integer,projects,no,,Projects in the group
+national/mpipairs.csv,paired,integer,projects,no,,Projects with a value in both inventories
+national/mpipairs.csv,paired_prior_m,decimal,CAD millions,no,,Previous value of the paired projects
+national/mpipairs.csv,paired_current_m,decimal,CAD millions,no,,Current value of the paired projects
+national/mpipairs.csv,higher,integer,projects,no,,Paired projects whose value rose
+national/mpipairs.csv,lower,integer,projects,no,,Paired projects whose value fell
+national/mpipairs.csv,crossed_up,integer,projects,no,,Paired projects that moved above CAD 100 million
+national/mpipairs.csv,crossed_down,integer,projects,no,,Paired projects that moved from above CAD 100 million to that amount or less
+national/mpistock.csv,dimension,text,,yes,,"How projects are grouped: region, industry, status, movement or all. Each dimension covers the same projects, so never add them together"
+national/mpistock.csv,level,text,,yes,,The group
+national/mpistock.csv,strict_gt_million,integer,CAD millions,yes,,The cut. A project counts only if its value is strictly greater. The cuts overlap
+national/mpistock.csv,records,integer,projects,no,,Projects above the cut
+national/mpistock.csv,value_million,decimal,CAD millions,no,,Combined value of those projects
+national/mpistock.csv,at_boundary,integer,projects,no,,Projects exactly at the cut
+national/prices.csv,year,year,,yes,,Calendar year
+national/prices.csv,cpi,decimal,"index, 2002 = 100",no,,"Consumer price index for all items, Canada. Vector v41693271"
+national/prices.csv,gfcf,decimal,"index, 2017 = 100",no,,"Price index for gross fixed capital formation, Canada. Vector v62471008"
+registry/bc.csv,status,text,,yes,,Project status in the inventory
+registry/bc.csv,involvement,text,,yes,,"TRUE or FALSE, from the inventory's First Nation indicator"
+registry/bc.csv,public_statement_field,flag,,yes,,"1 if the inventory's First Nation agreement field has text, otherwise 0"
+registry/bc.csv,records,integer,projects,no,,Projects in the group
+registry/bc.csv,missing,integer,projects,no,,Projects with no estimated cost
+registry/bc.csv,gt_100,integer,projects,no,,Projects with an estimated cost above CAD 100 million
+registry/bc.csv,gt_250,integer,projects,no,,Projects with an estimated cost above CAD 250 million
+registry/bc.csv,gt_500,integer,projects,no,,Projects with an estimated cost above CAD 500 million
+registry/bc.csv,gt_1000,integer,projects,no,,Projects with an estimated cost above CAD 1000 million
+registry/bc.csv,gt_5000,integer,projects,no,,Projects with an estimated cost above CAD 5000 million
+registry/iaac-named.csv,project_id,text,,no,,Study project code. A project can have more than one assessment
+registry/iaac-named.csv,assessment,text,,yes,,Federal assessment number
+registry/iaac-named.csv,inventory_title,text,,no,,English title in the registry
+registry/iaac-named.csv,label,text,,no,,State of the assessment. Completed or Terminated says nothing about whether the project was built
+registry/iaac-named.csv,start,date,,no,,Start date in the registry
+registry/iaac-named.csv,updated,date,,no,,Date of the latest registry update
+registry/iaac-named.csv,url,url,,no,,Registry page
+registry/iaac-named.csv,context,text,,no,,Why this assessment belongs to the study project
+registry/iaac.csv,start_period,text,,yes,,"Federal period in which the assessment started. pre-period is before November 4, 2015, and Carney starts on March 14, 2025"
+registry/iaac.csv,dimension,text,,yes,,"How assessments are grouped: start_year, update_period, geography or project_cat_en (project category). Each dimension covers the same assessments, so never add them together"
+registry/iaac.csv,level,text,,yes,,The group. Multi means more than one province or territory
+registry/iaac.csv,state,text,,yes,,State of the assessment
+registry/iaac.csv,assessments,integer,assessments,no,,Assessments in the group
+registry/iaac.csv,earliest_start,date,,no,,Earliest start date in the group
+registry/iaac.csv,last_update,date,,no,,Latest registry update in the group
+sampling/9.csv,slot,integer,,yes,,"Pilot slot, the same as the file name"
+sampling/9.csv,position,integer,,yes,,"Rank in the draw, from 1"
+sampling/9.csv,sha256,sha256,,no,,"Hash that sets the rank. It stands in for the registry ID, so candidates are not named"
+sampling/10.csv,slot,integer,,yes,,"Pilot slot, the same as the file name"
+sampling/10.csv,position,integer,,yes,,"Rank in the draw, from 1"
+sampling/10.csv,sha256,sha256,,no,,"Hash that sets the rank. It stands in for the registry ID, so candidates are not named"
+sampling/11.csv,slot,integer,,yes,,"Pilot slot, the same as the file name"
+sampling/11.csv,position,integer,,yes,,"Rank in the draw, from 1"
+sampling/11.csv,sha256,sha256,,no,,"Hash that sets the rank. It stands in for the registry ID, so candidates are not named"
+sampling/12.csv,slot,integer,,yes,,"Pilot slot, the same as the file name"
+sampling/12.csv,position,integer,,yes,,"Rank in the draw, from 1"
+sampling/12.csv,sha256,sha256,,no,,"Hash that sets the rank. It stands in for the registry ID, so candidates are not named"

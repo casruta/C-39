@@ -30,7 +30,7 @@ Start with Kincardine in [the interventions table](reports/projects/data/clean/m
 
 The [complete study](study/README.md) covers [27 case files](study/research/cases/README.md), including the 17 selected for the article. It contains 436 action records, 799 events and 615 measures. The two collections overlap. Use the article tables to reproduce the published chart.
 
-- [Data dictionary](study/data/README.md) · [Inputs](study/data/inputs/) · [Coded evidence](study/data/records/) · [Results](study/results/)
+- [Data dictionary](study/data/README.md) · [Input tables](study/data/inputs/README.md) and [what they contain](study/data/inputs/SUMMARY.md) · [Coded evidence](study/data/records/) · [Results](study/results/)
 - [Full source register with 3,505 references](downloads/study-references.csv) · [Passages by collection](study/research/evidence/README.md) · [Original source locations and terms](study/sources/README.md)
 - [Research questions](study/research/questions.md) · [Case selection](study/protocol/pilot.md) · [Analysis code](study/analysis/) · [Review records](study/review/) · [Limitations](study/progress/STATUS.md)
 
@@ -65,6 +65,7 @@ sha256sum -c downloads/SHA256SUMS
 cd study
 python3 -B analysis/build.py --publish
 python3 -B analysis/verify.py --media
+python3 -B analysis/input_guide.py --check
 cd ..
 python3 -B export.py
 git diff --exit-code
