@@ -29,3 +29,6 @@ jobs:
       - name: Check the study
         working-directory: study
         run: python -B analysis/verify.py
+      - name: Check the guide to the input tables
+        working-directory: study
+        run: python -B analysis/input_guide.py --check
